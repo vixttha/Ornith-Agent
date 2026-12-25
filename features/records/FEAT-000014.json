@@ -4,8 +4,8 @@
   "title": "Claude compaction verification",
   "summary": "Verify compaction against actual 16K context; issue #4.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000003",
     "IDEA-000004"
@@ -17,6 +17,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline trigger/headroom verification added in PR #16; live Claude Code CLI 2.1.217 check (#4) remains open.",
+      "source_sha": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source_path": "tests/test_claude_compaction.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/cb6f58917d51250e93720370c5aa889c21d2e1d5"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

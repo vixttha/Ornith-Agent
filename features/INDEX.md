@@ -16,10 +16,10 @@
 | [FEAT-000010](records/FEAT-000010.json) | Live tool budget verification | proposed | not\_planned |
 | [FEAT-000011](records/FEAT-000011.json) | Codex compaction guard | in\_progress | in\_progress |
 | [FEAT-000012](records/FEAT-000012.json) | Codex workspace reads | proposed | not\_planned |
-| [FEAT-000013](records/FEAT-000013.json) | Claude generation limits | proposed | not\_planned |
-| [FEAT-000014](records/FEAT-000014.json) | Claude compaction verification | proposed | not\_planned |
+| [FEAT-000013](records/FEAT-000013.json) | Claude generation limits | in\_progress | in\_progress |
+| [FEAT-000014](records/FEAT-000014.json) | Claude compaction verification | in\_progress | in\_progress |
 | [FEAT-000015](records/FEAT-000015.json) | Hermes desktop resume | proposed | not\_planned |
-| [FEAT-000016](records/FEAT-000016.json) | Hermes auxiliary call limits | proposed | not\_planned |
+| [FEAT-000016](records/FEAT-000016.json) | Hermes auxiliary call limits | in\_progress | in\_progress |
 | [FEAT-000017](records/FEAT-000017.json) | KV cache comparison | proposed | not\_planned |
 | [FEAT-000018](records/FEAT-000018.json) | Windows MLX diagnostic | proposed | not\_planned |
 | [FEAT-000019](records/FEAT-000019.json) | Restart persistence | proposed | not\_planned |

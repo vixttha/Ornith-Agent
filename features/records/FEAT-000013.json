@@ -4,8 +4,8 @@
   "title": "Claude generation limits",
   "summary": "Address excessive generation on repetitive inputs; issue #3.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000002",
     "IDEA-000004"
@@ -17,6 +17,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline bounds contract added in PR #16; live Windows repetitive-input check (#3) remains open.",
+      "source_sha": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source_path": "tests/test_claude_output_bounds.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/cb6f58917d51250e93720370c5aa889c21d2e1d5"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

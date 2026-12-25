@@ -4,8 +4,8 @@
   "title": "Hermes auxiliary call limits",
   "summary": "Bound auxiliary calls and model switches; issue #6.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000004",
     "IDEA-000014"
@@ -17,6 +17,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline config/reload bounds added in PR #16; live Hermes Desktop timeout check (#6) remains open.",
+      "source_sha": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source_path": "tests/test_hermes_bounds.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/cb6f58917d51250e93720370c5aa889c21d2e1d5"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }
