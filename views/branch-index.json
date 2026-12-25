@@ -318,9 +318,7 @@
     },
     {
       "activity": "Unknown",
-      "attention": [
-        "metadata_operation_reconciliation_required"
-      ],
+      "attention": [],
       "bound_default_name": true,
       "classification_provenance": "decision_recorded_not_authenticated",
       "completion": "Unknown",
@@ -559,7 +557,6 @@
         "status": "commit_timestamp_claim",
         "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
       },
-      "pending_metadata_operation_path": "operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -806,7 +803,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "acebc77964702c9a83e1e3f52b23d827ab2ec656b39c3c2038647cd9441ba5bd",
+  "canonical_digest": "6b444ec390eb900e5418b5821ae148dbdd14f6adb84965e9603485e78671336f",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -815,21 +812,15 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:24.414124+00:00",
+  "generated_at": "2026-12-25T07:52:24.970627+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
     "history_count": 14,
     "latest_event_path": "history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json",
-    "latest_receipt_path": "operations/receipts/op_cd709a6e4c144bf48c9dee1712902076.json",
+    "latest_receipt_path": "operations/receipts/op_aba2abc8a97748ad9a3ccb78300dbaa8.json",
     "latest_request_path": "operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json"
-      }
-    ],
-    "receipt_count": 1,
+    "pending": [],
+    "receipt_count": 2,
     "request_count": 2
   },
   "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
@@ -890,11 +881,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "9115c1efb7ed2d56bdb7522d824690adcb61098c",
+  "source_head": "184f062cbf50b9443475997a8f1db412eaee3071",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
