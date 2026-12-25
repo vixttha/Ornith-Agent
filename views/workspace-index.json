@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "ee90237300349d5889f2aaf73b8ed77adabc391d518bcdf4af1e1ef2428c2238",
+  "canonical_digest": "67f208679a1247bbbeb403e1a120824d98efc1f427f4ee9c9dfbecf57f5311d3",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:42.250407+00:00",
+  "generated_at": "2026-12-25T07:52:43.085750+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
     "history_count": 23,
     "latest_event_path": "history/events/evt_b57a0b8abddf42feac70048007962a56.json",
-    "latest_receipt_path": "operations/receipts/op_e9787a319557423d881a9df576051e03.json",
+    "latest_receipt_path": "operations/receipts/op_1a67f25f48134171a432848905fcdfeb.json",
     "latest_request_path": "operations/requests/op_0b8656321fd1465fb7ff338c5a78affd.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_0b8656321fd1465fb7ff338c5a78affd.json"
-      }
-    ],
-    "receipt_count": 10,
+    "pending": [],
+    "receipt_count": 11,
     "request_count": 11
   },
   "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
@@ -84,12 +78,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "8a7178e0175b8ee71f201737253647ee05eb9fcd",
+  "source_head": "edbab1d18b89893d216adae1a066311c3c00b372",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -194,8 +188,7 @@
       "scopes": [],
       "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {
