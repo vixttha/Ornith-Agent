@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: 406e6ce8d0b0e900f152619dab940fb51a752b0d
+Projection input head: 21c6d16de965933786a8072aa449292b2cdb7530
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;47&#46;310890&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;48&#46;228555&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_90b8d57daba84bfc893a69aa8abc450b.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 24. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -92,10 +91,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 7ba1ea7fa7d8df5aa8726115038a298df2f7e19d · [classification](../history/events/evt_deddc85b59cb48d989b7285a80aba4dd.json) · 3 event(s) · [Context](../history/events/evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5.json): Dedicated test vault branch&#46; (recorded_current_revision)
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) (default branch) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [classification](../history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json) · 4 event(s) · [Unresolved metadata operation](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [classification](../history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json) · 4 event(s) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
 - [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown

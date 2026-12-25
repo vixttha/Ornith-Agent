@@ -1,28 +1,22 @@
 {
-  "canonical_digest": "e5c54009cf7f60c419f1cb3266a7ccf2fcb639730d49c6f0d0e9de1715edc32e",
+  "canonical_digest": "220b237ee07fcbc30038a91611975ee5fd9f8d215a9057a89f37eaf18f5c423e",
   "counts": {
     "not_participating": 0,
-    "participating": 0,
-    "unresolved": 8
+    "participating": 1,
+    "unresolved": 7
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:47.310890+00:00",
+  "generated_at": "2026-12-25T07:52:48.228555+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
     "history_count": 24,
     "latest_event_path": "history/events/evt_9abd6f7daa3549608416c862d5c9421e.json",
-    "latest_receipt_path": "operations/receipts/op_90b8d57daba84bfc893a69aa8abc450b.json",
+    "latest_receipt_path": "operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json",
     "latest_request_path": "operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json"
-      }
-    ],
-    "receipt_count": 12,
+    "pending": [],
+    "receipt_count": 13,
     "request_count": 13
   },
   "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
@@ -84,12 +78,159 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
-  "participating": [],
+  "participating": [
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": {
+        "data": {
+          "description": "Primary Ornith-Agent development; local Ollama integration with Codex, Claude Code and Hermes.",
+          "next_context": "Continue issue 4; preserve offline versus live evidence and existing sandbox settings.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Issues 2 and 8 require live Windows verification; issue 4 status requires reconciliation against current main; remaining issues 1,3,5,6,7,9,10.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+            }
+          ],
+          "what_happened": "v0.0.1 released; PRs 13, 14 and 15 integrated poly-strict checks, synthetic tool budgets and offline compaction guard. Runtime enforcement not established."
+        },
+        "event_id": "evt_457f1c009e76487fb6c2d4cfafc8d836",
+        "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+      },
+      "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+      "completion": "Unknown",
+      "context_status": "recorded_current_revision",
+      "continuation": [
+        {
+          "authorization_required": true,
+          "blockers": [
+            "Live Windows Codex hook support unverified (#2)",
+            "Live Ollama prompt budget and client integration unverified (#8)"
+          ],
+          "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+          "decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
+          "evidence": [
+            {
+              "kind": "owner_declaration",
+              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "source": "Owner project discussion and integrated main"
+            }
+          ],
+          "execution_authorized": false,
+          "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
+          "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+          "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+          "scope_path": "workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json",
+          "status": "review_recorded_blockers",
+          "work_condition": "In Progress"
+        }
+      ],
+      "current_presence": "present",
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+        "basis": "current_work",
+        "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+            "reference": "Owner request to populate current workspace",
+            "revision": "7e4f29614bb80df30da4034e675c8bc6812c218b",
+            "source": "Owner project discussion and integrated main"
+          }
+        ],
+        "expected_head": "7e4f29614bb80df30da4034e675c8bc6812c218b",
+        "expected_tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+        "id": "mem_4e445c71278b4ecdafe43c4ef7ea8f80",
+        "previous_membership_id": null,
+        "reason": "Record current unreleased development scope",
+        "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+        "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+        "schema_version": 1,
+        "scope_ids": [
+          "scope_778eb45830d94482b698a833ebc05d42"
+        ],
+        "state": "Participating",
+        "workspace_id": "ws_45b0aa76f9d54d2ba96fa238abe63258"
+      },
+      "decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
+      "disposition": "Unknown",
+      "effective_membership": "Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [
+        "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json"
+      ],
+      "name": "main",
+      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+      "purpose": "Infrastructure",
+      "record_path": "branches/records/br_b8e52393db584cfe9e89ed942713c389.json",
+      "recorded_membership": "Participating",
+      "reports": [],
+      "scopes": [
+        {
+          "base": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+          "blockers": [
+            "Live Windows Codex hook support unverified (#2)",
+            "Live Ollama prompt budget and client integration unverified (#8)"
+          ],
+          "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+          "context_evidence": [
+            {
+              "kind": "owner_declaration",
+              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "source": "Owner project discussion and integrated main"
+            }
+          ],
+          "description": "v0.0.2 reliability work; offline compaction guard integrated; live obligations open",
+          "head": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+          "id": "scope_778eb45830d94482b698a833ebc05d42",
+          "integration": "Integrated",
+          "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
+          "outstanding": true,
+          "path": "workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json",
+          "provider_evidence": null,
+          "provider_evidence_status": "unavailable",
+          "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+          "relationships": [],
+          "release_condition": "Unreleased",
+          "release_evidence": [
+            {
+              "kind": "owner_declaration",
+              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "source": "Owner project discussion and integrated main"
+            }
+          ],
+          "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+          "schema_version": 1,
+          "scope_status": "current",
+          "scope_status_decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
+          "selected": true,
+          "work_condition": "In Progress"
+        }
+      ],
+      "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "uncertainty": []
+    }
+  ],
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "406e6ce8d0b0e900f152619dab940fb51a752b0d",
+  "source_head": "21c6d16de965933786a8072aa449292b2cdb7530",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -242,154 +383,6 @@
       "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
       "uncertainty": [
         "membership_not_evidenced"
-      ]
-    },
-    {
-      "activity": "Unknown",
-      "authority_status": "external_verification_required",
-      "branch_context": {
-        "data": {
-          "description": "Primary Ornith-Agent development; local Ollama integration with Codex, Claude Code and Hermes.",
-          "next_context": "Continue issue 4; preserve offline versus live evidence and existing sandbox settings.",
-          "pull_requests": [],
-          "relationships": [],
-          "remaining": "Issues 2 and 8 require live Windows verification; issue 4 status requires reconciliation against current main; remaining issues 1,3,5,6,7,9,10.",
-          "source_references": [
-            {
-              "path": null,
-              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
-            }
-          ],
-          "what_happened": "v0.0.1 released; PRs 13, 14 and 15 integrated poly-strict checks, synthetic tool budgets and offline compaction guard. Runtime enforcement not established."
-        },
-        "event_id": "evt_457f1c009e76487fb6c2d4cfafc8d836",
-        "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
-      },
-      "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
-      "completion": "Unknown",
-      "context_status": "recorded_current_revision",
-      "continuation": [
-        {
-          "authorization_required": true,
-          "blockers": [
-            "Live Windows Codex hook support unverified (#2)",
-            "Live Ollama prompt budget and client integration unverified (#8)"
-          ],
-          "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
-          "decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
-          "evidence": [
-            {
-              "kind": "owner_declaration",
-              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "source": "Owner project discussion and integrated main"
-            }
-          ],
-          "execution_authorized": false,
-          "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
-          "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-          "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-          "scope_path": "workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json",
-          "status": "reconcile_prior_or_unresolved",
-          "work_condition": "In Progress"
-        }
-      ],
-      "current_presence": "present",
-      "decision": {
-        "actor": "vixttha",
-        "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
-        "basis": "current_work",
-        "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
-        "decision_status": "accepted",
-        "evidence": [
-          {
-            "kind": "owner_declaration",
-            "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-            "reference": "Owner request to populate current workspace",
-            "revision": "7e4f29614bb80df30da4034e675c8bc6812c218b",
-            "source": "Owner project discussion and integrated main"
-          }
-        ],
-        "expected_head": "7e4f29614bb80df30da4034e675c8bc6812c218b",
-        "expected_tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-        "id": "mem_4e445c71278b4ecdafe43c4ef7ea8f80",
-        "previous_membership_id": null,
-        "reason": "Record current unreleased development scope",
-        "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-        "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-        "schema_version": 1,
-        "scope_ids": [
-          "scope_778eb45830d94482b698a833ebc05d42"
-        ],
-        "state": "Participating",
-        "workspace_id": "ws_45b0aa76f9d54d2ba96fa238abe63258"
-      },
-      "decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
-      "disposition": "Unknown",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unknown",
-      "membership_history": [
-        "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json"
-      ],
-      "name": "main",
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "purpose": "Infrastructure",
-      "record_path": "branches/records/br_b8e52393db584cfe9e89ed942713c389.json",
-      "recorded_membership": "Participating",
-      "reports": [],
-      "scopes": [
-        {
-          "base": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
-          "blockers": [
-            "Live Windows Codex hook support unverified (#2)",
-            "Live Ollama prompt budget and client integration unverified (#8)"
-          ],
-          "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
-          "context_evidence": [
-            {
-              "kind": "owner_declaration",
-              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "source": "Owner project discussion and integrated main"
-            }
-          ],
-          "description": "v0.0.2 reliability work; offline compaction guard integrated; live obligations open",
-          "head": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-          "id": "scope_778eb45830d94482b698a833ebc05d42",
-          "integration": "Integrated",
-          "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
-          "outstanding": true,
-          "path": "workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json",
-          "provider_evidence": null,
-          "provider_evidence_status": "unavailable",
-          "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-          "relationships": [],
-          "release_condition": "Unreleased",
-          "release_evidence": [
-            {
-              "kind": "owner_declaration",
-              "recorded_at": "2026-12-25T07:52:46.399382+00:00",
-              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-              "source": "Owner project discussion and integrated main"
-            }
-          ],
-          "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-          "schema_version": 1,
-          "scope_status": "outstanding",
-          "scope_status_decision_path": "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json",
-          "selected": true,
-          "work_condition": "In Progress"
-        }
-      ],
-      "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
-      "uncertainty": [
-        "metadata_operation_reconciliation_required"
       ]
     },
     {
