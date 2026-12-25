@@ -1,0 +1,72 @@
+{
+  "coverage": "complete",
+  "expected_head": "1528e358e87c6f334c2ba1acf2b067581cd75f41",
+  "id": "obs_144136819898474ea63fbcfc7c4e62af",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-25T08:37:26Z",
+        "tip": "1528e358e87c6f334c2ba1acf2b067581cd75f41"
+      },
+      "Code-Stack": {
+        "committed_at": "2026-12-25T08:18:02Z",
+        "tip": "4c6cd7041fbf5cdcb53aff22cabf10b889248d32"
+      },
+      "Lydite-Test-Vault": {
+        "committed_at": "2026-12-25T02:03:01-05:00",
+        "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-25T08:58:18Z",
+        "tip": "fb566de67210705199d755984a2d8176e38ce7c5"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-25T02:06:03-05:00",
+        "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+      },
+      "catalog-validation-runner": {
+        "committed_at": "2026-12-25T02:52:06-05:00",
+        "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+      },
+      "main": {
+        "committed_at": "2026-12-25T03:58:04-05:00",
+        "tip": "d26095bfc31995a0617cdea2e0d209bc603fa091"
+      },
+      "readme-hq": {
+        "committed_at": "2026-12-25T08:18:17Z",
+        "tip": "34ad6eb13b756a9a1013b5cab35467d67267b7b7"
+      },
+      "release/v0.0.1": {
+        "committed_at": "2026-12-25T02:01:50-05:00",
+        "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      }
+    },
+    "completed_at": "2026-12-25T08:58:22.386582+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H after PR #21 automated live pipeline merge; actor: vixttha; request digest: 17695add8b7192f01a09a80a7aabee5dad0cf6b45e92c03a8a879a051155b770",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-25T08:58:22.185045+00:00"
+  },
+  "recorded_at": "2026-12-25T08:58:22.386932+00:00",
+  "refs": {
+    "A.R.C.H": "1528e358e87c6f334c2ba1acf2b067581cd75f41",
+    "Code-Stack": "4c6cd7041fbf5cdcb53aff22cabf10b889248d32",
+    "Lydite-Test-Vault": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+    "Provenistem": "fb566de67210705199d755984a2d8176e38ce7c5",
+    "Veraphify": "bfc6283ad2257783067175103f215be5844c7f8b",
+    "catalog-validation-runner": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+    "main": "d26095bfc31995a0617cdea2e0d209bc603fa091",
+    "readme-hq": "34ad6eb13b756a9a1013b5cab35467d67267b7b7",
+    "release/v0.0.1": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "source": "git:bare"
+}

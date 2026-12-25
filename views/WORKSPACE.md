@@ -4,17 +4,17 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 2f7f8951d54f06c4384004fa31656eee4430eb56
+Projection input head: 1528e358e87c6f334c2ba1acf2b067581cd75f41
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T08&#58;37&#58;24&#46;734855&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T08&#58;58&#58;22&#46;386932&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
-Last attempted observation: 2026&#45;12&#45;25T08&#58;37&#58;24&#46;734855&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;25T08&#58;58&#58;22&#46;386932&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;25T08&#58;37&#58;24&#46;734855&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;25T08&#58;58&#58;22&#46;386932&#43;00&#58;00
 
 Observation source: git&#58;bare
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_9c6fe493c51e4bc6851094c405ec8888.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_eaca312160a445caab20356e73fec86a.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json); historical outcomes are not current host proof.
 
@@ -73,7 +73,7 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (11)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 2f7f8951d54f06c4384004fa31656eee4430eb56
+- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 1528e358e87c6f334c2ba1acf2b067581cd75f41
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#45;runner](../branches/records/br_1867abf998744f20ba092a38bffbb806.json) — Unresolved; recorded membership Unresolved; Unknown; absent; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 17a3d0bd09370aac5363952f20a76278838768eb
   - Uncertainty: membership_not_evidenced
@@ -91,7 +91,7 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Project&#45;specific test population and activation not verified&#46;
   - Recorded continuation at current revision: Inspect native test inventory and reconcile with current CI&#46;
   - Uncertainty: membership_not_evidenced
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Unresolved; recorded membership Participating; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip c3a7987404e690dd314ec65b2da4dd889088dc4b
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Unresolved; recorded membership Participating; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip d26095bfc31995a0617cdea2e0d209bc603fa091
   - [Branch context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_prior_revision)
   - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
   - Prior-revision continuation (reconcile before use): Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;
@@ -102,7 +102,7 @@ None recorded.
     - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Live Windows Codex hook support unverified &#40;&#35;2&#41;
     - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Live Ollama prompt budget and client integration unverified &#40;&#35;8&#41;
     - Earlier or unresolved scope next context: Continue issue &#35;4 Claude compaction verification&#59; offline first&#44; live acceptance separate
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 29995a329788caec597e0cb334bb035e553ed0c9
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip fb566de67210705199d755984a2d8176e38ce7c5
   - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_prior_revision)
   - Recorded remaining context (does not discharge scope obligations): Reconcile feature evidence and live acceptance obligations&#46;
   - Prior-revision continuation (reconcile before use): Run native check&#47;build&#47;check and update evidence without inventing completion&#46;
