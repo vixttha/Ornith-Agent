@@ -1,0 +1,37 @@
+{
+  "base": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+  "blockers": [
+    "Live Windows Codex hook support unverified (#2)",
+    "Live Ollama prompt budget and client integration unverified (#8)"
+  ],
+  "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+  "context_evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source": "Owner project discussion and integrated main"
+    }
+  ],
+  "description": "v0.0.2 reliability work; offline compaction guard integrated; live obligations open",
+  "head": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+  "id": "scope_778eb45830d94482b698a833ebc05d42",
+  "integration": "Integrated",
+  "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
+  "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+  "relationships": [],
+  "release_condition": "Unreleased",
+  "release_evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source": "Owner project discussion and integrated main"
+    }
+  ],
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "work_condition": "In Progress"
+}

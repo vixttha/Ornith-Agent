@@ -1,0 +1,29 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "basis": "current_work",
+  "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+      "reference": "Owner request to populate current workspace",
+      "revision": "7e4f29614bb80df30da4034e675c8bc6812c218b",
+      "source": "Owner project discussion and integrated main"
+    }
+  ],
+  "expected_head": "7e4f29614bb80df30da4034e675c8bc6812c218b",
+  "expected_tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+  "id": "mem_4e445c71278b4ecdafe43c4ef7ea8f80",
+  "previous_membership_id": null,
+  "reason": "Record current unreleased development scope",
+  "recorded_at": "2026-12-25T07:52:46.399382+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "scope_ids": [
+    "scope_778eb45830d94482b698a833ebc05d42"
+  ],
+  "state": "Participating",
+  "workspace_id": "ws_45b0aa76f9d54d2ba96fa238abe63258"
+}
