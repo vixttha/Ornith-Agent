@@ -4,8 +4,8 @@
   "title": "Mechanical tuning profiles",
   "summary": "Select bounded runtime settings from hardware and measurements.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000002",
     "IDEA-000009",
@@ -18,6 +18,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline optimize_profile and model compatibility matrix added in PR #18; live multi-model benchmarking remains open.",
+      "source_sha": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc",
+      "source_path": "tools/model_catalog.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/baede6537fe2a602b85bb38ce24e964d1ba8a2cc"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

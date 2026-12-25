@@ -4,8 +4,8 @@
   "title": "Cross-platform setup",
   "summary": "Provide verified native setup on Linux and macOS.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000009",
     "IDEA-000015",
@@ -18,6 +18,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline OS/tier helpers and macOS CI job added in PR #18; live macOS/Linux hardware verification remains open.",
+      "source_sha": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc",
+      "source_path": "tools/platform_support.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/baede6537fe2a602b85bb38ce24e964d1ba8a2cc"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

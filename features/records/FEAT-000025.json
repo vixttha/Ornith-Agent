@@ -4,8 +4,8 @@
   "title": "Release acceptance",
   "summary": "Require revision-bound offline and live evidence before release.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000005",
     "IDEA-000018"
@@ -20,10 +20,10 @@
   "evidence": [
     {
       "kind": "other",
-      "claim": "Audited master roadmap (v0.0.1-v0.1.0) with locked contracts, support tiers, non-features, license review gate, and exit gates proposed in PR #17.",
-      "source_sha": "3d74f3aa7d151ba03c9730b78c16a7c8dda98f60",
-      "source_path": "docs/ROADMAP.md",
-      "receipt": "https://github.com/vixttha/Ornith-Agent/pull/17"
+      "claim": "Offline release readiness evaluator added in PR #18; refuses READY_FOR_PUBLIC_V0_1_0 until live Windows gate and license decision pass.",
+      "source_sha": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc",
+      "source_path": "tools/release_readiness.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/baede6537fe2a602b85bb38ce24e964d1ba8a2cc"
     }
   ],
   "release_membership": "NOT_ASSERTED"

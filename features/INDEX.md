@@ -23,9 +23,9 @@
 | [FEAT-000017](records/FEAT-000017.json) | KV cache comparison | proposed | not\_planned |
 | [FEAT-000018](records/FEAT-000018.json) | Windows MLX diagnostic | proposed | not\_planned |
 | [FEAT-000019](records/FEAT-000019.json) | Restart persistence | proposed | not\_planned |
-| [FEAT-000020](records/FEAT-000020.json) | Hardware discovery | proposed | not\_planned |
-| [FEAT-000021](records/FEAT-000021.json) | Mechanical tuning profiles | proposed | not\_planned |
-| [FEAT-000022](records/FEAT-000022.json) | BNAI selective activation | proposed | not\_planned |
-| [FEAT-000023](records/FEAT-000023.json) | Scheduled execution | proposed | not\_planned |
-| [FEAT-000024](records/FEAT-000024.json) | Cross-platform setup | proposed | not\_planned |
-| [FEAT-000025](records/FEAT-000025.json) | Release acceptance | proposed | not\_planned |
+| [FEAT-000020](records/FEAT-000020.json) | Hardware discovery | in\_progress | in\_progress |
+| [FEAT-000021](records/FEAT-000021.json) | Mechanical tuning profiles | in\_progress | in\_progress |
+| [FEAT-000022](records/FEAT-000022.json) | BNAI selective activation | in\_progress | in\_progress |
+| [FEAT-000023](records/FEAT-000023.json) | Scheduled execution | in\_progress | in\_progress |
+| [FEAT-000024](records/FEAT-000024.json) | Cross-platform setup | in\_progress | in\_progress |
+| [FEAT-000025](records/FEAT-000025.json) | Release acceptance | in\_progress | in\_progress |

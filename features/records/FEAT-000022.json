@@ -4,8 +4,8 @@
   "title": "BNAI selective activation",
   "summary": "Verify independent installation and bounded loading of five tools.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000006",
     "IDEA-000010",
@@ -18,6 +18,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Offline BNAI repo status manifest and <25% budget-gated opt-in validator added in PR #18; Code Stack and README HQ branches pending.",
+      "source_sha": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc",
+      "source_path": "tools/bnai_manifest.py",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/baede6537fe2a602b85bb38ce24e964d1ba8a2cc"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }
