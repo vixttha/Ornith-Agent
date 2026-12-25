@@ -278,6 +278,20 @@ def check_tools_budget_policy() -> None:
         )
 
 
+def check_compaction_guard_policy() -> None:
+    guard_path = ROOT / "tools" / "compaction_guard.py"
+    require(guard_path.is_file(), "tools/compaction_guard.py missing")
+    text = guard_path.read_text(encoding="utf-8")
+    require(
+        'ENFORCEMENT_MODE = "offline_simulation_only"' in text,
+        "tools/compaction_guard.py must declare ENFORCEMENT_MODE = 'offline_simulation_only'",
+    )
+    m_attempts = re.search(r"MAX_COMPACTION_ATTEMPTS\s*=\s*(\d+)", text)
+    require(m_attempts is not None and 1 <= int(m_attempts.group(1)) <= 2, "MAX_COMPACTION_ATTEMPTS must be 1..2")
+    m_elapsed = re.search(r"MAX_ELAPSED_SECONDS\s*=\s*([0-9.]+)", text)
+    require(m_elapsed is not None and 0.0 < float(m_elapsed.group(1)) <= 120.0, "MAX_ELAPSED_SECONDS must be <= 120")
+
+
 def main() -> int:
     try:
         check_repo_hygiene()
@@ -287,6 +301,7 @@ def main() -> int:
         check_launchers()
         check_workflows()
         check_tools_budget_policy()
+        check_compaction_guard_policy()
     except PolicyError as exc:
         print(f"POLICY CHECK FAILED: {exc}", file=sys.stderr)
         return 1
