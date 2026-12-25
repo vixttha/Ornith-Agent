@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "catalog-validation-runner",
+    "presence": "present",
+    "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "catalog-validation-runner",
+    "presence": "present",
+    "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_32b63265ae634128bc26231429fac2fb",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:41.421539+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+      "revision": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "8caecd0cd095b63b806704d1a166ea875223b44e",
+  "id": "evt_9abd6f7daa3549608416c862d5c9421e",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+  "recorded_at": "2026-12-25T07:52:43.834511+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "8773d2594e6d01b38fdc0c5b883e8a2d242cec25",
+  "workspace_membership_id": null
+}

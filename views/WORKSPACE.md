@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 8caecd0cd095b63b806704d1a166ea875223b44e
+Projection input head: 3f9cef445c616964a62e500fbc3111d03ff100d2
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;43&#46;834511&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;44&#46;708865&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_b57a0b8abddf42feac70048007962a56.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_1a67f25f48134171a432848905fcdfeb.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — pending; inspect actual readback; never redispatch automatically.
@@ -74,7 +74,7 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#45;runner](../branches/records/br_1867abf998744f20ba092a38bffbb806.json) — Unresolved; recorded membership Unresolved; Unknown; absent; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 17a3d0bd09370aac5363952f20a76278838768eb
   - Uncertainty: membership_not_evidenced
-- [catalog&#45;validation&#45;runner](../branches/records/br_32b63265ae634128bc26231429fac2fb.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 95c901c69b3ec5bf03937fad70454d7eb01a0a12
+- [catalog&#45;validation&#45;runner](../branches/records/br_32b63265ae634128bc26231429fac2fb.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 95c901c69b3ec5bf03937fad70454d7eb01a0a12
   - [Branch context](../history/events/evt_b57a0b8abddf42feac70048007962a56.json): Temporary public&#45;runner lane for A&#46;R&#46;C&#46;H installation and population&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Finish native population and readback&#59; no recurring schedule&#46;
   - Recorded continuation at current revision: Preserve runner evidence&#59; no further execution unless authorized&#46;

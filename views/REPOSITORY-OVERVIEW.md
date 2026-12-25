@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: 8caecd0cd095b63b806704d1a166ea875223b44e
+Projection input head: 3f9cef445c616964a62e500fbc3111d03ff100d2
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;43&#46;834511&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;44&#46;708865&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -32,7 +32,7 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_b57a0b8abddf42feac70048007962a56.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_1a67f25f48134171a432848905fcdfeb.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — pending; inspect actual readback; never redispatch automatically.
@@ -43,7 +43,7 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 23. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 24. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
 [Latest observation receipt](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json)
 
@@ -62,7 +62,7 @@ Choose a purpose or historical role independently of disposition. Unknown means 
 
 Use compact, explained search results for selective inspection; follow the canonical record and exact context event. Search matches may come from prior revisions or scope evidence, not current instructions.
 
-- Purpose: Infrastructure 4; Release 1; Unknown 3
+- Purpose: Infrastructure 5; Release 1; Unknown 2
 - Disposition: Unknown 8
 - Historical role: Unknown 8
 - Activity: Unknown 8
@@ -85,9 +85,9 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 17a3d0bd09370aac5363952f20a76278838768eb · [absent](../history/events/evt_50aaf9ffdb964055958ba864ed4eec62.json) · 2 event(s)
 - [catalog&#45;validation&#45;runner](../branches/records/br_32b63265ae634128bc26231429fac2fb.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
-  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 95c901c69b3ec5bf03937fad70454d7eb01a0a12 · [context](../history/events/evt_b57a0b8abddf42feac70048007962a56.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) · [Context](../history/events/evt_b57a0b8abddf42feac70048007962a56.json): Temporary public&#45;runner lane for A&#46;R&#46;C&#46;H installation and population&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 95c901c69b3ec5bf03937fad70454d7eb01a0a12 · [classification](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) · [Context](../history/events/evt_b57a0b8abddf42feac70048007962a56.json): Temporary public&#45;runner lane for A&#46;R&#46;C&#46;H installation and population&#46; (recorded_current_revision)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_a8b915aded724fe5b5de0e0a929cc43c.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
