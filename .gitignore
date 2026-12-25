@@ -1,0 +1,9 @@
+*.log
+*.jsonl
+.env*
+!.env.example
+cache-*.json
+ornith-test-*
+*.local.*
+sessions/
+__pycache__/
