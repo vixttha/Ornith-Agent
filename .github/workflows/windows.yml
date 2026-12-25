@@ -39,6 +39,9 @@ jobs:
       - name: Test profiles without Ollama
         shell: powershell
         run: ./tests/Smoke.ps1
+      - name: Run verification pipeline regression checks
+        shell: powershell
+        run: ./tests/VerifyPipeline.ps1
       - name: Dry-run automated Windows verification pipeline
         shell: powershell
         run: |
@@ -49,4 +52,5 @@ jobs:
           if (-not (Test-Path "$out/evidence-receipt.json")) { throw 'Missing evidence-receipt.json' }
           $json = Get-Content "$out/results.json" -Raw | ConvertFrom-Json
           if ($json.mode -ne 'dry_run') { throw 'Unexpected mode' }
+          if ($json.source_commit -notmatch '^[0-9a-f]{40}$') { throw "Unexpected source_commit: $($json.source_commit)" }
           if ($json.issues.Count -ne 10) { throw "Expected 10 issues, got $($json.issues.Count)" }
