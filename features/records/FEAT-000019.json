@@ -4,8 +4,8 @@
   "title": "Restart persistence",
   "summary": "Verify setup and client compatibility after restart; issue #10.",
   "kind": "capability",
-  "lifecycle_status": "proposed",
-  "implementation_status": "not_planned",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
   "idea_ids": [
     "IDEA-000007",
     "IDEA-000008"
@@ -17,6 +17,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Automated Windows live verification pipeline and strict reconciler added in PR #21 (DryRun passed on Windows CI); live local execution remains pending.",
+      "source_sha": "d26095bfc31995a0617cdea2e0d209bc603fa091",
+      "source_path": "scripts/verify_windows_live.ps1",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/d26095bfc31995a0617cdea2e0d209bc603fa091"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }

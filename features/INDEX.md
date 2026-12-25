@@ -22,7 +22,7 @@
 | [FEAT-000016](records/FEAT-000016.json) | Hermes auxiliary call limits | in\_progress | in\_progress |
 | [FEAT-000017](records/FEAT-000017.json) | KV cache comparison | proposed | not\_planned |
 | [FEAT-000018](records/FEAT-000018.json) | Windows MLX diagnostic | proposed | not\_planned |
-| [FEAT-000019](records/FEAT-000019.json) | Restart persistence | proposed | not\_planned |
+| [FEAT-000019](records/FEAT-000019.json) | Restart persistence | in\_progress | in\_progress |
 | [FEAT-000020](records/FEAT-000020.json) | Hardware discovery | in\_progress | in\_progress |
 | [FEAT-000021](records/FEAT-000021.json) | Mechanical tuning profiles | in\_progress | in\_progress |
 | [FEAT-000022](records/FEAT-000022.json) | BNAI selective activation | in\_progress | in\_progress |
