@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: c3ebea33cc78ae0b0c01ebc31379d51b1cb2877c
+Projection input head: e7f0d04d6b575e58e7bd63fb59e8e9e1d58c72f0
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;33&#46;492344&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;34&#46;176620&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;25T07&#58;52&#58;21&#46;816774&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — 7 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_a219791138ed4ceab2b66d3a7a3c1ee7.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 7 · [Latest recorded receipt](../operations/receipts/op_c1538b5dd3cc484b9a92098c1e02e1b1.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -97,4 +96,4 @@ None recorded.
   - [Branch context](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json): Dedicated verification tooling branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Native activation and project verification remain unverified&#46;
   - Recorded continuation at current revision: Inspect installed manifest and run native verification&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
