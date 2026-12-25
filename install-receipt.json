@@ -1,0 +1,92 @@
+{
+  "source": "vixttha/Lydite-Test-Vault-Template",
+  "source_ref": "v0.0.4",
+  "source_commit": "87d25d80d3154d295052412b64b29a0f0f152c27",
+  "target": "vixttha/Ornith-Agent",
+  "target_baseline": "b0cf95a0497c71e77b7f11073947552a6ad547ff",
+  "branch": "Lydite-Test-Vault",
+  "source_paths": [
+    {
+      "path": ".github/workflows/test-vault.yml",
+      "sha": "14d021d4ad7ada04d9caf37a05cc53dab466aa8e",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/CHANGELOG.md",
+      "sha": "0130479bd9e286a7c96cd0ac2f1c5dcfef246f23",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LICENSE",
+      "sha": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/README.md",
+      "sha": "bb724b7dc82105edbfc9c21994ded675a7c885de",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/UPGRADE.md",
+      "sha": "478431b0da3372a13e6d08c1a266cb08278c25ca",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/case-and-receipt.md",
+      "sha": "36b450234cb3f59d3fdcccaeaac13cf26e9572b1",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/cases.md",
+      "sha": "2a2bf6dd95c2c3cc5cfe8d25e4e013d1d90204e4",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/evidence.md",
+      "sha": "a1370a5792f5fa507eb16888fd32ad2f6362f94c",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/README.md",
+      "sha": "a98dd7368688bc8acfd5e74c8eb45aa06287fba3",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/app.mjs",
+      "sha": "03bb4caebfe6ae728c0778bfa616306a2436ff7e",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/app.test.mjs",
+      "sha": "0dad2e8adf21614012cc16703ceeae1c4e27429d",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/case.json",
+      "sha": "1260096538987ef0cc7c854afde25768b5f08ada",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/examples/shared-evidence/check.py",
+      "sha": "29c723aedfa6d4e97608479ea77aed00474b81f7",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/source_commit.py",
+      "sha": "c42301b65e19fbcbeb14deb19595878aa1cbc99b",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/validate_catalog.py",
+      "sha": "38d0fbc405705df142ed85987e0819963baa1728",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/verify_receipts.py",
+      "sha": "4252aeee9989248c9fb36493643e8d8e961e844e",
+      "mode": "100644"
+    }
+  ],
+  "initial_state": "starter example only",
+  "qualification": "source blob identity checked; runtime not yet qualified"
+}
