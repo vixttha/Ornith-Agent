@@ -64,7 +64,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 443,
+        "age_seconds": 444,
         "committed_at": "2026-12-25T07:45:13Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -153,7 +153,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 844,
+        "age_seconds": 845,
         "committed_at": "2026-12-25T02:38:32-05:00",
         "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
         "source": "git:bare",
@@ -222,7 +222,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 30,
+        "age_seconds": 31,
         "committed_at": "2026-12-25T02:52:06-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -255,7 +255,26 @@
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context": {
+        "data": {
+          "description": "Dedicated test vault branch.",
+          "next_context": "Inspect native test inventory and reconcile with current CI.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Project-specific test population and activation not verified.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+              "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+            }
+          ],
+          "what_happened": "Starter package installation reported."
+        },
+        "event_id": "evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5",
+        "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      },
+      "context_status": "recorded_current_revision",
       "current_presence": "present",
       "default_branch": false,
       "disposition": "Unknown",
@@ -278,6 +297,77 @@
           "path": "history/events/evt_0ced31fc101d471db39fbfe920056b93.json",
           "recorded_at": "2026-12-25T07:45:12.502779+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "Lydite-Test-Vault",
+            "presence": "present",
+            "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+          },
+          "before": {
+            "name": "Lydite-Test-Vault",
+            "presence": "present",
+            "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+          },
+          "chronology": "occurrence_unavailable",
+          "context_decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "Lydite-Test-Vault",
+              "presence": "present",
+              "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+            },
+            "after_context": {
+              "description": "Dedicated test vault branch.",
+              "next_context": "Inspect native test inventory and reconcile with current CI.",
+              "pull_requests": [],
+              "relationships": [],
+              "remaining": "Project-specific test population and activation not verified.",
+              "source_references": [
+                {
+                  "path": null,
+                  "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+                  "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+                }
+              ],
+              "what_happened": "Starter package installation reported."
+            },
+            "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+            "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+            "before": {
+              "name": "Lydite-Test-Vault",
+              "presence": "present",
+              "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+            },
+            "before_context": null,
+            "branch_id": "br_a8b915aded724fe5b5de0e0a929cc43c",
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-25T07:52:36.909558+00:00",
+                "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+                "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+                "source": "GitHub pinned branch and owner project discussion"
+              }
+            ],
+            "expected_head": "f83b2d9bf44b650554e17689ca47252dc860df2d",
+            "id": "evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5",
+            "kind": "context",
+            "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+            "occurred_at": null,
+            "previous_context_id": null,
+            "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+            "recorded_at": "2026-12-25T07:52:36.909558+00:00",
+            "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+            "schema_version": 1
+          },
+          "id": "evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5",
+          "kind": "context",
+          "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+          "occurred_at": null,
+          "path": "history/events/evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5.json",
+          "recorded_at": "2026-12-25T07:52:36.909558+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_a8b915aded724fe5b5de0e0a929cc43c",
@@ -293,7 +383,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2975,
+        "age_seconds": 2976,
         "committed_at": "2026-12-25T02:03:01-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -553,7 +643,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 103,
+        "age_seconds": 104,
         "committed_at": "2026-12-25T02:50:53-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -812,7 +902,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 17,
+        "age_seconds": 18,
         "committed_at": "2026-12-25T07:52:19Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -1051,7 +1141,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 3046,
+        "age_seconds": 3047,
         "committed_at": "2026-12-25T02:01:50-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -1290,7 +1380,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2793,
+        "age_seconds": 2794,
         "committed_at": "2026-12-25T02:06:03-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -1316,7 +1406,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "3e637551099666c523600a1f93ad1ffe6f03c8a28393999acfff93a5685a72ea",
+  "canonical_digest": "34ad2cc2a29b365bc47486ed9f026229872bba8a8a57de71fb02591c2046d91c",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -1325,11 +1415,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:36.909558+00:00",
+  "generated_at": "2026-12-25T07:52:37.655908+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 20,
-    "latest_event_path": "history/events/evt_ec77bd74bcdb45dba685bacd27ec15e1.json",
+    "history_count": 21,
+    "latest_event_path": "history/events/evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5.json",
     "latest_receipt_path": "operations/receipts/op_f94ec5f0497f4431a46e93b7607f09bd.json",
     "latest_request_path": "operations/requests/op_00f33dfa224f4c59a0ca1f72b8c84a95.json",
     "pending": [
@@ -1404,7 +1494,7 @@
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "f83b2d9bf44b650554e17689ca47252dc860df2d",
+  "source_head": "b50b5666fd5f60ae875699fa98eac30aefd09aa8",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

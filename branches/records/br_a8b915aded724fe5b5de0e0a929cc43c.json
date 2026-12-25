@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Dedicated test vault branch.",
+      "next_context": "Inspect native test inventory and reconcile with current CI.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Project-specific test population and activation not verified.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+          "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+        }
+      ],
+      "what_happened": "Starter package installation reported."
+    },
+    "event_id": "evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5",
+    "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:45:12.502779+00:00",
   "historical_role": "Unknown",

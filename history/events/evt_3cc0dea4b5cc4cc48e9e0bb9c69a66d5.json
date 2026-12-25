@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+  },
+  "after_context": {
+    "description": "Dedicated test vault branch.",
+    "next_context": "Inspect native test inventory and reconcile with current CI.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Project-specific test population and activation not verified.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+        "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      }
+    ],
+    "what_happened": "Starter package installation reported."
+  },
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+  },
+  "before_context": null,
+  "branch_id": "br_a8b915aded724fe5b5de0e0a929cc43c",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:36.909558+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+      "revision": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "f83b2d9bf44b650554e17689ca47252dc860df2d",
+  "id": "evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5",
+  "kind": "context",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+  "recorded_at": "2026-12-25T07:52:36.909558+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}
