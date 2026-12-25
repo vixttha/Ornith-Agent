@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: b721c33fd9e495d5324806fa0909dca1067e226c
+Projection input head: 2d79b65ce82c6ef28d2f3a1e728cdecb6434e808
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;28&#46;393764&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;28&#46;968420&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,8 +33,9 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_7a3fd036fa164624b0250f9519967b35.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_1917c3e2ec5c4b839589c2877d885858.json) — 4 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json) — 5 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 4 · [Latest recorded receipt](../operations/receipts/op_553aefb75f9c46628b3c325530e2665d.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -49,7 +50,7 @@ Recorded branch events: 16. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -95,10 +96,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [classification](../history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json) · 4 event(s) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130 · [tip_changed](../history/events/evt_753e59b700884e90ac6817dae7eb6e98.json) · 2 event(s)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130 · [tip_changed](../history/events/evt_753e59b700884e90ac6817dae7eb6e98.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json)
 - [release&#47;v0&#46;0&#46;1](../branches/records/br_40f2371be7714e2b805d9abaabdc0ddc.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Release / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
