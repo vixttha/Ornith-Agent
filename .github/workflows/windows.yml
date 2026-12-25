@@ -39,3 +39,14 @@ jobs:
       - name: Test profiles without Ollama
         shell: powershell
         run: ./tests/Smoke.ps1
+      - name: Dry-run automated Windows verification pipeline
+        shell: powershell
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'ornith-live-dry-run'
+          ./scripts/verify_windows_live.ps1 -DryRun -OutDir $out
+          if (-not (Test-Path "$out/results.json")) { throw 'Missing results.json' }
+          if (-not (Test-Path "$out/report.md")) { throw 'Missing report.md' }
+          if (-not (Test-Path "$out/evidence-receipt.json")) { throw 'Missing evidence-receipt.json' }
+          $json = Get-Content "$out/results.json" -Raw | ConvertFrom-Json
+          if ($json.mode -ne 'dry_run') { throw 'Unexpected mode' }
+          if ($json.issues.Count -ne 10) { throw "Expected 10 issues, got $($json.issues.Count)" }

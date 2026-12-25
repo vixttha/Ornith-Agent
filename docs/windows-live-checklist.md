@@ -2,6 +2,23 @@
 
 Run these bounded checks on your Windows PC using a **disposable folder and synthetic inputs only**. Never commit personal paths, tokens, session logs, or model weights. Keep offline CI results strictly separate from live results.
 
+## Automated One-Command Pipeline
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify_windows_live.ps1 -IncludeLiveClientProbes
+```
+
+Outputs are automatically redacted and written to `%TEMP%\ornith-live-verify-<timestamp>\`:
+- `results.json` (machine-readable `#1`–`#10` results)
+- `report.md` (human-readable table)
+- `evidence-receipt.json` (SHA-256 digests compatible with `Lydite-Test-Vault` and `Veraphify`)
+
+To validate without running live client probes, pass `-DryRun`. Reconcile with:
+
+```powershell
+python3 scripts/reconcile_live_results.py "<OutDir>\results.json"
+```
+
 ## Pre-check (read-only)
 
 ```powershell
