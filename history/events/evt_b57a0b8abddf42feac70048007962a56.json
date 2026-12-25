@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "catalog-validation-runner",
+    "presence": "present",
+    "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
+  "after_context": {
+    "description": "Temporary public-runner lane for A.R.C.H installation and population.",
+    "next_context": "Preserve runner evidence; no further execution unless authorized.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Finish native population and readback; no recurring schedule.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/Ornith-Agent/commit/95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+        "revision": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+      }
+    ],
+    "what_happened": "Initial installation run reached native validation but failed publishing; canonical branch subsequently exists."
+  },
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "catalog-validation-runner",
+    "presence": "present",
+    "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
+  "before_context": null,
+  "branch_id": "br_32b63265ae634128bc26231429fac2fb",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:41.421539+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+      "revision": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "83ae672ec5c490dd15d6f031ca50f5b81e785ba3",
+  "id": "evt_b57a0b8abddf42feac70048007962a56",
+  "kind": "context",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+  "recorded_at": "2026-12-25T07:52:41.421539+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Temporary public-runner lane for A.R.C.H installation and population.",
+      "next_context": "Preserve runner evidence; no further execution unless authorized.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Finish native population and readback; no recurring schedule.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+          "revision": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+        }
+      ],
+      "what_happened": "Initial installation run reached native validation but failed publishing; canonical branch subsequently exists."
+    },
+    "event_id": "evt_b57a0b8abddf42feac70048007962a56",
+    "revision": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:52:21.816774+00:00",
   "historical_role": "Unknown",
