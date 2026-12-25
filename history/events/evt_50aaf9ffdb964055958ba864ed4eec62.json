@@ -1,0 +1,19 @@
+{
+  "after": {
+    "name": "arch-install-runner",
+    "presence": "absent",
+    "tip": "17a3d0bd09370aac5363952f20a76278838768eb"
+  },
+  "before": {
+    "name": "arch-install-runner",
+    "presence": "present",
+    "tip": "17a3d0bd09370aac5363952f20a76278838768eb"
+  },
+  "branch_id": "br_1867abf998744f20ba092a38bffbb806",
+  "id": "evt_50aaf9ffdb964055958ba864ed4eec62",
+  "kind": "absent",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "recorded_at": "2026-12-25T07:52:21.816774+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

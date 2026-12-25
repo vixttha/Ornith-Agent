@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "catalog-validation-runner",
+    "presence": "present",
+    "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+  },
+  "before": null,
+  "branch_id": "br_32b63265ae634128bc26231429fac2fb",
+  "id": "evt_0c364d45985f4ef9b4bfa40bb6387384",
+  "kind": "discovered",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "recorded_at": "2026-12-25T07:52:21.816774+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

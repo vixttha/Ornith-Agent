@@ -7,8 +7,8 @@
   "id": "br_b8e52393db584cfe9e89ed942713c389",
   "identity_state": "observed",
   "integration": "Unknown",
-  "last_observation": "obs_de4cb8be88d34dc184e598dd6cba1907",
-  "last_seen": "2026-12-25T07:45:12.502779+00:00",
+  "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+  "last_seen": "2026-12-25T07:52:21.816774+00:00",
   "name": "main",
   "possible_predecessors": [],
   "presence": "present",
@@ -18,5 +18,5 @@
   "restrictions": "Unknown",
   "schema_version": 1,
   "system_branch": false,
-  "tip": "70001d88e209efc5b31664c823c442315ecf9bdb"
+  "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
 }
