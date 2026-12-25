@@ -64,7 +64,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 432,
+        "age_seconds": 433,
         "committed_at": "2026-12-25T07:45:13Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -153,7 +153,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 833,
+        "age_seconds": 834,
         "committed_at": "2026-12-25T02:38:32-05:00",
         "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
         "source": "git:bare",
@@ -222,7 +222,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 19,
+        "age_seconds": 20,
         "committed_at": "2026-12-25T02:52:06-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -291,7 +291,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2964,
+        "age_seconds": 2965,
         "committed_at": "2026-12-25T02:03:01-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -550,7 +550,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 92,
+        "age_seconds": 93,
         "committed_at": "2026-12-25T02:50:53-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -639,7 +639,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 6,
+        "age_seconds": 7,
         "committed_at": "2026-12-25T07:52:19Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -672,7 +672,26 @@
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context": {
+        "data": {
+          "description": "Release v0.0.1 historical branch.",
+          "next_context": "Consult release evidence; do not modify release history.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "No new work assigned to this branch.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+              "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+            }
+          ],
+          "what_happened": "Release baseline retained."
+        },
+        "event_id": "evt_052aa6f5ab4b4a78be4bab58e99d99f8",
+        "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      },
+      "context_status": "recorded_current_revision",
       "current_presence": "present",
       "default_branch": false,
       "disposition": "Unknown",
@@ -695,6 +714,77 @@
           "path": "history/events/evt_bd846be1cb3e41eeb1be25f016f319b8.json",
           "recorded_at": "2026-12-25T07:45:12.502779+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "release/v0.0.1",
+            "presence": "present",
+            "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+          },
+          "before": {
+            "name": "release/v0.0.1",
+            "presence": "present",
+            "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+          },
+          "chronology": "occurrence_unavailable",
+          "context_decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "release/v0.0.1",
+              "presence": "present",
+              "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+            },
+            "after_context": {
+              "description": "Release v0.0.1 historical branch.",
+              "next_context": "Consult release evidence; do not modify release history.",
+              "pull_requests": [],
+              "relationships": [],
+              "remaining": "No new work assigned to this branch.",
+              "source_references": [
+                {
+                  "path": null,
+                  "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+                  "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+                }
+              ],
+              "what_happened": "Release baseline retained."
+            },
+            "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+            "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+            "before": {
+              "name": "release/v0.0.1",
+              "presence": "present",
+              "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+            },
+            "before_context": null,
+            "branch_id": "br_40f2371be7714e2b805d9abaabdc0ddc",
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+                "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+                "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+                "source": "GitHub pinned branch and owner project discussion"
+              }
+            ],
+            "expected_head": "467201ffecb458f28be0014f308eb6328f46c3a4",
+            "id": "evt_052aa6f5ab4b4a78be4bab58e99d99f8",
+            "kind": "context",
+            "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+            "occurred_at": null,
+            "previous_context_id": null,
+            "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+            "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+            "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+            "schema_version": 1
+          },
+          "id": "evt_052aa6f5ab4b4a78be4bab58e99d99f8",
+          "kind": "context",
+          "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+          "occurred_at": null,
+          "path": "history/events/evt_052aa6f5ab4b4a78be4bab58e99d99f8.json",
+          "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_40f2371be7714e2b805d9abaabdc0ddc",
@@ -710,7 +800,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 3035,
+        "age_seconds": 3036,
         "committed_at": "2026-12-25T02:01:50-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -780,7 +870,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2782,
+        "age_seconds": 2783,
         "committed_at": "2026-12-25T02:06:03-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -806,7 +896,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "4ba67eb284e76a48077ff9ee4867c30eedbf3325fab115dfa8b4bbedca015316",
+  "canonical_digest": "549daa0a62df646c832b655b68c1ab1928dafce381b400906326bd338308a556",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -815,11 +905,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:25.488462+00:00",
+  "generated_at": "2026-12-25T07:52:26.070122+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 14,
-    "latest_event_path": "history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json",
+    "history_count": 15,
+    "latest_event_path": "history/events/evt_052aa6f5ab4b4a78be4bab58e99d99f8.json",
     "latest_receipt_path": "operations/receipts/op_aba2abc8a97748ad9a3ccb78300dbaa8.json",
     "latest_request_path": "operations/requests/op_158a36e5ab6947ef8a7e1bf19072342c.json",
     "pending": [
@@ -894,7 +984,7 @@
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "467201ffecb458f28be0014f308eb6328f46c3a4",
+  "source_head": "097994a14ae9483f1f4d7870c87ab694c06d83a7",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

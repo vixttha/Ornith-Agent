@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "release/v0.0.1",
+    "presence": "present",
+    "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "after_context": {
+    "description": "Release v0.0.1 historical branch.",
+    "next_context": "Consult release evidence; do not modify release history.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "No new work assigned to this branch.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+        "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      }
+    ],
+    "what_happened": "Release baseline retained."
+  },
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "release/v0.0.1",
+    "presence": "present",
+    "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "before_context": null,
+  "branch_id": "br_40f2371be7714e2b805d9abaabdc0ddc",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+      "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "467201ffecb458f28be0014f308eb6328f46c3a4",
+  "id": "evt_052aa6f5ab4b4a78be4bab58e99d99f8",
+  "kind": "context",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+  "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

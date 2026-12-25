@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Release v0.0.1 historical branch.",
+      "next_context": "Consult release evidence; do not modify release history.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "No new work assigned to this branch.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+          "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+        }
+      ],
+      "what_happened": "Release baseline retained."
+    },
+    "event_id": "evt_052aa6f5ab4b4a78be4bab58e99d99f8",
+    "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:45:12.502779+00:00",
   "historical_role": "Unknown",
