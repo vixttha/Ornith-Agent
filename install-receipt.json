@@ -1,0 +1,13 @@
+{
+  "source": "vixttha/Provenistem",
+  "source_commit": "9e0308b01b1276869eeb3021b748da3677ff4ce5",
+  "release": "v0.0.2.32",
+  "profile": "full",
+  "target": "vixttha/Ornith-Agent",
+  "branch": "Provenistem",
+  "baseline": "b0cf95a0497c71e77b7f11073947552a6ad547ff",
+  "manifest_sha256": "c1a5ce5626d35bac75690944dcd61399c28aa490747bf36bd52334f75d556c84",
+  "full_archive_sha256": "41ecebb911c94e024a997eef5dc385641888781dab3704ee42f197fe79fcb3b8",
+  "verification": "Reconstructed deterministic ZIP and release receipts from exact pinned source; all published asset digests matched GitHub release metadata; native preflight reported NEW_DESTINATION and blank catalog check passed.",
+  "payload_files": 35
+}

@@ -1,0 +1,218 @@
+{
+  "digest_algorithm": "sha256",
+  "files": [
+    {
+      "group": "basic",
+      "path": "LIBRARY-AGENT-GUIDE.md",
+      "sha256": "686006ad06b3237c8789967ad2c5c5ba5f501a0d7e8e0f0b1f1c051b27c24b83",
+      "size_bytes": 84459
+    },
+    {
+      "group": "basic",
+      "path": "LICENSE",
+      "sha256": "9eb48619fbc193ab7bb327b090cfcc703000265b83e670f81f231d0b1c43c56e",
+      "size_bytes": 3593
+    },
+    {
+      "group": "basic",
+      "path": "MIT-LICENSE.md",
+      "sha256": "c12fd1b8185dd55dc131bce9529719650d928b3b2d92016d721ff8258e083c93",
+      "size_bytes": 1087
+    },
+    {
+      "group": "basic",
+      "path": "PROVENISTEM-LICENSE.md",
+      "sha256": "9eb48619fbc193ab7bb327b090cfcc703000265b83e670f81f231d0b1c43c56e",
+      "size_bytes": 3593
+    },
+    {
+      "group": "basic",
+      "path": "PROVENISTEM-NOTICE.md",
+      "sha256": "c4df793c4b4f6f808c931f0d8c9f8d39fa00aafaeb6a337b3ebab07fa51e68af",
+      "size_bytes": 10238
+    },
+    {
+      "group": "basic",
+      "path": "README.md",
+      "sha256": "68258b8632ce9fa57510b8ad46a7b33da9a52ff56aae5c4e0757b607852eae49",
+      "size_bytes": 35008
+    },
+    {
+      "group": "basic",
+      "path": "docs/ADOPTION.md",
+      "sha256": "743b45ddaf9ac198189eb582a9932b68ed680efcfd02913dbb4afc0c82557624",
+      "size_bytes": 26591
+    },
+    {
+      "group": "basic",
+      "path": "docs/ISOLATION.md",
+      "sha256": "0ca7d5bb1e4527d97aad96333d50ec98905b841336f2d21e738b44cdf1c07730",
+      "size_bytes": 1939
+    },
+    {
+      "group": "basic",
+      "path": "docs/LIFECYCLE.md",
+      "sha256": "f4aaf437a2c9a1cd5f6fa7411652dbe325ec8743274d026f3ce9dc053a10cd13",
+      "size_bytes": 1699
+    },
+    {
+      "group": "basic",
+      "path": "docs/ONE-WAY-BOUNDARY.md",
+      "sha256": "85f4d468e75121d0a311aebd26df9ca93be9e0ba10e56278e8689873f40a6a10",
+      "size_bytes": 5024
+    },
+    {
+      "group": "basic",
+      "path": "docs/PORTABILITY-AND-MODULE-CONTRACT.json",
+      "sha256": "5f893c6fc22746d26cf20f9c5dee6069fb1d2604efec905d0336aeecbee56a89",
+      "size_bytes": 2795
+    },
+    {
+      "group": "basic",
+      "path": "docs/PORTABILITY-AND-MODULE-CONTRACT.md",
+      "sha256": "611c2393362bcfa58eb7593167e344de6f2d4a589347bce42b1e06f9a6d103f4",
+      "size_bytes": 8196
+    },
+    {
+      "group": "basic",
+      "path": "docs/PRODUCT-SCOPE-LOCK.md",
+      "sha256": "792548b23500f345e8157f97e6496d1ead1a18a80fb79789ccd5b98bf28f18e0",
+      "size_bytes": 4691
+    },
+    {
+      "group": "basic",
+      "path": "docs/PROVENANCE.md",
+      "sha256": "34a329ff5ccd6193e021990b81866d1c68aab2bd2d52ed22da695b4b5cf502e3",
+      "size_bytes": 2226
+    },
+    {
+      "group": "basic",
+      "path": "features/INDEX.md",
+      "sha256": "98fb55cad0d309f3a6d80e80d1893e951d4f6a6bc87caba483849e072c81c2fb",
+      "size_bytes": 282
+    },
+    {
+      "group": "basic",
+      "path": "features/README.md",
+      "sha256": "03100cbf38adafdd3a0df05f6766de4aacecf2a313ba9bd8b5a2763880f90e0e",
+      "size_bytes": 883
+    },
+    {
+      "group": "basic",
+      "path": "features/records/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "group": "basic",
+      "path": "features/schema/v1/feature.schema.json",
+      "sha256": "a8ca6f97b3df86429ca57e921dbb239d297d71c192ec545cf020d8dc139f9c41",
+      "size_bytes": 3412
+    },
+    {
+      "group": "basic",
+      "path": "ideas/INDEX.md",
+      "sha256": "e68daa2305529e76cb05f40d452333a805b1ef6be91c08af0b332ab53bb1b236",
+      "size_bytes": 270
+    },
+    {
+      "group": "basic",
+      "path": "ideas/README.md",
+      "sha256": "a243c7874685197d1e15c5e2034369c066f8738af3afdbbdd4c6f17d11562371",
+      "size_bytes": 784
+    },
+    {
+      "group": "basic",
+      "path": "ideas/records/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "group": "basic",
+      "path": "ideas/schema/v1/idea.schema.json",
+      "sha256": "c20f82dc30df06075c138b0e6560f029d0e9b7744b2f9c55ec33fdebb7229c30",
+      "size_bytes": 5213
+    },
+    {
+      "group": "basic",
+      "path": "templates/feature.example.json",
+      "sha256": "9d00cb57e560644bb5b6be70b97440c65d292b3ff59d7e00b7ca35a4a0218629",
+      "size_bytes": 516
+    },
+    {
+      "group": "basic",
+      "path": "templates/idea.example.json",
+      "sha256": "0435e2367d3b483059cfa59564236e002fc9c697b0aa8d4968539170712cb75c",
+      "size_bytes": 707
+    },
+    {
+      "group": "full",
+      "path": "tests/test_adopter_profiles.py",
+      "sha256": "31dd186548d3ca28e42e4025e470b6b3a8d2232a6a2adec0f99b2c4c4f074559",
+      "size_bytes": 88674
+    },
+    {
+      "group": "full",
+      "path": "tests/test_hardening.py",
+      "sha256": "81cb0c166d593464590e4f70997fa36cc0faea385608ff757970074ad3bba465",
+      "size_bytes": 88025
+    },
+    {
+      "group": "full",
+      "path": "tests/test_library.py",
+      "sha256": "5c1675fd35ed5fe01a9c289ac441feb913c29a39b39eb527d36db442094446f7",
+      "size_bytes": 175754
+    },
+    {
+      "group": "full",
+      "path": "tests/test_modularity_contract.py",
+      "sha256": "2af16447ad5111f26fb8aaf5dd7d9403085c598a2d15f83b4c3a9afa3c390707",
+      "size_bytes": 9865
+    },
+    {
+      "group": "full",
+      "path": "tests/test_one_way_boundary.py",
+      "sha256": "b1b1ef6d624806c8ce9f5ab389351afd5946ea15b099a604c7095af96917f51a",
+      "size_bytes": 4429
+    },
+    {
+      "group": "full",
+      "path": "tests/test_unicode_index_integrity.py",
+      "sha256": "5ea64227eb96e5ceff212c3003621433f7905274ba16e176a96ced5231cd5667",
+      "size_bytes": 38539
+    },
+    {
+      "group": "full",
+      "path": "tests/test_v002_six_team_repairs.py",
+      "sha256": "0c4b666b143f4ad804e642f42f35df447fff6cc15d37c0b21bc0ccdd54c814c9",
+      "size_bytes": 9790
+    },
+    {
+      "group": "tools",
+      "path": "tools/adopter.py",
+      "sha256": "925b92e1c09bc0ed3c3dfc18d435f54b803ac3cc95601d8d6990a454edeb967d",
+      "size_bytes": 20085
+    },
+    {
+      "group": "tools",
+      "path": "tools/library.py",
+      "sha256": "2924f91676eac074ab3d45d7bf3aa03835dc84426213878969516c92bfc24d61",
+      "size_bytes": 259504
+    },
+    {
+      "group": "tools",
+      "path": "tools/license_guard.py",
+      "sha256": "50b0d06b0ec8e6e92e85e6d9ed256d9ffdd599b3fdf8ab2962585ad7fa4b80bf",
+      "size_bytes": 830
+    }
+  ],
+  "manifest_path": "DISTRIBUTION-MANIFEST.json",
+  "product": "Provenistem",
+  "profiles": {
+    "basic": 25,
+    "full": 35,
+    "tools": 28
+  },
+  "schema": "provenistem/distribution-manifest/v1",
+  "version": "v0.0.2.32"
+}
