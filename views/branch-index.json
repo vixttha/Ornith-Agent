@@ -64,7 +64,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 431,
+        "age_seconds": 432,
         "committed_at": "2026-12-25T07:45:13Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -153,7 +153,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 832,
+        "age_seconds": 833,
         "committed_at": "2026-12-25T02:38:32-05:00",
         "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
         "source": "git:bare",
@@ -222,7 +222,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 18,
+        "age_seconds": 19,
         "committed_at": "2026-12-25T02:52:06-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -291,7 +291,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2963,
+        "age_seconds": 2964,
         "committed_at": "2026-12-25T02:03:01-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -550,7 +550,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 91,
+        "age_seconds": 92,
         "committed_at": "2026-12-25T02:50:53-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -639,7 +639,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 5,
+        "age_seconds": 6,
         "committed_at": "2026-12-25T07:52:19Z",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -666,7 +666,9 @@
     },
     {
       "activity": "Unknown",
-      "attention": [],
+      "attention": [
+        "metadata_operation_reconciliation_required"
+      ],
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
@@ -708,13 +710,14 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 3034,
+        "age_seconds": 3035,
         "committed_at": "2026-12-25T02:01:50-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
       },
+      "pending_metadata_operation_path": "operations/requests/op_158a36e5ab6947ef8a7e1bf19072342c.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -777,7 +780,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2781,
+        "age_seconds": 2782,
         "committed_at": "2026-12-25T02:06:03-05:00",
         "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
         "source": "git:bare",
@@ -803,7 +806,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "6b444ec390eb900e5418b5821ae148dbdd14f6adb84965e9603485e78671336f",
+  "canonical_digest": "4ba67eb284e76a48077ff9ee4867c30eedbf3325fab115dfa8b4bbedca015316",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -812,16 +815,22 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:24.970627+00:00",
+  "generated_at": "2026-12-25T07:52:25.488462+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
     "history_count": 14,
     "latest_event_path": "history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json",
     "latest_receipt_path": "operations/receipts/op_aba2abc8a97748ad9a3ccb78300dbaa8.json",
-    "latest_request_path": "operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json",
-    "pending": [],
+    "latest_request_path": "operations/requests/op_158a36e5ab6947ef8a7e1bf19072342c.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_158a36e5ab6947ef8a7e1bf19072342c.json"
+      }
+    ],
     "receipt_count": 2,
-    "request_count": 2
+    "request_count": 3
   },
   "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
   "last_successful_observation_at": "2026-12-25T07:52:21.816774+00:00",
@@ -881,11 +890,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "184f062cbf50b9443475997a8f1db412eaee3071",
+  "source_head": "467201ffecb458f28be0014f308eb6328f46c3a4",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
