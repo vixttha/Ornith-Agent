@@ -65,9 +65,11 @@ class LivePipelineTests(unittest.TestCase):
         self.assertIn("System.Diagnostics.Process", self.ps1)
         self.assertIn("Stop-ProcessTree", self.ps1)
         self.assertIn("/T /F /PID", self.ps1)
-        # Progress reporting + sequential contention checks + persistence snapshot
+        # Progress reporting + sequential contention prevention + persistence snapshot
         self.assertIn("Write-ProgressStep", self.ps1)
         self.assertIn("Get-OllamaContentionReport", self.ps1)
+        self.assertIn("Ensure-ModelSlotAvailable", self.ps1)
+        self.assertIn("OrnithAgentLocalModelVerify", self.ps1)
         self.assertIn("Get-PersistenceSnapshot", self.ps1)
 
     def test_dry_run_is_never_accepted_for_v002_release(self) -> None:

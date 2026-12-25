@@ -3,7 +3,8 @@ param(
     [string]$OutDir = "",
     [int]$TimeoutSec = 90,
     [switch]$DryRun,
-    [switch]$IncludeLiveClientProbes
+    [switch]$IncludeLiveClientProbes,
+    [switch]$AllowModelUnload
 )
 
 $ErrorActionPreference = 'Stop'
@@ -350,6 +351,64 @@ function Get-OllamaContentionReport([string]$Endpoint, [string]$ExpectedModel) {
     return $report
 }
 
+function Ensure-ModelSlotAvailable {
+    param(
+        [string]$Endpoint,
+        [string]$ExpectedModel,
+        [switch]$AllowUnload,
+        [int]$WaitSec = 45
+    )
+    $report = Get-OllamaContentionReport -Endpoint $Endpoint -ExpectedModel $ExpectedModel
+    $report['prevention_action'] = 'none'
+    $report['unloaded_models'] = @()
+    $report['blocked'] = $false
+
+    if (-not $report.checked -or -not $report.conflict) {
+        return $report
+    }
+
+    if (-not $AllowUnload) {
+        $report.blocked = $true
+        $report.prevention_action = 'blocked_due_to_conflict'
+        $report.note = "$($report.note) (blocked to prevent model thrashing; pass -AllowModelUnload to evict cached conflicting model safely)"
+        return $report
+    }
+
+    # Safely evict conflicting cached models (does not modify configs, sessions, or model files)
+    $psResp = Invoke-RestMethod -Uri "$Endpoint/api/ps" -TimeoutSec 5 -ErrorAction Stop
+    $unloaded = @()
+    foreach ($m in @($psResp.models)) {
+        $mName = [string]$m.name
+        if ($mName -and ($mName -ne $ExpectedModel)) {
+            $body = @{ model = $mName; keep_alive = 0; stream = $false } | ConvertTo-Json
+            try {
+                $null = Invoke-RestMethod -Uri "$Endpoint/api/generate" -Method Post -ContentType 'application/json' -Body $body -TimeoutSec 15 -ErrorAction Stop
+                $unloaded += $mName
+            } catch {}
+        }
+    }
+    $report.unloaded_models = $unloaded
+
+    # Poll /api/ps until conflicting models are confirmed unloaded
+    $deadline = (Get-Date).AddSeconds($WaitSec)
+    while ((Get-Date) -lt $deadline) {
+        $check = Get-OllamaContentionReport -Endpoint $Endpoint -ExpectedModel $ExpectedModel
+        if ($check.checked -and -not $check.conflict) {
+            $report.prevention_action = 'unloaded_conflicting_model'
+            $report.conflict = $false
+            $report.active_models = $check.active_models
+            $report.note = "Unloaded conflicting model(s): $($unloaded -join ', '); slot clear for $ExpectedModel"
+            return $report
+        }
+        Start-Sleep -Milliseconds 500
+    }
+
+    $report.blocked = $true
+    $report.prevention_action = 'unload_timeout'
+    $report.note = "Timed out waiting to clear conflicting model(s): $($unloaded -join ', ')"
+    return $report
+}
+
 function Get-FileSha256([string]$Path) {
     return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
 }
@@ -412,7 +471,8 @@ function Invoke-LiveVerification {
         [string]$OutDir = "",
         [int]$TimeoutSec = 90,
         [switch]$DryRun,
-        [switch]$IncludeLiveClientProbes
+        [switch]$IncludeLiveClientProbes,
+        [switch]$AllowModelUnload
     )
 
     $repoRoot = Resolve-RepoRoot $PSScriptRoot
@@ -578,26 +638,30 @@ function Invoke-LiveVerification {
             }
             Write-ProgressStep $step 10 "Done #9: status=$($e.status) disposition=$($e.disposition) evidence=$($e.evidence_kind) elapsed=$($e.elapsed_ms)ms"
 
-            # Issue #8: sequential contention pre-check + bounded /api/generate probe
+            # Issue #8: sequential contention prevention + bounded /api/generate probe
             $step++
-            Write-ProgressStep $step 10 'Starting #8: Sequential resource contention check and /api/generate probe'
+            Write-ProgressStep $step 10 'Starting #8: Sequential contention prevention and /api/generate probe'
             if ($ollamaReachable) {
-                $c8 = Get-OllamaContentionReport -Endpoint $endpoint -ExpectedModel 'ornith-local:9b'
+                $c8 = Ensure-ModelSlotAvailable -Endpoint $endpoint -ExpectedModel 'ornith-local:9b' -AllowUnload:$AllowModelUnload
                 $contentionSnapshots['issue_8'] = $c8
-                Write-Host "    Contention check (#8): conflict=$($c8.conflict) | $($c8.note)"
-                $sw = [Diagnostics.Stopwatch]::StartNew()
-                try {
-                    $body = @{ model = 'ornith-local:9b'; prompt = 'Reply with OK.'; stream = $false; think = $false; options = @{ num_predict = 8; seed = 42 } } | ConvertTo-Json -Depth 5
-                    $gen = Invoke-RestMethod -Uri "$endpoint/api/generate" -Method Post -ContentType 'application/json' -Body $body -TimeoutSec $TimeoutSec -ErrorAction Stop
-                    $sw.Stop()
-                    $detail8 = "Live prompt_eval_count=$($gen.prompt_eval_count), eval_count=$($gen.eval_count), eval_duration_ns=$($gen.eval_duration), contention_conflict=$($c8.conflict) ($($c8.note))."
-                    $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'pass' -Disposition 'verified_workaround' -EvidenceKind 'runtime_verified' -Detail $detail8 -ElapsedMs ([int]$sw.ElapsedMilliseconds) -ExitCode 0 -TimedOut $false
-                } catch {
-                    $sw.Stop()
-                    $errMsg = $_.Exception.Message
-                    $isTimeout = ($errMsg -match 'timed out|timeout|operation has timed out')
-                    $detail8 = "Ollama /api/generate failed: timed_out=$isTimeout contention_conflict=$($c8.conflict) ($($c8.note)) error=$errMsg"
-                    $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'fail' -Disposition 'unresolved_failure' -EvidenceKind 'runtime_verified' -Detail $detail8 -ElapsedMs ([int]$sw.ElapsedMilliseconds) -ExitCode -1 -TimedOut $isTimeout
+                Write-Host "    Contention guard (#8): action=$($c8.prevention_action) blocked=$($c8.blocked) | $($c8.note)"
+                if ($c8.blocked) {
+                    $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'blocked' -Disposition 'pending_live_run' -EvidenceKind 'contention_blocked' -Detail "Contention prevented overlapping probe: $($c8.note)"
+                } else {
+                    $sw = [Diagnostics.Stopwatch]::StartNew()
+                    try {
+                        $body = @{ model = 'ornith-local:9b'; prompt = 'Reply with OK.'; stream = $false; think = $false; options = @{ num_predict = 8; seed = 42 } } | ConvertTo-Json -Depth 5
+                        $gen = Invoke-RestMethod -Uri "$endpoint/api/generate" -Method Post -ContentType 'application/json' -Body $body -TimeoutSec $TimeoutSec -ErrorAction Stop
+                        $sw.Stop()
+                        $detail8 = "Live prompt_eval_count=$($gen.prompt_eval_count), eval_count=$($gen.eval_count), eval_duration_ns=$($gen.eval_duration), contention_action=$($c8.prevention_action) ($($c8.note))."
+                        $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'pass' -Disposition 'verified_workaround' -EvidenceKind 'runtime_verified' -Detail $detail8 -ElapsedMs ([int]$sw.ElapsedMilliseconds) -ExitCode 0 -TimedOut $false
+                    } catch {
+                        $sw.Stop()
+                        $errMsg = $_.Exception.Message
+                        $isTimeout = ($errMsg -match 'timed out|timeout|operation has timed out')
+                        $detail8 = "Ollama /api/generate failed: timed_out=$isTimeout contention_action=$($c8.prevention_action) ($($c8.note)) error=$errMsg"
+                        $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'fail' -Disposition 'unresolved_failure' -EvidenceKind 'runtime_verified' -Detail $detail8 -ElapsedMs ([int]$sw.ElapsedMilliseconds) -ExitCode -1 -TimedOut $isTimeout
+                    }
                 }
             } else {
                 $e = Add-IssueResult -List $issues -Number 8 -Title 'Add opt-in tool discovery with a measured prompt budget' -Status 'skipped' -Disposition 'pending_live_run' -EvidenceKind 'skipped' -Detail 'Ollama not reachable at http://127.0.0.1:11434.'
@@ -613,15 +677,19 @@ function Invoke-LiveVerification {
             $step++
             Write-ProgressStep $step 10 'Starting #1: Codex workspace file read probe (sequential)'
             if ($IncludeLiveClientProbes -and $ollamaReachable -and $clients.codex.installed) {
-                $c1 = Get-OllamaContentionReport -Endpoint $endpoint -ExpectedModel 'ornith-local:9b'
+                $c1 = Ensure-ModelSlotAvailable -Endpoint $endpoint -ExpectedModel 'ornith-local:9b' -AllowUnload:$AllowModelUnload
                 $contentionSnapshots['issue_1'] = $c1
-                Write-Host "    Contention check (#1): conflict=$($c1.conflict) | $($c1.note)"
-                $codexWrapper = Join-Path $repoRoot 'ornith-codex.cmd'
-                $cx = Invoke-BoundedCommand -FilePath $codexWrapper -Arguments @('exec', '--skip-git-repo-check', '-') -WorkingDir $sandbox -LimitSec $TimeoutSec -StdinText "Read input.txt and reply only with its value.`n"
-                $status1 = if ($cx.ok -and -not $cx.timed_out -and $cx.stdout -match 'OK_42') { 'pass' } elseif ($cx.stderr -match 'Access is denied|denied') { 'blocked' } else { 'fail' }
-                $disp1 = if ($status1 -eq 'pass') { 'fixed' } elseif ($status1 -eq 'blocked') { 'documented_upstream_blocker' } else { 'unresolved_failure' }
-                $detail1 = "exit=$($cx.exit_code) timed_out=$($cx.timed_out) contention_conflict=$($c1.conflict) ($($c1.note)) stderr=$($cx.stderr.Trim())"
-                $e = Add-IssueResult -List $issues -Number 1 -Title 'Codex denies workspace file reads on Windows' -Status $status1 -Disposition $disp1 -EvidenceKind 'runtime_verified' -Detail $detail1 -ElapsedMs $cx.elapsed_ms -ExitCode $cx.exit_code -TimedOut $cx.timed_out
+                Write-Host "    Contention guard (#1): action=$($c1.prevention_action) blocked=$($c1.blocked) | $($c1.note)"
+                if ($c1.blocked) {
+                    $e = Add-IssueResult -List $issues -Number 1 -Title 'Codex denies workspace file reads on Windows' -Status 'blocked' -Disposition 'pending_live_run' -EvidenceKind 'contention_blocked' -Detail "Contention prevented overlapping probe: $($c1.note)"
+                } else {
+                    $codexWrapper = Join-Path $repoRoot 'ornith-codex.cmd'
+                    $cx = Invoke-BoundedCommand -FilePath $codexWrapper -Arguments @('exec', '--skip-git-repo-check', '-') -WorkingDir $sandbox -LimitSec $TimeoutSec -StdinText "Read input.txt and reply only with its value.`n"
+                    $status1 = if ($cx.ok -and -not $cx.timed_out -and $cx.stdout -match 'OK_42') { 'pass' } elseif ($cx.stderr -match 'Access is denied|denied') { 'blocked' } else { 'fail' }
+                    $disp1 = if ($status1 -eq 'pass') { 'fixed' } elseif ($status1 -eq 'blocked') { 'documented_upstream_blocker' } else { 'unresolved_failure' }
+                    $detail1 = "exit=$($cx.exit_code) timed_out=$($cx.timed_out) contention_action=$($c1.prevention_action) ($($c1.note)) stderr=$($cx.stderr.Trim())"
+                    $e = Add-IssueResult -List $issues -Number 1 -Title 'Codex denies workspace file reads on Windows' -Status $status1 -Disposition $disp1 -EvidenceKind 'runtime_verified' -Detail $detail1 -ElapsedMs $cx.elapsed_ms -ExitCode $cx.exit_code -TimedOut $cx.timed_out
+                }
             } else {
                 $e = Add-IssueResult -List $issues -Number 1 -Title 'Codex denies workspace file reads on Windows' -Status 'skipped' -Disposition 'pending_live_run' -EvidenceKind 'skipped' -Detail 'Pass -IncludeLiveClientProbes with Ollama and Codex running to execute.'
             }
@@ -631,28 +699,48 @@ function Invoke-LiveVerification {
             $step++
             Write-ProgressStep $step 10 'Starting #3: Claude Code bounded output probe (sequential)'
             if ($IncludeLiveClientProbes -and $ollamaReachable -and $clients.claude.installed) {
-                $c3 = Get-OllamaContentionReport -Endpoint $endpoint -ExpectedModel 'ornith-local:9b'
+                $c3 = Ensure-ModelSlotAvailable -Endpoint $endpoint -ExpectedModel 'ornith-local:9b' -AllowUnload:$AllowModelUnload
                 $contentionSnapshots['issue_3'] = $c3
-                Write-Host "    Contention check (#3): conflict=$($c3.conflict) | $($c3.note)"
-                $claudeWrapper = Join-Path $repoRoot 'ornith-claude.cmd'
-                $cl = Invoke-BoundedCommand -FilePath $claudeWrapper -Arguments @('-p', 'Reply with exactly OK.') -WorkingDir $sandbox -LimitSec $TimeoutSec
-                $hashAfter = Get-FileSha256 $inputFile
-                $unmodified = ($hashAfter -eq $inputHashBefore)
-                $status3 = if ($cl.ok -and $unmodified -and -not $cl.timed_out) { 'pass' } else { 'fail' }
-                $disp3 = if ($status3 -eq 'pass') { 'verified_workaround' } else { 'unresolved_failure' }
-                $detail3 = "exit=$($cl.exit_code) timed_out=$($cl.timed_out) fixture_intact=$unmodified contention_conflict=$($c3.conflict) ($($c3.note)) stderr=$($cl.stderr.Trim())"
-                $e = Add-IssueResult -List $issues -Number 3 -Title 'Claude Code generates excessively on repetitive input' -Status $status3 -Disposition $disp3 -EvidenceKind 'runtime_verified' -Detail $detail3 -ElapsedMs $cl.elapsed_ms -ExitCode $cl.exit_code -TimedOut $cl.timed_out
+                Write-Host "    Contention guard (#3): action=$($c3.prevention_action) blocked=$($c3.blocked) | $($c3.note)"
+                if ($c3.blocked) {
+                    $e = Add-IssueResult -List $issues -Number 3 -Title 'Claude Code generates excessively on repetitive input' -Status 'blocked' -Disposition 'pending_live_run' -EvidenceKind 'contention_blocked' -Detail "Contention prevented overlapping probe: $($c3.note)"
+                } else {
+                    $claudeWrapper = Join-Path $repoRoot 'ornith-claude.cmd'
+                    $cl = Invoke-BoundedCommand -FilePath $claudeWrapper -Arguments @('-p', 'Reply with exactly OK.') -WorkingDir $sandbox -LimitSec $TimeoutSec
+                    $hashAfter = Get-FileSha256 $inputFile
+                    $unmodified = ($hashAfter -eq $inputHashBefore)
+                    $status3 = if ($cl.ok -and $unmodified -and -not $cl.timed_out) { 'pass' } else { 'fail' }
+                    $disp3 = if ($status3 -eq 'pass') { 'verified_workaround' } else { 'unresolved_failure' }
+                    $detail3 = "exit=$($cl.exit_code) timed_out=$($cl.timed_out) fixture_intact=$unmodified contention_action=$($c3.prevention_action) ($($c3.note)) stderr=$($cl.stderr.Trim())"
+                    $e = Add-IssueResult -List $issues -Number 3 -Title 'Claude Code generates excessively on repetitive input' -Status $status3 -Disposition $disp3 -EvidenceKind 'runtime_verified' -Detail $detail3 -ElapsedMs $cl.elapsed_ms -ExitCode $cl.exit_code -TimedOut $cl.timed_out
+                }
             } else {
                 $e = Add-IssueResult -List $issues -Number 3 -Title 'Claude Code generates excessively on repetitive input' -Status 'skipped' -Disposition 'pending_live_run' -EvidenceKind 'skipped' -Detail 'Pass -IncludeLiveClientProbes with Ollama and Claude running to execute.'
             }
             Write-ProgressStep $step 10 "Done #3: status=$($e.status) disposition=$($e.disposition) evidence=$($e.evidence_kind) exit=$($e.exit_code) timed_out=$($e.timed_out) elapsed=$($e.elapsed_ms)ms"
 
-            # Issue #4: Compaction verification explicitly marked not_implemented (never silently passed)
+            # Issue #4: Claude Code compaction probe via ephemeral loopback mock Anthropic server
             $step++
-            Write-ProgressStep $step 10 'Starting #4: Claude Code compaction verification status'
-            $offlineNote = 'Live mock Anthropic endpoint compaction-trigger verification is not yet implemented in verify_windows_live.ps1.'
-            $e = Add-IssueResult -List $issues -Number 4 -Title 'Verify Claude Code compaction against the actual 16K window' -Status 'not_implemented' -Disposition 'pending_live_run' -EvidenceKind 'not_implemented' -Detail $offlineNote
-            Write-ProgressStep $step 10 "Done #4: status=$($e.status) disposition=$($e.disposition) evidence=$($e.evidence_kind)"
+            Write-ProgressStep $step 10 'Starting #4: Claude Code compaction mock-endpoint probe'
+            $probeScript = Join-Path $repoRoot 'scripts\probe_claude_compaction.py'
+            $pyCmd = Get-Command -Name 'python.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($IncludeLiveClientProbes -and $clients.claude.installed -and $pyCmd -and (Test-Path -LiteralPath $probeScript)) {
+                $pr = Invoke-BoundedCommand -FilePath $pyCmd.Source -Arguments @($probeScript, '--timeout-sec', '30') -WorkingDir $repoRoot -LimitSec 40
+                if ($pr.ok -and $pr.stdout.Trim()) {
+                    try {
+                        $pj = $pr.stdout | ConvertFrom-Json
+                        $detail4 = "Mock loopback probe ok: requests=$($pj.requests_observed) max_payload_bytes=$($pj.max_payload_bytes) max_estimated_tokens=$($pj.max_estimated_tokens) compaction_trigger_observed=$($pj.compaction_trigger_observed) exit=$($pj.exit_code)."
+                        $e = Add-IssueResult -List $issues -Number 4 -Title 'Verify Claude Code compaction against the actual 16K window' -Status 'incomplete' -Disposition 'pending_live_run' -EvidenceKind 'partial_runtime' -Detail $detail4 -ElapsedMs $pr.elapsed_ms -ExitCode $pj.exit_code -TimedOut ([bool]$pj.timed_out)
+                    } catch {
+                        $e = Add-IssueResult -List $issues -Number 4 -Title 'Verify Claude Code compaction against the actual 16K window' -Status 'fail' -Disposition 'unresolved_failure' -EvidenceKind 'runtime_verified' -Detail "Unparseable probe output: $($pr.stdout.Trim())" -ElapsedMs $pr.elapsed_ms -ExitCode $pr.exit_code -TimedOut $pr.timed_out
+                    }
+                } else {
+                    $e = Add-IssueResult -List $issues -Number 4 -Title 'Verify Claude Code compaction against the actual 16K window' -Status 'fail' -Disposition 'unresolved_failure' -EvidenceKind 'runtime_verified' -Detail "Compaction probe failed: exit=$($pr.exit_code) timed_out=$($pr.timed_out) stderr=$($pr.stderr.Trim())" -ElapsedMs $pr.elapsed_ms -ExitCode $pr.exit_code -TimedOut $pr.timed_out
+                }
+            } else {
+                $e = Add-IssueResult -List $issues -Number 4 -Title 'Verify Claude Code compaction against the actual 16K window' -Status 'not_implemented' -Disposition 'pending_live_run' -EvidenceKind 'not_implemented' -Detail 'Pass -IncludeLiveClientProbes with claude.exe and python installed to run scripts/probe_claude_compaction.py.'
+            }
+            Write-ProgressStep $step 10 "Done #4: status=$($e.status) disposition=$($e.disposition) evidence=$($e.evidence_kind) exit=$($e.exit_code) elapsed=$($e.elapsed_ms)ms"
 
             # Issue #6: Hermes config inspection (config_only — NEVER treated as verified runtime behavior)
             $step++
@@ -764,5 +852,16 @@ function Invoke-LiveVerification {
 }
 
 if ($MyInvocation.InvocationName -ne '.') {
-    Invoke-LiveVerification -OutDir $OutDir -TimeoutSec $TimeoutSec -DryRun:$DryRun -IncludeLiveClientProbes:$IncludeLiveClientProbes
+    $mutex = New-Object System.Threading.Mutex($false, 'Local\OrnithAgentLocalModelVerify')
+    $acquired = $false
+    try {
+        $acquired = $mutex.WaitOne(0)
+        if (-not $acquired) {
+            throw 'Another Ornith-Agent verification run is already active (mutex Local\OrnithAgentLocalModelVerify).'
+        }
+        Invoke-LiveVerification -OutDir $OutDir -TimeoutSec $TimeoutSec -DryRun:$DryRun -IncludeLiveClientProbes:$IncludeLiveClientProbes -AllowModelUnload:$AllowModelUnload
+    } finally {
+        if ($acquired) { try { $mutex.ReleaseMutex() } catch {} }
+        $mutex.Dispose()
+    }
 }

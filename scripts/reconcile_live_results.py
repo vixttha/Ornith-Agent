@@ -27,6 +27,8 @@ NON_RUNTIME_EVIDENCE = frozenset({
     "missing",
     "runtime_reproduced",
     "partial_persistence",
+    "partial_runtime",
+    "contention_blocked",
     "incomplete",
 })
 SUBPROCESS_REQUIRED_EXIT_ISSUES = frozenset({1, 2, 3, 10})

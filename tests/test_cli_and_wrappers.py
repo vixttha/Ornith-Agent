@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import io
 import json
+import os
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -14,6 +16,26 @@ from tools.coord_lock import file_lock_acquire, file_lock_release
 from tools.hardware_optimizer import main as optimizer_main
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _find_bash() -> str:
+    """Find a working bash binary (preferring Git Bash over the WindowsApps WSL stub)."""
+    candidates: list[str] = []
+    if os.name == "nt":
+        for root_env in ("ProgramFiles", "ProgramW6432", "ProgramFiles(x86)"):
+            base = os.environ.get(root_env)
+            if base:
+                candidates.append(str(Path(base) / "Git" / "bin" / "bash.exe"))
+                candidates.append(str(Path(base) / "Git" / "usr" / "bin" / "bash.exe"))
+    found = shutil.which("bash")
+    if found and "windowsapps" not in found.lower():
+        candidates.append(found)
+    for cand in candidates:
+        if Path(cand).is_file():
+            return cand
+    if found:
+        return found
+    raise AssertionError("No bash executable found to syntax-check POSIX launchers")
 
 
 class CliAndWrappersTests(unittest.TestCase):
@@ -71,10 +93,11 @@ class CliAndWrappersTests(unittest.TestCase):
             self.assertFalse(Path(lock_path).exists())
 
     def test_posix_launchers_syntax_and_guardrails(self) -> None:
+        bash = _find_bash()
         for script in ("ornith-codex.sh", "ornith-claude.sh"):
             path = ROOT / script
             self.assertTrue(path.is_file())
-            res = subprocess.run(["bash", "-n", str(path)], capture_output=True, text=True)
+            res = subprocess.run([bash, "-n", str(path)], capture_output=True, text=True)
             self.assertEqual(res.returncode, 0, res.stderr)
 
         claude_sh = (ROOT / "ornith-claude.sh").read_text(encoding="utf-8")
