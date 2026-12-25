@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: cefb0fec1006c91824a2d570b0035e05b62d019a
+Projection input head: c3ebea33cc78ae0b0c01ebc31379d51b1cb2877c
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;32&#46;800740&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;33&#46;492344&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -32,7 +32,7 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_2a967230e57e447298a4da629318728b.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — 7 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_a219791138ed4ceab2b66d3a7a3c1ee7.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — pending; inspect actual readback; never redispatch automatically.
@@ -43,7 +43,7 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 18. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 19. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
 [Latest observation receipt](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json)
 
@@ -107,6 +107,6 @@ Each identity appears once below. Open its record or context for detail; exact o
 - [Veraphify](../branches/records/br_5fa1d83c81ff4bf7b9d23ef52c2648a1.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip bfc6283ad2257783067175103f215be5844c7f8b · [discovered](../history/events/evt_d794b26f8d8b40718973ef91b6085b2d.json) · 1 event(s) · [Unresolved metadata operation](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip bfc6283ad2257783067175103f215be5844c7f8b · [context](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) · [Context](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json): Dedicated verification tooling branch&#46; (recorded_current_revision)
 
 Each row links to the latest branch receipt and most recent event; the machine-readable index lists every recorded event and its evidence. Recorded classifications are not authenticated decisions.

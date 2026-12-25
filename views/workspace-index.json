@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "8585f700d5a2ce297f6a27fbe1e6c8e6b58682110c523c773fe93b72c295b361",
+  "canonical_digest": "4fb201b3c19f439ffb8e8a5d1fc031f63992e0cd8f42ee152265d91eb02f8da7",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:32.800740+00:00",
+  "generated_at": "2026-12-25T07:52:33.492344+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 18,
-    "latest_event_path": "history/events/evt_2a967230e57e447298a4da629318728b.json",
+    "history_count": 19,
+    "latest_event_path": "history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json",
     "latest_receipt_path": "operations/receipts/op_a219791138ed4ceab2b66d3a7a3c1ee7.json",
     "latest_request_path": "operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json",
     "pending": [
@@ -89,7 +89,7 @@
   "participating": [],
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "cefb0fec1006c91824a2d570b0035e05b62d019a",
+  "source_head": "c3ebea33cc78ae0b0c01ebc31379d51b1cb2877c",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -352,10 +352,28 @@
     {
       "activity": "Unknown",
       "authority_status": "external_verification_required",
-      "branch_context": null,
+      "branch_context": {
+        "data": {
+          "description": "Dedicated verification tooling branch.",
+          "next_context": "Inspect installed manifest and run native verification.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Native activation and project verification remain unverified.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/bfc6283ad2257783067175103f215be5844c7f8b",
+              "revision": "bfc6283ad2257783067175103f215be5844c7f8b"
+            }
+          ],
+          "what_happened": "Repository installation reported."
+        },
+        "event_id": "evt_ffcf352f0c8d4fe3af56cf4dba851550",
+        "revision": "bfc6283ad2257783067175103f215be5844c7f8b"
+      },
       "branch_id": "br_5fa1d83c81ff4bf7b9d23ef52c2648a1",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context_status": "recorded_current_revision",
       "continuation": [],
       "current_presence": "present",
       "decision": null,

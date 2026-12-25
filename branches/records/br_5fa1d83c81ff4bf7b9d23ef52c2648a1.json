@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Dedicated verification tooling branch.",
+      "next_context": "Inspect installed manifest and run native verification.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Native activation and project verification remain unverified.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/bfc6283ad2257783067175103f215be5844c7f8b",
+          "revision": "bfc6283ad2257783067175103f215be5844c7f8b"
+        }
+      ],
+      "what_happened": "Repository installation reported."
+    },
+    "event_id": "evt_ffcf352f0c8d4fe3af56cf4dba851550",
+    "revision": "bfc6283ad2257783067175103f215be5844c7f8b"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:45:12.502779+00:00",
   "historical_role": "Unknown",

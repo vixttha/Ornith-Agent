@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+  },
+  "after_context": {
+    "description": "Dedicated verification tooling branch.",
+    "next_context": "Inspect installed manifest and run native verification.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Native activation and project verification remain unverified.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/Ornith-Agent/commit/bfc6283ad2257783067175103f215be5844c7f8b",
+        "revision": "bfc6283ad2257783067175103f215be5844c7f8b"
+      }
+    ],
+    "what_happened": "Repository installation reported."
+  },
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+  },
+  "before_context": null,
+  "branch_id": "br_5fa1d83c81ff4bf7b9d23ef52c2648a1",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:32.800740+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/bfc6283ad2257783067175103f215be5844c7f8b",
+      "revision": "bfc6283ad2257783067175103f215be5844c7f8b",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "cefb0fec1006c91824a2d570b0035e05b62d019a",
+  "id": "evt_ffcf352f0c8d4fe3af56cf4dba851550",
+  "kind": "context",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+  "recorded_at": "2026-12-25T07:52:32.800740+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: cefb0fec1006c91824a2d570b0035e05b62d019a
+Projection input head: c3ebea33cc78ae0b0c01ebc31379d51b1cb2877c
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;32&#46;800740&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;33&#46;492344&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_2a967230e57e447298a4da629318728b.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — 7 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_a219791138ed4ceab2b66d3a7a3c1ee7.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_9ac9c505772c471e91519a771dfc44d2.json) — pending; inspect actual readback; never redispatch automatically.
@@ -94,4 +94,7 @@ None recorded.
   - Recorded continuation at current revision: Consult release evidence&#59; do not modify release history&#46;
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_5fa1d83c81ff4bf7b9d23ef52c2648a1.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bfc6283ad2257783067175103f215be5844c7f8b
+  - [Branch context](../history/events/evt_ffcf352f0c8d4fe3af56cf4dba851550.json): Dedicated verification tooling branch&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Native activation and project verification remain unverified&#46;
+  - Recorded continuation at current revision: Inspect installed manifest and run native verification&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
