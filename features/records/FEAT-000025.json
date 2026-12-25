@@ -17,6 +17,14 @@
   "testing": {
     "status": "untested"
   },
-  "evidence": [],
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Audited master roadmap (v0.0.1-v0.1.0) with locked contracts, support tiers, non-features, license review gate, and exit gates proposed in PR #17.",
+      "source_sha": "3d74f3ad52f59e0131e026e270f9f440e741f2b5",
+      "source_path": "docs/ROADMAP.md",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/pull/17"
+    }
+  ],
   "release_membership": "NOT_ASSERTED"
 }
