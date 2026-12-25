@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-25T07:45:12.502779+00:00",
+  "historical_role": "Unknown",
+  "id": "br_1867abf998744f20ba092a38bffbb806",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_de4cb8be88d34dc184e598dd6cba1907",
+  "last_seen": "2026-12-25T07:45:12.502779+00:00",
+  "name": "arch-install-runner",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "17a3d0bd09370aac5363952f20a76278838768eb"
+}

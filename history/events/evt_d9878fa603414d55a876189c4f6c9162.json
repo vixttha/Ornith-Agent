@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "Provenistem",
+    "presence": "present",
+    "tip": "d5056b1d21a890a3a1a0df6387aadea1bfd2fa86"
+  },
+  "before": null,
+  "branch_id": "br_eb51420b57d74bbb924d0df2ec713955",
+  "id": "evt_d9878fa603414d55a876189c4f6c9162",
+  "kind": "discovered",
+  "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
+  "recorded_at": "2026-12-25T07:45:12.502779+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "release/v0.0.1",
+    "presence": "present",
+    "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "before": null,
+  "branch_id": "br_40f2371be7714e2b805d9abaabdc0ddc",
+  "id": "evt_bd846be1cb3e41eeb1be25f016f319b8",
+  "kind": "discovered",
+  "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
+  "recorded_at": "2026-12-25T07:45:12.502779+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

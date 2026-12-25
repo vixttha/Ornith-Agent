@@ -1,0 +1,62 @@
+{
+  "coverage": "complete",
+  "expected_head": "cc5438d248438d80c3b9a744eb10020de26b3c67",
+  "id": "obs_de4cb8be88d34dc184e598dd6cba1907",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-25T07:45:12Z",
+        "tip": "cc5438d248438d80c3b9a744eb10020de26b3c67"
+      },
+      "Lydite-Test-Vault": {
+        "committed_at": "2026-12-25T02:03:01-05:00",
+        "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-25T02:33:14-05:00",
+        "tip": "d5056b1d21a890a3a1a0df6387aadea1bfd2fa86"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-25T02:06:03-05:00",
+        "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+      },
+      "arch-install-runner": {
+        "committed_at": "2026-12-25T02:38:32-05:00",
+        "tip": "17a3d0bd09370aac5363952f20a76278838768eb"
+      },
+      "main": {
+        "committed_at": "2026-12-25T02:37:03-05:00",
+        "tip": "70001d88e209efc5b31664c823c442315ecf9bdb"
+      },
+      "release/v0.0.1": {
+        "committed_at": "2026-12-25T02:01:50-05:00",
+        "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      }
+    },
+    "completed_at": "2026-12-25T07:45:12.502676+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: install A.R.C.H on Ornith-Agent on a blank branch and fill it out; actor: vixttha; request digest: e37c34e53109ebb1515a3dc03b2b45472b282675b5121bd7118b1d6c8538c442",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-25T07:45:12.367730+00:00"
+  },
+  "recorded_at": "2026-12-25T07:45:12.502779+00:00",
+  "refs": {
+    "A.R.C.H": "cc5438d248438d80c3b9a744eb10020de26b3c67",
+    "Lydite-Test-Vault": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+    "Provenistem": "d5056b1d21a890a3a1a0df6387aadea1bfd2fa86",
+    "Veraphify": "bfc6283ad2257783067175103f215be5844c7f8b",
+    "arch-install-runner": "17a3d0bd09370aac5363952f20a76278838768eb",
+    "main": "70001d88e209efc5b31664c823c442315ecf9bdb",
+    "release/v0.0.1": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "source": "git:bare"
+}
