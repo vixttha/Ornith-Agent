@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "product_version": "v0.0.7",
+  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
+  "reviewed_candidate": "87e29a8327c41486713d1f8a40a74543d4a4c399",
+  "license": "PolyForm-Strict-1.0.0",
+  "covered_files": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5"
+    },
+    {
+      "path": "README-GUIDE.md",
+      "mode": "100644",
+      "blob": "579dd0b858e1faa48a618b242ad8db6780656da9"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c"
+    },
+    {
+      "path": "examples/first_action_demo.py",
+      "mode": "100644",
+      "blob": "e10b0acdef96eaba0a3392ceddb23ad67d7c8fbf"
+    },
+    {
+      "path": "learning/README.md",
+      "mode": "100644",
+      "blob": "e839c72123f682fc988900c12587e68cd8996608"
+    },
+    {
+      "path": "learning/intake.py",
+      "mode": "100644",
+      "blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7"
+    },
+    {
+      "path": "templates/README.md",
+      "mode": "100644",
+      "blob": "8050b18734f6b414191dfa5ffdf16d1a282835d1"
+    },
+    {
+      "path": "templates/archive-index.json",
+      "mode": "100644",
+      "blob": "1745d7867ca226bb1e714707b7ffc32ce84a37af"
+    },
+    {
+      "path": "tests/test_archive.py",
+      "mode": "100644",
+      "blob": "af5cc8684f432e571420db6420f7b37b945dd6e6"
+    },
+    {
+      "path": "tools/check_archive.py",
+      "mode": "100644",
+      "blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21"
+    },
+    {
+      "path": "tools/check_readme_hq.py",
+      "mode": "100644",
+      "blob": "aea996f387843e3354971d9f17580d2522acc24b"
+    },
+    {
+      "path": "tools/hq_data.py",
+      "mode": "100644",
+      "blob": "0e3a14c9c03796e94d5625fe00e13e1c0ed7753b"
+    },
+    {
+      "path": "tools/hq_navigation.py",
+      "mode": "100644",
+      "blob": "8ad8b4d8ad23947f5f316f317dfa78f16d7cc1e8"
+    },
+    {
+      "path": "tools/hq_smoke.py",
+      "mode": "100644",
+      "blob": "ee49a297fff1188812e8ba8e1c2f9cca83417860"
+    }
+  ],
+  "copy_in_paths": [
+    "templates/README.md",
+    "templates/archive-index.json"
+  ],
+  "excluded_paths": [
+    "DISTRIBUTION.json",
+    "ENGINEERING-LAWS.md",
+    "LICENSE",
+    "NOTICE.md",
+    "REUSE.md",
+    "graphify-hq/template/v0.0.8/CHANGELOG.md",
+    "graphify-hq/template/v0.0.8/README.md",
+    "graphify-hq/template/v0.0.8/evidence_map.py",
+    "graphify-hq/template/v0.0.8/github_provenance.py",
+    "graphify-hq/template/v0.0.8/requirements.txt",
+    "graphify-hq/template/v0.0.8/self-map.json",
+    "graphify-hq/template/v0.0.8/self_map.py",
+    "graphify-hq/template/v0.0.8/test_evidence_map.py",
+    "licensing/APPROVED-SCOPE.json",
+    "licensing/PROPOSED-SCOPE.md",
+    "licensing/PolyForm-Strict-1.0.0.md",
+    "licensing/PolyForm-text-permission.md",
+    "tools/markdown-requirements.txt",
+    "tools/requirements.txt"
+  ],
+  "limits": "Only rights held by the licensor in designated protectable expression. Additional installation permissions are distinct from the core PolyForm grant. Historical archives, third-party dependencies, trademarks and prior grants remain separate. No new license applies before authorized publication.",
+  "additional_installation_permissions": {
+    "decision": "Owner selected full package (B), 2026-12-08; separate supplemental permission, not blanket relicensing",
+    "reviewed_candidate": "df1e4db8c6a45ce65526b91ceacd51c2083fee91",
+    "files": [
+      {
+        "path": "ENGINEERING-LAWS.md",
+        "mode": "100644",
+        "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/CHANGELOG.md",
+        "mode": "100644",
+        "blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/README.md",
+        "mode": "100644",
+        "blob": "7494c3e030fc0c9dccdde47584720d7f64c38df2",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/evidence_map.py",
+        "mode": "100644",
+        "blob": "f259e8a1881ae0e73c12f237fcb87c845a53831f",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/github_provenance.py",
+        "mode": "100644",
+        "blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/requirements.txt",
+        "mode": "100644",
+        "blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/self-map.json",
+        "mode": "100644",
+        "blob": "c8e7bc3f5c83cd61a2d4d1185135cd692a8f53ed",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/self_map.py",
+        "mode": "100644",
+        "blob": "a9996a3e7d3699da9f867bcfe5037bf19d66653e",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms",
+        "reviewed_baseline_blob": "86bf3032835decabe2725bea004bbd5dc771971e",
+        "repair_review": "PR #168 discussion_r4848430080",
+        "repair_status": "Candidate bug repair within same path and permission boundaries; final exact-revision publication authorization pending"
+      },
+      {
+        "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",
+        "mode": "100644",
+        "blob": "92284adedac9fbab856438e8be51936bab038e19",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "tools/markdown-requirements.txt",
+        "mode": "100644",
+        "blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      },
+      {
+        "path": "tools/requirements.txt",
+        "mode": "100644",
+        "blob": "a67455d966c7f266da50076fae066a7833d8c061",
+        "permission": "unchanged dedicated-branch installation; owner-held rights only; preserve prior and third-party terms"
+      }
+    ],
+    "accompanying_metadata_paths": [
+      "DISTRIBUTION.json",
+      "LICENSE",
+      "NOTICE.md",
+      "REUSE.md",
+      "licensing/APPROVED-SCOPE.json",
+      "licensing/PROPOSED-SCOPE.md",
+      "licensing/PolyForm-Strict-1.0.0.md",
+      "licensing/PolyForm-text-permission.md"
+    ],
+    "upstream_kit": {
+      "repository": "vixttha/Blender-Agent-Refinement-Toolkit",
+      "revision": "6af3c2025be3f51e02dca4e4502088c526aae6d1",
+      "path": "versions/v0.0.8",
+      "creation_commit": "062fb633838daa42204289d889850c03e89d45eb",
+      "license_observation": "No explicit license or notice located in pinned upstream tree. Owner authorization is limited to rights actually held; no independent title attestation."
+    },
+    "dependency_boundary": "Lockfiles are manifests, not vendored third-party distributions. Installed packages retain their own terms. No new grant over third-party engine, dependencies, or independently licensed material."
+  },
+  "metadata_revision": {
+    "decision": "Owner-approved release-neutral wording; unchanged covered path boundaries and publication-effective rights",
+    "baseline": "f4839669793ed4a5336840b668690825fc888f35",
+    "prior_blobs": [
+      {
+        "path": "AGENTS.md",
+        "blob": "697343e03d109993cb4b4a9ff0a1d6912abca4e3"
+      },
+      {
+        "path": "README-GUIDE.md",
+        "blob": "7941bc1ffd33fc9a65efdac60a3254063c5c8fa4"
+      },
+      {
+        "path": "README.md",
+        "blob": "0bf592a8148f08f55bd8f81dfe8cde1896268f7c"
+      }
+    ]
+  },
+  "development_revision": {
+    "decision": "Owner direction 2026-12-09: same PolyForm Strict approach as BNAI and other PolyForm Strict projects. Continue existing terms for revised eligible original expression only, no new permission boundaries or publication authorization.",
+    "prior_scope_commit": "e9e7f1e50d15de36a7eeb7f11b8c0a8dc7833e8e",
+    "prior_scope_blob": "1cbf6865d4466ebfe1e7efc48e49f6e03bf9e134",
+    "changes": [
+      {
+        "path": "AGENTS.md",
+        "prior_blob": "5863eaea46cadf1266019f4e58a93e4b86a195ee",
+        "blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5"
+      },
+      {
+        "path": "README-GUIDE.md",
+        "prior_blob": "ff6a84e37a08f46c56d8484d49f8c2f09eac33d5",
+        "blob": "579dd0b858e1faa48a618b242ad8db6780656da9"
+      },
+      {
+        "path": "README.md",
+        "prior_blob": "a32cd5f7aec619b7caaf030f7e4a7c2e8f1b340f",
+        "blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c"
+      },
+      {
+        "path": "learning/README.md",
+        "prior_blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4",
+        "blob": "e839c72123f682fc988900c12587e68cd8996608"
+      },
+      {
+        "path": "learning/intake.py",
+        "prior_blob": "9a4947c08454ea84fa2ebb20ea783c4866c6c44b",
+        "blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7"
+      },
+      {
+        "path": "tools/check_archive.py",
+        "prior_blob": "5cdfd6970b8ff54aa2b117059a4bafffc09b9a2e",
+        "blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# README HQ v0.0.7 — scope and supplemental permissions
+
+**Owner-approved terms established 2026-12-08; continued for the v0.0.7.9 development candidate by owner direction to use the same PolyForm Strict approach as BNAI, 2026-12-09. Effective only upon authorized publication of the qualified distribution.** Verify the official release, source revision and package checksum; this notice alone does not establish publication. The [standard license](LICENSE) is unchanged. The [exact scope](licensing/APPROVED-SCOPE.json) identifies the covered original material by relative path, mode and Git blob. The licensor grants only rights the licensor actually holds in the designated protectable expression. No rights-holder identity is inferred from Git metadata.
+
+## Supplemental dedicated-branch installation permission
+
+For purposes permitted under PolyForm Strict 1.0.0, the licensor additionally permits recipients to copy, retain and operate an unchanged officially authorized exact-revision README HQ distribution in a dedicated branch of a public or private repository they control, to keep backups and to replace it with another unchanged authorized revision. Preserve applicable license, attribution notices and integrity metadata. Public dedicated-branch hosting includes platform-required viewing and forking rights. This extends to the exact supplemental installation files identified below only to the extent of rights held by the licensor, or confer broader modification, sublicensing, resale, commercial-use or redistribution rights beyond separately granted rights or applicable law.
+
+## Supplemental copy-in and output permission
+
+Recipients may create, edit, publish and commercialize independently authored README outputs and their own project records. The licensor additionally permits reproduction and adaptation of the designated copy-in template material at `templates/README.md` and `templates/archive-index.json` in an adopter's own project documentation, including distribution of that documentation. This permission does not authorize redistribution of the README HQ software, third-party assets or protected source-project expression. No ownership claim is made over independent outputs or adopter-owned records; no trademark endorsement is granted.
+
+## Full-package supplemental installation permission
+
+Under the owner's full-package decision of 2026-12-08, the licensor additionally permits recipients to copy, retain, operate, back up and replace unchanged copies of the exact optional Graphify kit, shared engineering policy and dependency lockfiles listed in `additional_installation_permissions` in the [scope record](licensing/APPROVED-SCOPE.json), in the same authorized dedicated-branch installation and for the same permitted purposes. Recipients may reproduce the accompanying package metadata and legal notices as needed to preserve and verify that installation. This permission applies only to rights actually held by the licensor. It neither relicenses independently licensed expression nor restricts valid prior grants. The lockfiles identify dependencies; the third-party engine and dependency binaries are not bundled or licensed by this permission. Obtain them under their own applicable terms.
+
+## Boundaries
+
+Historical archives, third-party expression, dependency terms, prior grants, and brand assets remain separate. No rights over material the licensor does not control are granted. The upstream kit pin and provenance review are recorded; repository authorship metadata is not independent proof of title. Valid prior grants, mandatory platform terms, fair use and other applicable legal rights remain unaffected. No retroactive restriction or new commercial license is implied. Preserve the [PolyForm text reproduction permission](licensing/PolyForm-text-permission.md).

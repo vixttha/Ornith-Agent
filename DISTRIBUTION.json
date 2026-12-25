@@ -1,0 +1,270 @@
+{
+  "schema_version": 2,
+  "product_version": "v0.0.7",
+  "status": "OWNER_APPROVED_EFFECTIVE_ON_AUTHORIZED_PUBLICATION",
+  "prior_package_commit": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+  "source_commit": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "source_blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": ".gitattributes"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "README-GUIDE.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "examples/first_action_demo.py",
+      "mode": "100644",
+      "generated": true,
+      "mirror_path": "examples/first_action_demo.py",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "examples/first_action_demo.py",
+        "source_blob": "f37e2af45fc643cc866388c91a1bc3d6411ae542"
+      }
+    },
+    {
+      "path": "learning/README.md",
+      "mode": "100644",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "learning/README.md",
+        "source_blob": "025eb1f2a2de44aa8e832ba0e418454f3ea1d3e4"
+      },
+      "generated": true,
+      "mirror_path": "learning/README.md"
+    },
+    {
+      "path": "learning/intake.py",
+      "mode": "100644",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "learning/intake.py",
+        "source_blob": "c1b17cf3fea5c0a76760812efbcd92b3ad249ba7"
+      },
+      "generated": true,
+      "mirror_path": "learning/intake.py"
+    },
+    {
+      "path": "licensing/PROPOSED-SCOPE.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "licensing/PolyForm-Strict-1.0.0.md",
+      "source_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "mode": "100644",
+      "source_revision": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+      "source_path": "licensing/PolyForm-Strict-1.0.0.md"
+    },
+    {
+      "path": "licensing/PolyForm-text-permission.md",
+      "source_blob": "c801ad3329f26ed923accd6b3724ce5aa94ebb50",
+      "mode": "100644",
+      "source_revision": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+      "source_path": "licensing/PolyForm-text-permission.md"
+    },
+    {
+      "path": "templates/README.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "tools/check_readme_hq.py",
+      "mode": "100644",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/check_readme_hq.py",
+        "source_blob": "019d73cb648a6032bdc34ab432f2ea92f3ca8471"
+      },
+      "generated": true,
+      "mirror_path": "tools/check_readme_hq.py"
+    },
+    {
+      "path": "tools/hq_data.py",
+      "mode": "100644",
+      "generated": true,
+      "mirror_path": "tools/hq_data.py",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/hq_data.py",
+        "source_blob": "61b9eff0a2e98bf4a896843d73f12937e9aa09b0"
+      }
+    },
+    {
+      "path": "tools/hq_navigation.py",
+      "mode": "100644",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/hq_navigation.py",
+        "source_blob": "dd509bd17c9fe1fc2c6370c8c9ca15242105ec4f"
+      },
+      "generated": true,
+      "mirror_path": "tools/hq_navigation.py"
+    },
+    {
+      "path": "tools/hq_smoke.py",
+      "mode": "100644",
+      "generated": true,
+      "mirror_path": "tools/hq_smoke.py",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "tools/hq_smoke.py",
+        "source_blob": "6ecdce4f7f5c849a5006fd14765f51875f450b34"
+      }
+    },
+    {
+      "path": "tools/markdown-requirements.txt",
+      "source_blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "tools/markdown-requirements.txt"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "source_blob": "a67455d966c7f266da50076fae066a7833d8c061",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "tools/requirements.txt"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/CHANGELOG.md",
+      "source_blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "graphify-hq/template/v0.0.8/CHANGELOG.md"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/evidence_map.py",
+      "mode": "100644",
+      "generated": true,
+      "mirror_path": "graphify-hq/template/v0.0.8/evidence_map.py",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "graphify-hq/template/v0.0.8/evidence_map.py",
+        "source_blob": "e64ac709651d59b7f429a2229954339d0196c3b4"
+      }
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/github_provenance.py",
+      "source_blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "graphify-hq/template/v0.0.8/github_provenance.py"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/requirements.txt",
+      "source_blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "graphify-hq/template/v0.0.8/requirements.txt"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/self_map.py",
+      "mode": "100644",
+      "derived_from": {
+        "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+        "source_path": "graphify-hq/template/v0.0.8/self_map.py",
+        "source_blob": "86bf3032835decabe2725bea004bbd5dc771971e"
+      },
+      "generated": true,
+      "mirror_path": "graphify-hq/template/v0.0.8/self_map.py"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",
+      "source_blob": "92284adedac9fbab856438e8be51936bab038e19",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "graphify-hq/template/v0.0.8/test_evidence_map.py"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/README.md",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "graphify-hq/template/v0.0.8/self-map.json",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "REUSE.md",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_archive.py",
+      "generated": true,
+      "mode": "100644",
+      "mirror_path": "tools/check_archive.py"
+    },
+    {
+      "path": "tests/test_archive.py",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "templates/archive-index.json",
+      "generated": true,
+      "mode": "100644"
+    },
+    {
+      "path": "ENGINEERING-LAWS.md",
+      "source_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644",
+      "source_revision": "99301fbb685c8a933f9b52b7c28c6bb40d26c587",
+      "source_path": "ENGINEERING-LAWS.md"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "source_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "source_revision": "6bf35dc3ded31ff56ccb40f81181a05203aed8cc",
+      "source_path": "licensing/PolyForm-Strict-1.0.0.md"
+    },
+    {
+      "path": "NOTICE.md",
+      "mode": "100644",
+      "generated": true
+    },
+    {
+      "path": "licensing/APPROVED-SCOPE.json",
+      "mode": "100644",
+      "generated": true
+    }
+  ],
+  "excluded": [
+    "history/",
+    "versions/",
+    "historical graphify maps",
+    "project-specific workspaces",
+    "VIB",
+    "Provenistem",
+    "CI workflows"
+  ],
+  "limitations": [
+    "portable archive byte/inventory verifier; historical provenance validation remains upstream",
+    "optional Graphify kit Linux only",
+    "core and full-package supplemental installation permissions staged; owner-held rights only; no vendored third-party dependencies"
+  ],
+  "review_candidate": {
+    "revision": "v0.0.7.9",
+    "prior_approved_package_commit": "31387b2f2d94b8eee121ed7366459d2494e40499",
+    "status": "existing terms continued by owner direction; qualification and authorized publication pending"
+  }
+}
