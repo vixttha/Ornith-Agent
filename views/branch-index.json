@@ -49,27 +49,47 @@
           "path": "history/events/evt_d9d8ba90ccc346e6b98e8814c45beefc.json",
           "recorded_at": "2026-12-25T07:52:21.816774+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
+          },
+          "before": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "280850e910881a298561e9d86d9674dcf51e455a"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_b685f59d2cea4b6594860e932cfc823f",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+          "occurred_at": null,
+          "path": "history/events/evt_b685f59d2cea4b6594860e932cfc823f.json",
+          "recorded_at": "2026-12-25T07:54:55.790553+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_c6a6bb77ebe849afaaf05e1e33383c21",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
-      "last_observed_tip_change_at": "2026-12-25T07:52:21.816774+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
+      "last_observed_tip_change_at": "2026-12-25T07:54:55.790553+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "A.R.C.H",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 455,
-        "committed_at": "2026-12-25T07:45:13Z",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "age_seconds": 127,
+        "committed_at": "2026-12-25T07:52:48Z",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
-        "tip": "280850e910881a298561e9d86d9674dcf51e455a"
+        "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
       },
       "possible_predecessors": [],
       "presence": "present",
@@ -82,12 +102,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "280850e910881a298561e9d86d9674dcf51e455a",
+        "commit": "52e86cb5db789b87e20563c077c477538b3de2e3",
         "reachability": "unverified",
         "repository": "vixttha/Ornith-Agent"
       },
       "system_branch": true,
-      "tip": "280850e910881a298561e9d86d9674dcf51e455a"
+      "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
     },
     {
       "activity": "Unknown",
@@ -153,7 +173,7 @@
       "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 856,
+        "age_seconds": 983,
         "committed_at": "2026-12-25T02:38:32-05:00",
         "observation_id": "obs_de4cb8be88d34dc184e598dd6cba1907",
         "source": "git:bare",
@@ -382,19 +402,19 @@
       "id": "br_32b63265ae634128bc26231429fac2fb",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
       "last_observed_tip_change_at": "2026-12-25T07:52:21.816774+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "catalog-validation-runner",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 42,
+        "age_seconds": 169,
         "committed_at": "2026-12-25T02:52:06-05:00",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
@@ -621,19 +641,19 @@
       "id": "br_a8b915aded724fe5b5de0e0a929cc43c",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
       "last_observed_tip_change_at": "2026-12-25T07:45:12.502779+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "Lydite-Test-Vault",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2987,
+        "age_seconds": 3114,
         "committed_at": "2026-12-25T02:03:01-05:00",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
@@ -880,19 +900,19 @@
       "id": "br_b8e52393db584cfe9e89ed942713c389",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
       "last_observed_tip_change_at": "2026-12-25T07:52:21.816774+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "main",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 115,
+        "age_seconds": 242,
         "committed_at": "2026-12-25T02:50:53-05:00",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
@@ -940,7 +960,7 @@
         "event_id": "evt_e6645a4a52034d208759bbf35a9600f3",
         "revision": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
       },
-      "context_status": "recorded_current_revision",
+      "context_status": "recorded_prior_revision",
       "current_presence": "present",
       "default_branch": false,
       "disposition": "Unknown",
@@ -1134,27 +1154,47 @@
           "path": "history/events/evt_2a967230e57e447298a4da629318728b.json",
           "recorded_at": "2026-12-25T07:52:30.844085+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "Provenistem",
+            "presence": "present",
+            "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
+          },
+          "before": {
+            "name": "Provenistem",
+            "presence": "present",
+            "tip": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_53c10a3509ad4efdb2ff029a7690e4d6",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+          "occurred_at": null,
+          "path": "history/events/evt_53c10a3509ad4efdb2ff029a7690e4d6.json",
+          "recorded_at": "2026-12-25T07:54:55.790553+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_eb51420b57d74bbb924d0df2ec713955",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
-      "last_observed_tip_change_at": "2026-12-25T07:52:21.816774+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
+      "last_observed_tip_change_at": "2026-12-25T07:54:55.790553+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "Provenistem",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 29,
-        "committed_at": "2026-12-25T07:52:19Z",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "age_seconds": 16,
+        "committed_at": "2026-12-25T07:54:39Z",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
-        "tip": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+        "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
       },
       "possible_predecessors": [],
       "presence": "present",
@@ -1167,12 +1207,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "042f6cf7cd6691ea18140a4820f20adcf4e9f130",
+        "commit": "ae6a9b03ae19f900f890fe0622a59014f972ccd9",
         "reachability": "unverified",
         "repository": "vixttha/Ornith-Agent"
       },
       "system_branch": false,
-      "tip": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+      "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
     },
     {
       "activity": "Unknown",
@@ -1378,19 +1418,19 @@
       "id": "br_40f2371be7714e2b805d9abaabdc0ddc",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
       "last_observed_tip_change_at": "2026-12-25T07:45:12.502779+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "release/v0.0.1",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 3058,
+        "age_seconds": 3185,
         "committed_at": "2026-12-25T02:01:50-05:00",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
@@ -1617,19 +1657,19 @@
       "id": "br_5fa1d83c81ff4bf7b9d23ef52c2648a1",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_94b3a347347840c7be76a30ef565dd09",
+      "last_observation": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
       "last_observed_tip_change_at": "2026-12-25T07:45:12.502779+00:00",
-      "last_seen": "2026-12-25T07:52:21.816774+00:00",
+      "last_seen": "2026-12-25T07:54:55.790553+00:00",
       "name": "Veraphify",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
-      "observation_recorded_at": "2026-12-25T07:52:21.816774+00:00",
+      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_recorded_at": "2026-12-25T07:54:55.790553+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 2805,
+        "age_seconds": 2932,
         "committed_at": "2026-12-25T02:06:03-05:00",
-        "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+        "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
         "source": "git:bare",
         "status": "commit_timestamp_claim",
         "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
@@ -1653,7 +1693,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "220b237ee07fcbc30038a91611975ee5fd9f8d215a9057a89f37eaf18f5c423e",
+  "canonical_digest": "76f88eb4f7edeff5c834f35487857fffe7478b1992be18b9a0211218402ec20b",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -1662,41 +1702,41 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:48.228555+00:00",
+  "generated_at": "2026-12-25T07:54:55.790553+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 24,
-    "latest_event_path": "history/events/evt_9abd6f7daa3549608416c862d5c9421e.json",
+    "history_count": 26,
+    "latest_event_path": "history/events/evt_b685f59d2cea4b6594860e932cfc823f.json",
     "latest_receipt_path": "operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json",
     "latest_request_path": "operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json",
     "pending": [],
     "receipt_count": 13,
     "request_count": 13
   },
-  "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
-  "last_successful_observation_at": "2026-12-25T07:52:21.816774+00:00",
-  "last_successful_observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "last_observed_at": "2026-12-25T07:54:55.790553+00:00",
+  "last_successful_observation_at": "2026-12-25T07:54:55.790553+00:00",
+  "last_successful_observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
   "limitations": [],
   "observation_configuration": {
     "host_schedule_activation": "unverified",
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
-  "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+  "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
+  "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
   "observation_provenance": {
     "activity": {
       "A.R.C.H": {
-        "committed_at": "2026-12-25T07:45:13Z",
-        "tip": "280850e910881a298561e9d86d9674dcf51e455a"
+        "committed_at": "2026-12-25T07:52:48Z",
+        "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
       },
       "Lydite-Test-Vault": {
         "committed_at": "2026-12-25T02:03:01-05:00",
         "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
       },
       "Provenistem": {
-        "committed_at": "2026-12-25T07:52:19Z",
-        "tip": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+        "committed_at": "2026-12-25T07:54:39Z",
+        "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
       },
       "Veraphify": {
         "committed_at": "2026-12-25T02:06:03-05:00",
@@ -1715,16 +1755,16 @@
         "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
       }
     },
-    "completed_at": "2026-12-25T07:52:21.809164+00:00",
+    "completed_at": "2026-12-25T07:54:55.790261+00:00",
     "metadata": {
       "activity": "complete",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "isolated bare Git heads; authority: Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25; actor: vixttha; request digest: 85e673e9508d72ed94fdc65eb8dc96d619e8678a7007ec5fc1d47686ab1b53ec",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H observation on Ornith-Agent after Provenistem update; actor: vixttha; request digest: 4203ced26eecb30f6261bbda8375d2218721da487debb920d7b9c00aecd87d9b",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-25T07:52:21.722632+00:00"
+    "started_at": "2026-12-25T07:54:55.625306+00:00"
   },
   "observation_source": "git:bare",
   "operational_status": {
@@ -1735,7 +1775,7 @@
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "21c6d16de965933786a8072aa449292b2cdb7530",
+  "source_head": "52e86cb5db789b87e20563c077c477538b3de2e3",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

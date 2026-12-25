@@ -1,0 +1,62 @@
+{
+  "coverage": "complete",
+  "expected_head": "52e86cb5db789b87e20563c077c477538b3de2e3",
+  "id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-25T07:52:48Z",
+        "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
+      },
+      "Lydite-Test-Vault": {
+        "committed_at": "2026-12-25T02:03:01-05:00",
+        "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-25T07:54:39Z",
+        "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-25T02:06:03-05:00",
+        "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+      },
+      "catalog-validation-runner": {
+        "committed_at": "2026-12-25T02:52:06-05:00",
+        "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+      },
+      "main": {
+        "committed_at": "2026-12-25T02:50:53-05:00",
+        "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+      },
+      "release/v0.0.1": {
+        "committed_at": "2026-12-25T02:01:50-05:00",
+        "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      }
+    },
+    "completed_at": "2026-12-25T07:54:55.790261+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H observation on Ornith-Agent after Provenistem update; actor: vixttha; request digest: 4203ced26eecb30f6261bbda8375d2218721da487debb920d7b9c00aecd87d9b",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-25T07:54:55.625306+00:00"
+  },
+  "recorded_at": "2026-12-25T07:54:55.790553+00:00",
+  "refs": {
+    "A.R.C.H": "52e86cb5db789b87e20563c077c477538b3de2e3",
+    "Lydite-Test-Vault": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+    "Provenistem": "ae6a9b03ae19f900f890fe0622a59014f972ccd9",
+    "Veraphify": "bfc6283ad2257783067175103f215be5844c7f8b",
+    "catalog-validation-runner": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+    "main": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+    "release/v0.0.1": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "source": "git:bare"
+}

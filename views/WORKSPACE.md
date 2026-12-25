@@ -4,17 +4,17 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 21c6d16de965933786a8072aa449292b2cdb7530
+Projection input head: 52e86cb5db789b87e20563c077c477538b3de2e3
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;48&#46;228555&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;54&#58;55&#46;790553&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
-Last attempted observation: 2026&#45;12&#45;25T07&#58;52&#58;21&#46;816774&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;25T07&#58;54&#58;55&#46;790553&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;25T07&#58;52&#58;21&#46;816774&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;25T07&#58;54&#58;55&#46;790553&#43;00&#58;00
 
 Observation source: git&#58;bare
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_b685f59d2cea4b6594860e932cfc823f.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json); historical outcomes are not current host proof.
 
@@ -80,7 +80,7 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (7)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 280850e910881a298561e9d86d9674dcf51e455a
+- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 52e86cb5db789b87e20563c077c477538b3de2e3
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#45;runner](../branches/records/br_1867abf998744f20ba092a38bffbb806.json) — Unresolved; recorded membership Unresolved; Unknown; absent; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 17a3d0bd09370aac5363952f20a76278838768eb
   - Uncertainty: membership_not_evidenced
@@ -94,10 +94,10 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Project&#45;specific test population and activation not verified&#46;
   - Recorded continuation at current revision: Inspect native test inventory and reconcile with current CI&#46;
   - Uncertainty: membership_not_evidenced
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130
-  - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_current_revision)
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip ae6a9b03ae19f900f890fe0622a59014f972ccd9
+  - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_prior_revision)
   - Recorded remaining context (does not discharge scope obligations): Reconcile feature evidence and live acceptance obligations&#46;
-  - Recorded continuation at current revision: Run native check&#47;build&#47;check and update evidence without inventing completion&#46;
+  - Prior-revision continuation (reconcile before use): Run native check&#47;build&#47;check and update evidence without inventing completion&#46;
   - Uncertainty: membership_not_evidenced
 - [release&#47;v0&#46;0&#46;1](../branches/records/br_40f2371be7714e2b805d9abaabdc0ddc.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Release; disposition Unknown; completion Unknown; integration Unknown; tip 3a114af78974324bcbd0d78c4407ca19b9b50aa7
   - [Branch context](../history/events/evt_052aa6f5ab4b4a78be4bab58e99d99f8.json): Release v0&#46;0&#46;1 historical branch&#46; (recorded_current_revision)
