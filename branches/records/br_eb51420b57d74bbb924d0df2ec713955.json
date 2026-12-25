@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Dedicated project ideas and features catalog.",
+      "next_context": "Run native check/build/check and update evidence without inventing completion.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Reconcile feature evidence and live acceptance obligations.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/042f6cf7cd6691ea18140a4820f20adcf4e9f130",
+          "revision": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+        }
+      ],
+      "what_happened": "18 ideas and 25 features populated in d5056b1; native build and check executed by this workflow."
+    },
+    "event_id": "evt_e6645a4a52034d208759bbf35a9600f3",
+    "revision": "042f6cf7cd6691ea18140a4820f20adcf4e9f130"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:45:12.502779+00:00",
   "historical_role": "Unknown",
