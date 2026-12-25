@@ -158,3 +158,64 @@ def benchmark_summary(eval_counts: list[int], eval_durations_ns: list[int]) -> d
         "median_tps": round(float(statistics.median(rates)), 2),
         "all_rates_tps": rates,
     }
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+    import json
+    from dataclasses import asdict
+    from tools.model_catalog import MODEL_CATALOG, compatibility_matrix
+
+    parser = argparse.ArgumentParser(
+        description="Read-only hardware/model profile optimizer (v0.0.3 / v0.0.4)."
+    )
+    parser.add_argument("--cpu-cores", type=int, required=True)
+    parser.add_argument("--ram-gb", type=float, required=True)
+    parser.add_argument("--vram-gb", type=float, required=True)
+    parser.add_argument("--gpu-vendor", choices=("nvidia", "amd", "intel", "apple", "none"), required=True)
+    parser.add_argument("--gpu-name", default="generic")
+    parser.add_argument("--os", dest="os_name", choices=("windows", "linux", "macos"), required=True)
+    parser.add_argument("--thermal-c", type=float, default=None)
+    parser.add_argument("--model", default="ornith-1.5:9b")
+    parser.add_argument("--format", choices=("json", "markdown"), default="markdown")
+    args = parser.parse_args(argv)
+
+    hw = HardwareSpec(
+        cpu_cores=args.cpu_cores,
+        ram_gb=args.ram_gb,
+        vram_gb=args.vram_gb,
+        gpu_vendor=args.gpu_vendor,
+        gpu_name=args.gpu_name,
+        os_name=args.os_name,
+        thermal_c=args.thermal_c,
+    )
+    model = next((m for m in MODEL_CATALOG if m.name == args.model), None)
+    if model is None:
+        raise SystemExit(f"Unknown model {args.model!r}. Available: {[m.name for m in MODEL_CATALOG]}")
+
+    profile = optimize_profile(hw, model)
+    payload = {
+        "hardware": asdict(hw),
+        "resources": analyze_resources(hw),
+        "recommended_profile": asdict(profile),
+        "compatibility_matrix": compatibility_matrix(hw),
+    }
+    if args.format == "json":
+        print(json.dumps(payload, indent=2))
+    else:
+        print(f"### Recommended Profile: `{profile.model_name}` ({profile.support_tier})")
+        print(f"- Placement: `{profile.placement_mode}` | Context: `{profile.num_ctx}` | Threads: `{profile.num_thread}` | Batch: `{profile.num_batch}`")
+        print(f"- KV cache: `{profile.kv_cache_type}` | Flash Attention: `{profile.flash_attention}` | Parallel: `{profile.num_parallel}`")
+        if profile.warnings:
+            for w in profile.warnings:
+                print(f"- Warning: {w}")
+        print("")
+        print("| Model | Arch | Size (GB) | Status |")
+        print("|---|---|---:|---|")
+        for row in payload["compatibility_matrix"]:
+            print(f"| `{row['model']}` | {row['architecture']} | {row['size_gb']} | `{row['status']}` |")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

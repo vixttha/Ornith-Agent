@@ -243,6 +243,16 @@ def check_launchers() -> None:
     require(f"--model {EXPECTED_LOCAL_ALIAS}" in claude_cmd, "ornith-claude.cmd must pin local alias")
     require("--tools " in claude_cmd, "ornith-claude.cmd must pass an explicit tool allowlist")
 
+    codex_sh = (ROOT / "ornith-codex.sh").read_text(encoding="utf-8")
+    require("CODEX_HOME=" in codex_sh, "ornith-codex.sh must isolate CODEX_HOME")
+    require("config.toml" in codex_sh and "models.json" in codex_sh, "ornith-codex.sh must verify profile files")
+
+    claude_sh = (ROOT / "ornith-claude.sh").read_text(encoding="utf-8")
+    require(f'ANTHROPIC_BASE_URL="{LOOPBACK_ORIGIN}"' in claude_sh, "ornith-claude.sh must pin loopback URL")
+    require('ANTHROPIC_API_KEY=""' in claude_sh, "ornith-claude.sh must clear ANTHROPIC_API_KEY")
+    require("--bare" in claude_sh and "--strict-mcp-config" in claude_sh, "ornith-claude.sh must stay lean")
+    require('CLAUDE_CODE_MAX_OUTPUT_TOKENS="4096"' in claude_sh, "ornith-claude.sh must cap output tokens at 4096")
+
 
 def check_workflows() -> None:
     wf_dir = ROOT / ".github" / "workflows"
