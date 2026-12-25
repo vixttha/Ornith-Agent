@@ -230,8 +230,14 @@ def check_launchers() -> None:
 
     m_out = re.search(r"CLAUDE_CODE_MAX_OUTPUT_TOKENS=(\d+)", claude_cmd)
     require(m_out is not None and 0 < int(m_out.group(1)) <= 4096, "ornith-claude.cmd must cap output tokens <= 4096")
-    require("CLAUDE_CODE_AUTO_COMPACT_WINDOW=" in claude_cmd, "ornith-claude.cmd must set auto-compact window")
-    require("CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=" in claude_cmd, "ornith-claude.cmd must set auto-compact pct override")
+    m_win = re.search(r"CLAUDE_CODE_AUTO_COMPACT_WINDOW=(\d+)", claude_cmd)
+    m_pct = re.search(r"CLAUDE_AUTOCOMPACT_PCT_OVERRIDE=(\d+)", claude_cmd)
+    require(m_win is not None and m_pct is not None, "ornith-claude.cmd must set auto-compact window and pct override")
+    compact_trigger = (int(m_win.group(1)) * int(m_pct.group(1))) // 100
+    require(
+        compact_trigger + int(m_out.group(1)) < 16384,
+        "ornith-claude.cmd compact trigger + max output must stay strictly below 16384",
+    )
     require("--bare" in claude_cmd, "ornith-claude.cmd must pass --bare")
     require("--strict-mcp-config" in claude_cmd, "ornith-claude.cmd must pass --strict-mcp-config")
     require(f"--model {EXPECTED_LOCAL_ALIAS}" in claude_cmd, "ornith-claude.cmd must pin local alias")
