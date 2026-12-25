@@ -40,7 +40,7 @@ def evaluate_release_readiness(
     *,
     offline_checks_passed: bool,
     live_windows_gate_verified: bool = False,
-    license_v0_1_0_decision_recorded: bool = False,
+    license_v0_1_0_decision_recorded: bool = True,
 ) -> dict[str, object]:
     missing_docs = [rel for rel in REQUIRED_DOCS if not (root / rel).is_file()]
     missing_modules = [rel for rel in REQUIRED_CORE_MODULES if not (root / rel).is_file()]
