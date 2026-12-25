@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: edbab1d18b89893d216adae1a066311c3c00b372
+Projection input head: 8caecd0cd095b63b806704d1a166ea875223b44e
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;43&#46;085750&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;43&#46;834511&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;25T07&#58;52&#58;21&#46;816774&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -31,8 +31,9 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_b57a0b8abddf42feac70048007962a56.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_0b8656321fd1465fb7ff338c5a78affd.json) — 11 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_1a67f25f48134171a432848905fcdfeb.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -77,7 +78,7 @@ None recorded.
   - [Branch context](../history/events/evt_b57a0b8abddf42feac70048007962a56.json): Temporary public&#45;runner lane for A&#46;R&#46;C&#46;H installation and population&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Finish native population and readback&#59; no recurring schedule&#46;
   - Recorded continuation at current revision: Preserve runner evidence&#59; no further execution unless authorized&#46;
-  - Uncertainty: membership_not_evidenced
+  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_a8b915aded724fe5b5de0e0a929cc43c.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 7ba1ea7fa7d8df5aa8726115038a298df2f7e19d
   - [Branch context](../history/events/evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5.json): Dedicated test vault branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Project&#45;specific test population and activation not verified&#46;

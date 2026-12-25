@@ -1,0 +1,43 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "branch_id": "br_32b63265ae634128bc26231429fac2fb",
+  "expected_head": "8caecd0cd095b63b806704d1a166ea875223b44e",
+  "expected_refs": {
+    "A.R.C.H": "8caecd0cd095b63b806704d1a166ea875223b44e",
+    "Lydite-Test-Vault": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+    "Provenistem": "042f6cf7cd6691ea18140a4820f20adcf4e9f130",
+    "Veraphify": "bfc6283ad2257783067175103f215be5844c7f8b",
+    "catalog-validation-runner": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+    "main": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+    "release/v0.0.1": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "expected_tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+  "expected_tree": "8773d2594e6d01b38fdc0c5b883e8a2d242cec25",
+  "id": "op_d3a0737c48d648c1ac3d3fff7473339e",
+  "kind": "metadata",
+  "name": "catalog-validation-runner",
+  "operation": "lifecycle_decision",
+  "payload_digest": "299f437bb5d10c64eac221f58a35c17dc3b4f1f75bcca6d1cdef4aba56e20e68",
+  "planned_changes": [
+    {
+      "after": "bb6889fee1e323db4bc34f917a884534e4608cca",
+      "before": "8d486d6c9b22e72c3e194f59c25f5cf995442195",
+      "path": "branches/records/br_32b63265ae634128bc26231429fac2fb.json"
+    },
+    {
+      "after": "b4ef334a6fa0eb7d95545e794e77cedbd09721ae",
+      "before": null,
+      "path": "history/events/evt_9abd6f7daa3549608416c862d5c9421e.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+  "record_type": "request",
+  "recorded_at": "2026-12-25T07:52:43.834511+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "target_presence": "present"
+}

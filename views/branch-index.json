@@ -180,7 +180,9 @@
     },
     {
       "activity": "Unknown",
-      "attention": [],
+      "attention": [
+        "metadata_operation_reconciliation_required"
+      ],
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
@@ -319,6 +321,7 @@
         "status": "commit_timestamp_claim",
         "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
       },
+      "pending_metadata_operation_path": "operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -1573,7 +1576,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "67f208679a1247bbbeb403e1a120824d98efc1f427f4ee9c9dfbecf57f5311d3",
+  "canonical_digest": "0c26a0c63e450c6f5beacde592bb84b7bb64d216ca01c96f2d19368d6d2a21d9",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -1582,16 +1585,22 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:43.085750+00:00",
+  "generated_at": "2026-12-25T07:52:43.834511+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
     "history_count": 23,
     "latest_event_path": "history/events/evt_b57a0b8abddf42feac70048007962a56.json",
     "latest_receipt_path": "operations/receipts/op_1a67f25f48134171a432848905fcdfeb.json",
-    "latest_request_path": "operations/requests/op_0b8656321fd1465fb7ff338c5a78affd.json",
-    "pending": [],
+    "latest_request_path": "operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json"
+      }
+    ],
     "receipt_count": 11,
-    "request_count": 11
+    "request_count": 12
   },
   "last_observed_at": "2026-12-25T07:52:21.816774+00:00",
   "last_successful_observation_at": "2026-12-25T07:52:21.816774+00:00",
@@ -1651,11 +1660,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "edbab1d18b89893d216adae1a066311c3c00b372",
+  "source_head": "8caecd0cd095b63b806704d1a166ea875223b44e",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
