@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000024",
+  "title": "Cross-platform setup",
+  "summary": "Provide verified native setup on Linux and macOS.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000009",
+    "IDEA-000015",
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Test each supported OS",
+    "Preserve host configuration"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

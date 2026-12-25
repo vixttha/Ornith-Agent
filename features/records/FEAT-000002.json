@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "Codex launcher",
+  "summary": "Launch local Codex with isolated configuration and preserved working directory.",
+  "kind": "capability",
+  "lifecycle_status": "implemented",
+  "implementation_status": "implemented",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000007",
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Isolated CODEX_HOME is used",
+    "Workspace-write sandbox remains enabled"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Repository path referenced by project report; live acceptance not asserted.",
+      "source_sha": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+      "source_path": "ornith-codex.cmd",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/3c35d2e3129d95b285a30b9ac0bc335a1990f396"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000014",
+  "title": "Claude compaction verification",
+  "summary": "Verify compaction against actual 16K context; issue #4.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Measure actual context use",
+    "Reject nonprogress recovery"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

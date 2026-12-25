@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000016",
+  "title": "Retired harness boundary",
+  "summary": "Preserve the decision to retire Kelzorithen and avoid rebuilding its scope.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ornith-Agent project discussion and v0.0.2 reconciliation; captured without new implementation approval"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "scope"
+  ],
+  "benefits": [
+    "Preserve the stated project direction for scope."
+  ],
+  "risks": [
+    "Scope or completion must not be inferred from capture alone."
+  ],
+  "related_ideas": [],
+  "evidence": []
+}

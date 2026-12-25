@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000013",
+  "title": "Claude generation limits",
+  "summary": "Address excessive generation on repetitive inputs; issue #3.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Measure output and latency on repeatable fixtures",
+    "Terminate boundedly"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

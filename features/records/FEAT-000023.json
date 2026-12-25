@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000023",
+  "title": "Scheduled execution",
+  "summary": "Support bounded unattended tasks with explicit scope.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008",
+    "IDEA-000011",
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Enforce time and permission limits",
+    "Recover safely after interruption"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

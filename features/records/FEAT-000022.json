@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000022",
+  "title": "BNAI selective activation",
+  "summary": "Verify independent installation and bounded loading of five tools.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006",
+    "IDEA-000010",
+    "IDEA-000015"
+  ],
+  "acceptance_criteria": [
+    "Each tool has separate evidence",
+    "No mandatory peer or automatic full-context loading"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

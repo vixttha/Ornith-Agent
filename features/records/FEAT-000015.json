@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000015",
+  "title": "Hermes desktop resume",
+  "summary": "Verify chat and resumed file access; issue #5.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008",
+    "IDEA-000014"
+  ],
+  "acceptance_criteria": [
+    "Desktop chat succeeds live",
+    "Resumed access respects permissions"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000021",
+  "title": "Mechanical tuning profiles",
+  "summary": "Select bounded runtime settings from hardware and measurements.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000009",
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Selection is deterministic",
+    "Resource limits and rollback are documented"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

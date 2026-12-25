@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000018",
+  "title": "Windows MLX diagnostic",
+  "summary": "Investigate startup diagnostic; issue #9.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Reproduce and classify diagnostic",
+    "Avoid unnecessary runtime changes"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

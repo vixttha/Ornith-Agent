@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000020",
+  "title": "Hardware discovery",
+  "summary": "Detect CPU, RAM, GPU and available resources.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000009"
+  ],
+  "acceptance_criteria": [
+    "Report actual detected resources",
+    "Handle unsupported hardware safely"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

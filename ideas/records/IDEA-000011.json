@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000011",
+  "title": "Unattended local work",
+  "summary": "Explore bounded scheduled local tasks with safe stop and recovery.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ornith-Agent project discussion and v0.0.2 reconciliation; captured without new implementation approval"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "automation"
+  ],
+  "benefits": [
+    "Preserve the stated project direction for automation."
+  ],
+  "risks": [
+    "Scope or completion must not be inferred from capture alone."
+  ],
+  "related_ideas": [],
+  "evidence": []
+}

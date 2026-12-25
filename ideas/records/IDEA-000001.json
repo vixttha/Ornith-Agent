@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000001",
+  "title": "Existing agent integration",
+  "summary": "Use existing Codex, Claude Code and Hermes clients rather than developing another harness.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ornith-Agent project discussion and v0.0.2 reconciliation; captured without new implementation approval"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "clients"
+  ],
+  "benefits": [
+    "Preserve the stated project direction for clients."
+  ],
+  "risks": [
+    "Scope or completion must not be inferred from capture alone."
+  ],
+  "related_ideas": [],
+  "evidence": []
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000007",
+  "title": "Offline smoke checks",
+  "summary": "Exercise setup behavior without live GPU inference.",
+  "kind": "capability",
+  "lifecycle_status": "implemented",
+  "implementation_status": "implemented",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Windows public runner passes smoke checks",
+    "Offline results are not represented as live tests"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Repository path referenced by project report; live acceptance not asserted.",
+      "source_sha": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+      "source_path": "tests/Smoke.ps1",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/3c35d2e3129d95b285a30b9ac0bc335a1990f396"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

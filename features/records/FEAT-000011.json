@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000011",
+  "title": "Codex compaction guard",
+  "summary": "Prevent repeated oversized compaction; issue #2.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Verify supported runtime control before claiming enforcement",
+    "Bound attempts and stop on nonprogress"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000019",
+  "title": "Restart persistence",
+  "summary": "Verify setup and client compatibility after restart; issue #10.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000007",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Restart Windows and verify aliases and clients",
+    "Preserve user settings"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

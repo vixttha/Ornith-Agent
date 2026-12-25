@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Codex workspace reads",
+  "summary": "Resolve Windows workspace read denial; issue #1.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Read permitted workspace files live",
+    "Do not weaken sandbox"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

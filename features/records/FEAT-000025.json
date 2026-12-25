@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000025",
+  "title": "Release acceptance",
+  "summary": "Require revision-bound offline and live evidence before release.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Track unresolved live obligations",
+    "Owner controls release approval"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

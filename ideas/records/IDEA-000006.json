@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000006",
+  "title": "Selective tool discovery",
+  "summary": "Expose only explicitly allowed tool schemas within a measured budget.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Ornith-Agent project discussion and v0.0.2 reconciliation; captured without new implementation approval"
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "tools"
+  ],
+  "benefits": [
+    "Preserve the stated project direction for tools."
+  ],
+  "risks": [
+    "Scope or completion must not be inferred from capture alone."
+  ],
+  "related_ideas": [],
+  "evidence": []
+}

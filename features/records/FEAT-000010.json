@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "Live tool budget verification",
+  "summary": "Measure actual Ollama prompt counts and real client overhead; issue #8.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000006",
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Compare prompt_eval_count against offline estimates",
+    "Verify each real client without weakening defaults"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

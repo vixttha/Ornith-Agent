@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000016",
+  "title": "Hermes auxiliary call limits",
+  "summary": "Bound auxiliary calls and model switches; issue #6.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004",
+    "IDEA-000014"
+  ],
+  "acceptance_criteria": [
+    "Measure call count",
+    "Avoid unnecessary model switches"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

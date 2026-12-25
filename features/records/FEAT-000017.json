@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000017",
+  "title": "KV cache comparison",
+  "summary": "Investigate cold q8_0 sample and drift; issue #7.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Separate cold and warm samples",
+    "Record effective cache configuration"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Repository path referenced by project report; live acceptance not asserted.",
+      "source_sha": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+      "source_path": "BENCHMARKS.md",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/3c35d2e3129d95b285a30b9ac0bc335a1990f396"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

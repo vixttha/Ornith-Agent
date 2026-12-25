@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000001",
+  "title": "Windows setup and check",
+  "summary": "Check prerequisites and create isolated aliases without overwriting conflicts.",
+  "kind": "capability",
+  "lifecycle_status": "implemented",
+  "implementation_status": "implemented",
+  "idea_ids": [
+    "IDEA-000007",
+    "IDEA-000015"
+  ],
+  "acceptance_criteria": [
+    "Check and Setup work in PowerShell 5.1",
+    "Existing conflicting aliases and global settings are preserved"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Repository path referenced by project report; live acceptance not asserted.",
+      "source_sha": "3c35d2e3129d95b285a30b9ac0bc335a1990f396",
+      "source_path": "Ornith.ps1",
+      "receipt": "https://github.com/vixttha/Ornith-Agent/tree/3c35d2e3129d95b285a30b9ac0bc335a1990f396"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}
