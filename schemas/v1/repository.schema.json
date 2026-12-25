@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H repository v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^repo_[0-9a-f]{32}$"
+    },
+    "provider": {
+      "const": "github"
+    },
+    "provider_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "default_branch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_branch": {
+      "const": "A.R.C.H"
+    },
+    "source_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "installed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "workspace_id": {
+      "type": "string",
+      "pattern": "^ws_[0-9a-f]{32}$"
+    },
+    "canonical_generation": {
+      "type": "object",
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "preserved_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preserved_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "migration_request_id": {
+          "type": "string",
+          "pattern": "^op_[0-9a-f]{32}$"
+        }
+      },
+      "required": [
+        "number",
+        "preserved_ref",
+        "preserved_head",
+        "migration_request_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "provider",
+    "provider_id",
+    "repository",
+    "default_branch",
+    "canonical_branch",
+    "source_revision",
+    "installed_at",
+    "workspace_id"
+  ],
+  "additionalProperties": false
+}

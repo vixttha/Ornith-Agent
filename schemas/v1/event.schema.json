@@ -1,0 +1,1525 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H event v1",
+  "description": "Observation events, metadata lifecycle decisions and externally attested native rename results.",
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^evt_[0-9a-f]{32}$"
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^obs_[0-9a-f]{32}$"
+        },
+        "kind": {
+          "enum": [
+            "discovered",
+            "tip_changed",
+            "absent"
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "before": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "tip": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "presence": {
+                  "enum": [
+                    "present",
+                    "absent"
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "tip",
+                "presence"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "repository_id",
+        "branch_id",
+        "observation_id",
+        "kind",
+        "recorded_at",
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^evt_[0-9a-f]{32}$"
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^obs_[0-9a-f]{32}$"
+        },
+        "kind": {
+          "enum": [
+            "classification",
+            "retirement",
+            "reinstatement",
+            "correction"
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "before": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "occurred_at": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "before_classification": {
+          "type": "object",
+          "properties": {
+            "purpose": {
+              "enum": [
+                "Unknown",
+                "Feature",
+                "Fix",
+                "Infrastructure",
+                "Release",
+                "Documentation",
+                "Audit",
+                "Experiment",
+                "System"
+              ]
+            },
+            "disposition": {
+              "enum": [
+                "Unknown",
+                "Active",
+                "Legacy",
+                "Retired"
+              ]
+            },
+            "historical_role": {
+              "enum": [
+                "Unknown",
+                "None",
+                "Snapshot",
+                "Audit Evidence",
+                "Experiment",
+                "Previous Implementation",
+                "Superseded Work"
+              ]
+            },
+            "activity": {
+              "enum": [
+                "Unknown",
+                "In Progress",
+                "Paused",
+                "Blocked",
+                "Idle",
+                "Dormant"
+              ]
+            },
+            "completion": {
+              "enum": [
+                "Unknown",
+                "Not Started",
+                "Incomplete",
+                "Complete",
+                "Not Applicable"
+              ]
+            },
+            "integration": {
+              "enum": [
+                "Unknown",
+                "Unintegrated",
+                "Partially Integrated",
+                "Integrated"
+              ]
+            },
+            "restrictions": {
+              "enum": [
+                "Unknown",
+                "None",
+                "Frozen",
+                "Read-only",
+                "Protected",
+                "Owner Approval Required"
+              ]
+            }
+          },
+          "required": [
+            "purpose",
+            "disposition",
+            "historical_role",
+            "activity",
+            "completion",
+            "integration",
+            "restrictions"
+          ],
+          "additionalProperties": false
+        },
+        "after_classification": {
+          "type": "object",
+          "properties": {
+            "purpose": {
+              "enum": [
+                "Unknown",
+                "Feature",
+                "Fix",
+                "Infrastructure",
+                "Release",
+                "Documentation",
+                "Audit",
+                "Experiment",
+                "System"
+              ]
+            },
+            "disposition": {
+              "enum": [
+                "Unknown",
+                "Active",
+                "Legacy",
+                "Retired"
+              ]
+            },
+            "historical_role": {
+              "enum": [
+                "Unknown",
+                "None",
+                "Snapshot",
+                "Audit Evidence",
+                "Experiment",
+                "Previous Implementation",
+                "Superseded Work"
+              ]
+            },
+            "activity": {
+              "enum": [
+                "Unknown",
+                "In Progress",
+                "Paused",
+                "Blocked",
+                "Idle",
+                "Dormant"
+              ]
+            },
+            "completion": {
+              "enum": [
+                "Unknown",
+                "Not Started",
+                "Incomplete",
+                "Complete",
+                "Not Applicable"
+              ]
+            },
+            "integration": {
+              "enum": [
+                "Unknown",
+                "Unintegrated",
+                "Partially Integrated",
+                "Integrated"
+              ]
+            },
+            "restrictions": {
+              "enum": [
+                "Unknown",
+                "None",
+                "Frozen",
+                "Read-only",
+                "Protected",
+                "Owner Approval Required"
+              ]
+            }
+          },
+          "required": [
+            "purpose",
+            "disposition",
+            "historical_role",
+            "activity",
+            "completion",
+            "integration",
+            "restrictions"
+          ],
+          "additionalProperties": false
+        },
+        "previous_lifecycle_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^evt_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "corrects": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^evt_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "retirement_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^evt_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "workspace_membership_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^mem_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "dependency_review": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "tip": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "tree": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "recorded_at": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "coverage": {
+                  "enum": [
+                    "complete",
+                    "partial",
+                    "unavailable"
+                  ]
+                },
+                "checks": {
+                  "type": "object",
+                  "properties": {
+                    "open_pull_requests": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "unmerged_work": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "branch_relationships": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "workflow_automation": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "scripts": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "configuration": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "documentation": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "deployment": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "provider_side_effects": {
+                      "type": "object",
+                      "properties": {
+                        "outcome": {
+                          "enum": [
+                            "clear",
+                            "blocked",
+                            "unknown"
+                          ]
+                        },
+                        "reference": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "outcome",
+                        "reference"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "open_pull_requests",
+                    "unmerged_work",
+                    "branch_relationships",
+                    "workflow_automation",
+                    "scripts",
+                    "configuration",
+                    "documentation",
+                    "deployment",
+                    "provider_side_effects"
+                  ],
+                  "additionalProperties": false
+                },
+                "limitations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "tip",
+                "tree",
+                "recorded_at",
+                "coverage",
+                "checks",
+                "limitations"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "preservation_plan": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "replacement_branch_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^br_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "lessons": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "kind": {
+                "enum": [
+                  "owner_declaration",
+                  "host_evidence"
+                ]
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "source",
+              "reference",
+              "revision",
+              "kind",
+              "recorded_at"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "repository_id",
+        "branch_id",
+        "observation_id",
+        "kind",
+        "recorded_at",
+        "before",
+        "after",
+        "actor",
+        "authorization",
+        "reason",
+        "expected_head",
+        "tree",
+        "occurred_at",
+        "before_classification",
+        "after_classification",
+        "previous_lifecycle_id",
+        "corrects",
+        "retirement_id",
+        "workspace_membership_id",
+        "dependency_review",
+        "preservation_plan",
+        "replacement_branch_id",
+        "lessons",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^evt_[0-9a-f]{32}$"
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^obs_[0-9a-f]{32}$"
+        },
+        "kind": {
+          "const": "renamed"
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "before": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "tip": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "presence": {
+                  "enum": [
+                    "present",
+                    "absent"
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "tip",
+                "presence"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        },
+        "operation_receipt_id": {
+          "type": "string",
+          "pattern": "^op_[0-9a-f]{32}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "repository_id",
+        "branch_id",
+        "observation_id",
+        "kind",
+        "recorded_at",
+        "before",
+        "after",
+        "operation_receipt_id"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^evt_[0-9a-f]{32}$"
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^obs_[0-9a-f]{32}$"
+        },
+        "kind": {
+          "const": "context"
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "before": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tip": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "presence": {
+              "enum": [
+                "present",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "tip",
+            "presence"
+          ],
+          "additionalProperties": false
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "occurred_at": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "before_context": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "what_happened": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                },
+                "remaining": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                },
+                "next_context": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                },
+                "source_references": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "revision": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      },
+                      "path": {
+                        "anyOf": [
+                          {
+                            "type": "null"
+                          },
+                          {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        ]
+                      },
+                      "reference": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "revision",
+                      "path",
+                      "reference"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "uniqueItems": true
+                },
+                "relationships": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "branch_id": {
+                        "type": "string",
+                        "pattern": "^br_[0-9a-f]{32}$"
+                      },
+                      "kind": {
+                        "enum": [
+                          "upstream",
+                          "downstream",
+                          "related",
+                          "supersedes",
+                          "superseded_by",
+                          "replacement",
+                          "possible_overlap"
+                        ]
+                      },
+                      "evidence": {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "reference": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "revision": {
+                            "type": "string",
+                            "pattern": "^[0-9a-f]{40}$"
+                          },
+                          "kind": {
+                            "enum": [
+                              "owner_declaration",
+                              "host_evidence"
+                            ]
+                          },
+                          "recorded_at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "reference",
+                          "revision",
+                          "kind",
+                          "recorded_at"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "branch_id",
+                      "kind",
+                      "evidence"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "uniqueItems": true
+                },
+                "pull_requests": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "provider_id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "number": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "role": {
+                        "enum": [
+                          "head",
+                          "base",
+                          "related"
+                        ]
+                      },
+                      "evidence": {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "reference": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "revision": {
+                            "type": "string",
+                            "pattern": "^[0-9a-f]{40}$"
+                          },
+                          "kind": {
+                            "enum": [
+                              "owner_declaration",
+                              "host_evidence"
+                            ]
+                          },
+                          "recorded_at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "reference",
+                          "revision",
+                          "kind",
+                          "recorded_at"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "provider_id",
+                      "number",
+                      "role",
+                      "evidence"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "description",
+                "what_happened",
+                "remaining",
+                "next_context",
+                "source_references",
+                "relationships",
+                "pull_requests"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "after_context": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "what_happened": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1
+                }
+              ]
+            },
+            "remaining": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1
+                }
+              ]
+            },
+            "next_context": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1
+                }
+              ]
+            },
+            "source_references": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "revision": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  },
+                  "path": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    ]
+                  },
+                  "reference": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "revision",
+                  "path",
+                  "reference"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "relationships": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "branch_id": {
+                    "type": "string",
+                    "pattern": "^br_[0-9a-f]{32}$"
+                  },
+                  "kind": {
+                    "enum": [
+                      "upstream",
+                      "downstream",
+                      "related",
+                      "supersedes",
+                      "superseded_by",
+                      "replacement",
+                      "possible_overlap"
+                    ]
+                  },
+                  "evidence": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "reference": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "revision": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      },
+                      "kind": {
+                        "enum": [
+                          "owner_declaration",
+                          "host_evidence"
+                        ]
+                      },
+                      "recorded_at": {
+                        "type": "string",
+                        "format": "date-time"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "reference",
+                      "revision",
+                      "kind",
+                      "recorded_at"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "branch_id",
+                  "kind",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            },
+            "pull_requests": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "provider_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "number": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "role": {
+                    "enum": [
+                      "head",
+                      "base",
+                      "related"
+                    ]
+                  },
+                  "evidence": {
+                    "type": "object",
+                    "properties": {
+                      "source": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "reference": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "revision": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      },
+                      "kind": {
+                        "enum": [
+                          "owner_declaration",
+                          "host_evidence"
+                        ]
+                      },
+                      "recorded_at": {
+                        "type": "string",
+                        "format": "date-time"
+                      }
+                    },
+                    "required": [
+                      "source",
+                      "reference",
+                      "revision",
+                      "kind",
+                      "recorded_at"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "provider_id",
+                  "number",
+                  "role",
+                  "evidence"
+                ],
+                "additionalProperties": false
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "description",
+            "what_happened",
+            "remaining",
+            "next_context",
+            "source_references",
+            "relationships",
+            "pull_requests"
+          ],
+          "additionalProperties": false
+        },
+        "previous_context_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^evt_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "kind": {
+                "enum": [
+                  "owner_declaration",
+                  "host_evidence"
+                ]
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "source",
+              "reference",
+              "revision",
+              "kind",
+              "recorded_at"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "repository_id",
+        "branch_id",
+        "observation_id",
+        "kind",
+        "recorded_at",
+        "before",
+        "after",
+        "actor",
+        "authorization",
+        "authority_reference",
+        "reason",
+        "expected_head",
+        "occurred_at",
+        "before_context",
+        "after_context",
+        "previous_context_id",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

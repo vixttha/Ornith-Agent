@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H observation v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^obs_[0-9a-f]{32}$"
+    },
+    "repository_id": {
+      "type": "string",
+      "pattern": "^repo_[0-9a-f]{32}$"
+    },
+    "source": {
+      "enum": [
+        "github:branches",
+        "git:ls-remote",
+        "git:bare",
+        "github:rest"
+      ]
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expected_head": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "refs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{40}$"
+      }
+    },
+    "pages": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage": {
+      "enum": [
+        "complete",
+        "partial",
+        "failed",
+        "unavailable"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "const": "visible_repository_heads"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "completed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "permission_scope": {
+          "enum": [
+            "public",
+            "authorized_visible",
+            "unavailable",
+            "unknown"
+          ]
+        },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "activity": {
+              "enum": [
+                "complete",
+                "partial",
+                "unavailable",
+                "not_requested"
+              ]
+            },
+            "integration": {
+              "enum": [
+                "unavailable",
+                "not_requested",
+                "partial"
+              ]
+            },
+            "release": {
+              "enum": [
+                "unavailable",
+                "not_requested",
+                "partial"
+              ]
+            }
+          },
+          "required": [
+            "activity",
+            "integration",
+            "release"
+          ],
+          "additionalProperties": false
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "activity": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "tip": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "committed_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "tip",
+              "committed_at"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "work_scopes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "provider_id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "repository": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_head": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "scope_id": {
+                "type": "string",
+                "pattern": "^scope_[0-9a-f]{32}$"
+              },
+              "base": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "head": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "integration": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "base": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{40}$"
+                    },
+                    "head": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{40}$"
+                    },
+                    "relation": {
+                      "enum": [
+                        "base_ancestor_or_equal",
+                        "ancestry_not_established"
+                      ]
+                    },
+                    "reference": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "base",
+                    "head",
+                    "relation",
+                    "reference"
+                  ],
+                  "additionalProperties": false
+                },
+                "uniqueItems": true
+              },
+              "releases": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "tag": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "commit": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{40}$"
+                    },
+                    "published_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "prerelease": {
+                      "type": "boolean"
+                    },
+                    "relation": {
+                      "enum": [
+                        "base_ancestor_or_equal",
+                        "ancestry_not_established"
+                      ]
+                    },
+                    "reference": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "tag",
+                    "commit",
+                    "published_at",
+                    "prerelease",
+                    "relation",
+                    "reference"
+                  ],
+                  "additionalProperties": false
+                },
+                "uniqueItems": true
+              },
+              "limitations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "interpretation": {
+                "const": "current_provider_evidence_not_release_decision"
+              }
+            },
+            "required": [
+              "provider_id",
+              "repository",
+              "source_head",
+              "recorded_at",
+              "scope_id",
+              "base",
+              "head",
+              "integration",
+              "releases",
+              "limitations",
+              "interpretation"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "scope",
+        "started_at",
+        "completed_at",
+        "permission_scope",
+        "metadata",
+        "reference",
+        "activity"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "repository_id",
+    "source",
+    "recorded_at",
+    "expected_head",
+    "refs",
+    "pages",
+    "coverage",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "description": "Backward-compatible pre-release extension; legacy receipts retain original claims."
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H policy v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "observation_mode": {
+      "enum": [
+        "manual",
+        "interval"
+      ]
+    },
+    "branch_deletion": {
+      "const": false
+    },
+    "provider_writes": {
+      "const": false
+    },
+    "automatic_membership": {
+      "const": false
+    },
+    "configuration": {
+      "type": "object",
+      "properties": {
+        "interval_seconds": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 60
+            }
+          ]
+        },
+        "configured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "previous_policy_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "interval_seconds",
+        "configured_at",
+        "actor",
+        "authorization",
+        "authority_reference",
+        "expected_head",
+        "previous_policy_digest"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "observation_mode",
+    "branch_deletion",
+    "provider_writes",
+    "automatic_membership"
+  ],
+  "additionalProperties": false
+}

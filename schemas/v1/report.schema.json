@@ -1,0 +1,433 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H report v1",
+  "description": "Append-only active proposal and review shapes. Original design-only draft remains shape-readable but is not a canonical report.",
+  "anyOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^report_[0-9a-f]{32}$"
+        },
+        "expected_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "expected_tip": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "authorization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_type": {
+          "const": "proposal"
+        },
+        "reporter": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "authority": {
+          "const": "Reporter"
+        },
+        "proposed_field": {
+          "enum": [
+            "purpose",
+            "activity",
+            "completion",
+            "blocker",
+            "dependency",
+            "continuation",
+            "membership",
+            "release_condition"
+          ]
+        },
+        "proposed_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "reference",
+              "revision"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "confidence": {
+          "enum": [
+            "Unknown",
+            "Low",
+            "Medium",
+            "High"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "review_status": {
+          "const": "pending"
+        }
+      },
+      "required": [
+        "schema_version",
+        "repository_id",
+        "branch_id",
+        "id",
+        "expected_head",
+        "expected_tip",
+        "authorization",
+        "authority_reference",
+        "record_type",
+        "reporter",
+        "source",
+        "submitted_at",
+        "authority",
+        "proposed_field",
+        "proposed_value",
+        "reason",
+        "evidence",
+        "confidence",
+        "limitations",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^report_[0-9a-f]{32}$"
+        },
+        "expected_head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "expected_tip": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "authorization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_type": {
+          "const": "review"
+        },
+        "report_id": {
+          "type": "string",
+          "pattern": "^report_[0-9a-f]{32}$"
+        },
+        "previous_review_id": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^report_[0-9a-f]{32}$"
+            }
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority": {
+          "const": "Approver"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_status": {
+          "enum": [
+            "accepted",
+            "rejected",
+            "superseded",
+            "unresolved"
+          ]
+        },
+        "decision_path": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "superseded_by": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^report_[0-9a-f]{32}$"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "repository_id",
+        "branch_id",
+        "id",
+        "expected_head",
+        "expected_tip",
+        "authorization",
+        "authority_reference",
+        "record_type",
+        "report_id",
+        "previous_review_id",
+        "reviewer",
+        "authority",
+        "reviewed_at",
+        "reason",
+        "review_status",
+        "decision_path",
+        "superseded_by"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "repository_id": {
+          "type": "string",
+          "pattern": "^repo_[0-9a-f]{32}$"
+        },
+        "branch_id": {
+          "type": "string",
+          "pattern": "^br_[0-9a-f]{32}$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^report_[0-9a-f]{32}$"
+        },
+        "reporter": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "submitted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "authority": {
+          "enum": [
+            "Reader",
+            "Reporter",
+            "Approver",
+            "Operator"
+          ]
+        },
+        "proposed_field": {
+          "enum": [
+            "purpose",
+            "activity",
+            "completion",
+            "blocker",
+            "dependency",
+            "continuation"
+          ]
+        },
+        "proposed_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "reference",
+              "revision"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "confidence": {
+          "enum": [
+            "Unknown",
+            "Low",
+            "Medium",
+            "High"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "review_status": {
+          "enum": [
+            "pending",
+            "accepted",
+            "rejected",
+            "superseded",
+            "unresolved"
+          ]
+        },
+        "acceptance_actor": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "accepted_at": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "authorization": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "repository_id",
+        "branch_id",
+        "id",
+        "reporter",
+        "source",
+        "submitted_at",
+        "authority",
+        "proposed_field",
+        "proposed_value",
+        "evidence",
+        "confidence",
+        "limitations",
+        "review_status",
+        "acceptance_actor",
+        "accepted_at",
+        "authorization"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

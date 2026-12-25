@@ -1,0 +1,12 @@
+{
+  "canonical_branch": "A.R.C.H",
+  "default_branch": "main",
+  "id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "installed_at": "2026-12-25T07:45:11.837536+00:00",
+  "provider": "github",
+  "provider_id": 1511052517,
+  "repository": "vixttha/Ornith-Agent",
+  "schema_version": 1,
+  "source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
+  "workspace_id": "ws_45b0aa76f9d54d2ba96fa238abe63258"
+}

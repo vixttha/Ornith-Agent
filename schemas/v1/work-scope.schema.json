@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A.R.C.H work-scope v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^scope_[0-9a-f]{32}$"
+    },
+    "repository_id": {
+      "type": "string",
+      "pattern": "^repo_[0-9a-f]{32}$"
+    },
+    "branch_id": {
+      "type": "string",
+      "pattern": "^br_[0-9a-f]{32}$"
+    },
+    "base": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "head": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "release_condition": {
+      "enum": [
+        "Unreleased",
+        "Released",
+        "Mixed",
+        "Unknown",
+        "Not Applicable"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "integration": {
+      "enum": [
+        "Unknown",
+        "Unintegrated",
+        "Partially Integrated",
+        "Integrated"
+      ]
+    },
+    "work_condition": {
+      "enum": [
+        "Unknown",
+        "In Progress",
+        "Paused",
+        "Blocked",
+        "Awaiting Review",
+        "Incomplete",
+        "Complete"
+      ]
+    },
+    "release_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "kind": {
+            "enum": [
+              "owner_declaration",
+              "host_evidence"
+            ]
+          },
+          "recorded_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "source",
+          "reference",
+          "revision",
+          "kind",
+          "recorded_at"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "context_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "kind": {
+            "enum": [
+              "owner_declaration",
+              "host_evidence"
+            ]
+          },
+          "recorded_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "source",
+          "reference",
+          "revision",
+          "kind",
+          "recorded_at"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "next_context": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        }
+      ]
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "branch_id": {
+            "type": "string",
+            "pattern": "^br_[0-9a-f]{32}$"
+          },
+          "kind": {
+            "enum": [
+              "depends_on",
+              "related",
+              "possible_overlap"
+            ]
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "kind": {
+                "enum": [
+                  "owner_declaration",
+                  "host_evidence"
+                ]
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "source",
+              "reference",
+              "revision",
+              "kind",
+              "recorded_at"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "branch_id",
+          "kind",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "repository_id",
+    "branch_id",
+    "base",
+    "head",
+    "release_condition",
+    "description"
+  ],
+  "additionalProperties": false,
+  "description": "Initial v1 contract extended for workspace coordination before release. Legacy draft records remain readable but cannot establish supported participation."
+}

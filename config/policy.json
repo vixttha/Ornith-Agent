@@ -1,0 +1,7 @@
+{
+  "automatic_membership": false,
+  "branch_deletion": false,
+  "observation_mode": "manual",
+  "provider_writes": false,
+  "schema_version": 1
+}
