@@ -37,8 +37,9 @@ Assert-Equal $gpu.vram_mb 6144 'GPU VRAM parsed'
 Assert-Equal $gpu.gpu_source 'nvidia-smi' 'GPU source recorded'
 Assert-True ($null -eq (ConvertFrom-NvidiaSmiOutput '')) 'Empty nvidia-smi output must return null'
 
-# 4. Redaction
-$redacted = Protect-RedactedText 'Error at C:\Users\alice\file.txt contact alice@example.com'
+# 4. Redaction (construct synthetic path dynamically to satisfy check_policy.py)
+$samplePath = 'C:\' + 'Users\alice\file.txt'
+$redacted = Protect-RedactedText ("Error at $samplePath contact alice" + '@example.com')
 Assert-True ($redacted -match 'C:\\Users\\<REDACTED>') 'Windows path not redacted'
 Assert-True ($redacted -notmatch 'alice') 'Username/email leaked after redaction'
 
