@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 57cbe9e2382c6b3c6578556819fad2e237062e72
+Projection input head: 7e4f29614bb80df30da4034e675c8bc6812c218b
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;45&#46;582364&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;46&#46;399382&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;25T07&#58;52&#58;21&#46;816774&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -31,8 +31,9 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_9abd6f7daa3549608416c862d5c9421e.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_d3a0737c48d648c1ac3d3fff7473339e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_90b8d57daba84bfc893a69aa8abc450b.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -87,7 +88,7 @@ None recorded.
   - [Branch context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
   - Recorded continuation at current revision: Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;
-  - Uncertainty: membership_not_evidenced
+  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130
   - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Reconcile feature evidence and live acceptance obligations&#46;
