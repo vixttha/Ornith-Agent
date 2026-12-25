@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: 2930556d322ef30674b7163c5785189c1044e264
+Projection input head: ec39b7a23441229636f0b0d0c8966b25dd2497b2
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;29&#46;641030&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;30&#46;273194&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json) — 5 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 4 · [Latest recorded receipt](../operations/receipts/op_553aefb75f9c46628b3c325530e2665d.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_0dfda4fa0389499e95925230bbd23fc2.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 17. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -96,10 +95,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [classification](../history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json) · 4 event(s) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130 · [context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_ba26a31af5664e198e56cdf2e9876df5.json) · [Context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130 · [context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json) · 3 event(s) · [Context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_current_revision)
 - [release&#47;v0&#46;0&#46;1](../branches/records/br_40f2371be7714e2b805d9abaabdc0ddc.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Release / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
