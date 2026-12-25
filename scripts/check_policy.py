@@ -254,6 +254,22 @@ def check_workflows() -> None:
         require("persist-credentials: false" in text, f"{wf.name}: checkout must set persist-credentials: false")
 
 
+def check_tools_budget_policy() -> None:
+    tools_dir = ROOT / "tools"
+    require(tools_dir.is_dir(), "tools/ directory missing")
+    registry_text = (tools_dir / "registry.py").read_text(encoding="utf-8")
+    m_frac = re.search(r"BUDGET_FRACTION\s*=\s*([0-9.]+)", registry_text)
+    require(m_frac is not None, "tools/registry.py must define BUDGET_FRACTION")
+    require(0.0 < float(m_frac.group(1)) <= 0.25, "BUDGET_FRACTION must stay <= 0.25")
+    forbidden_imports = re.compile(r"^\s*(?:import|from)\s+(urllib|http|socket|requests)\b", re.MULTILINE)
+    for py_file in sorted(tools_dir.glob("*.py")):
+        content = py_file.read_text(encoding="utf-8")
+        require(
+            forbidden_imports.search(content) is None,
+            f"{py_file.name}: network imports are forbidden in offline tools/",
+        )
+
+
 def main() -> int:
     try:
         check_repo_hygiene()
@@ -262,6 +278,7 @@ def main() -> int:
         check_hermes_profile(contexts[EXPECTED_HERMES_ALIAS])
         check_launchers()
         check_workflows()
+        check_tools_budget_policy()
     except PolicyError as exc:
         print(f"POLICY CHECK FAILED: {exc}", file=sys.stderr)
         return 1
