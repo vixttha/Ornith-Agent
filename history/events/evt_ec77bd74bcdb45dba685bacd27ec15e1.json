@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_5fa1d83c81ff4bf7b9d23ef52c2648a1",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:32.800740+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/bfc6283ad2257783067175103f215be5844c7f8b",
+      "revision": "bfc6283ad2257783067175103f215be5844c7f8b",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "1b26b6f4690e3cd6202c90dad5a39352d69e9249",
+  "id": "evt_ec77bd74bcdb45dba685bacd27ec15e1",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+  "recorded_at": "2026-12-25T07:52:34.797497+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "14897df1a04ee271d7eaa9a2b904b10d617340f3",
+  "workspace_membership_id": null
+}
