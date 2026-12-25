@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "release/v0.0.1",
+    "presence": "present",
+    "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Release",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "release/v0.0.1",
+    "presence": "present",
+    "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_40f2371be7714e2b805d9abaabdc0ddc",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+      "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "3a1d125d2571420caf572c24969f0aaa67cbd3d7",
+  "id": "evt_7a3fd036fa164624b0250f9519967b35",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+  "recorded_at": "2026-12-25T07:52:27.171567+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "3118432d4448f77cf77ec2504efd0a0e4ac2c999",
+  "workspace_membership_id": null
+}

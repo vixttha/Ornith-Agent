@@ -670,7 +670,7 @@
         "metadata_operation_reconciliation_required"
       ],
       "bound_default_name": false,
-      "classification_provenance": "recorded_not_authenticated",
+      "classification_provenance": "decision_recorded_not_authenticated",
       "completion": "Unknown",
       "context": {
         "data": {
@@ -785,6 +785,86 @@
           "path": "history/events/evt_052aa6f5ab4b4a78be4bab58e99d99f8.json",
           "recorded_at": "2026-12-25T07:52:25.488462+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "release/v0.0.1",
+            "presence": "present",
+            "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+          },
+          "before": {
+            "name": "release/v0.0.1",
+            "presence": "present",
+            "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+          },
+          "chronology": "occurrence_unavailable",
+          "decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "release/v0.0.1",
+              "presence": "present",
+              "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+            },
+            "after_classification": {
+              "activity": "Unknown",
+              "completion": "Unknown",
+              "disposition": "Unknown",
+              "historical_role": "Unknown",
+              "integration": "Unknown",
+              "purpose": "Release",
+              "restrictions": "Unknown"
+            },
+            "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+            "before": {
+              "name": "release/v0.0.1",
+              "presence": "present",
+              "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+            },
+            "before_classification": {
+              "activity": "Unknown",
+              "completion": "Unknown",
+              "disposition": "Unknown",
+              "historical_role": "Unknown",
+              "integration": "Unknown",
+              "purpose": "Unknown",
+              "restrictions": "Unknown"
+            },
+            "branch_id": "br_40f2371be7714e2b805d9abaabdc0ddc",
+            "corrects": null,
+            "dependency_review": null,
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-25T07:52:25.488462+00:00",
+                "reference": "https://github.com/vixttha/Ornith-Agent/commit/3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+                "revision": "3a114af78974324bcbd0d78c4407ca19b9b50aa7",
+                "source": "GitHub pinned branch and owner project discussion"
+              }
+            ],
+            "expected_head": "3a1d125d2571420caf572c24969f0aaa67cbd3d7",
+            "id": "evt_7a3fd036fa164624b0250f9519967b35",
+            "kind": "classification",
+            "lessons": null,
+            "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+            "occurred_at": null,
+            "preservation_plan": null,
+            "previous_lifecycle_id": null,
+            "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+            "recorded_at": "2026-12-25T07:52:27.171567+00:00",
+            "replacement_branch_id": null,
+            "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+            "retirement_id": null,
+            "schema_version": 1,
+            "tree": "3118432d4448f77cf77ec2504efd0a0e4ac2c999",
+            "workspace_membership_id": null
+          },
+          "id": "evt_7a3fd036fa164624b0250f9519967b35",
+          "kind": "classification",
+          "observation_path": "observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json",
+          "occurred_at": null,
+          "path": "history/events/evt_7a3fd036fa164624b0250f9519967b35.json",
+          "recorded_at": "2026-12-25T07:52:27.171567+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_40f2371be7714e2b805d9abaabdc0ddc",
@@ -811,7 +891,7 @@
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
-      "purpose": "Unknown",
+      "purpose": "Release",
       "record_path": "branches/records/br_40f2371be7714e2b805d9abaabdc0ddc.json",
       "relationship_status": "not_evaluated",
       "reports": [],
@@ -896,7 +976,7 @@
       "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
     }
   ],
-  "canonical_digest": "00de9d41737a87222aacbb049b32fadc469b53afa4fa613b9a8350401ac844b8",
+  "canonical_digest": "8f3b4c2ce84fdae46b27acdf4f34b939ce84ec2ab4bb25b6259a1d74bc0235ae",
   "counts": {
     "absent": 1,
     "present": 7,
@@ -905,11 +985,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:27.171567+00:00",
+  "generated_at": "2026-12-25T07:52:27.787565+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 15,
-    "latest_event_path": "history/events/evt_052aa6f5ab4b4a78be4bab58e99d99f8.json",
+    "history_count": 16,
+    "latest_event_path": "history/events/evt_7a3fd036fa164624b0250f9519967b35.json",
     "latest_receipt_path": "operations/receipts/op_fbf5956eba864714b3a33e46e1efff9d.json",
     "latest_request_path": "operations/requests/op_1917c3e2ec5c4b839589c2877d885858.json",
     "pending": [
@@ -984,7 +1064,7 @@
   },
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "3a1d125d2571420caf572c24969f0aaa67cbd3d7",
+  "source_head": "7b13a3ff944fc78741dcc12ddc52a7dadacac8da",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
