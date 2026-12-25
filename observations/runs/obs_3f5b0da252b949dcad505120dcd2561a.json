@@ -1,0 +1,62 @@
+{
+  "coverage": "complete",
+  "expected_head": "fb907fbc1a49c338bafeb38670f88a1cb4460f1c",
+  "id": "obs_3f5b0da252b949dcad505120dcd2561a",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-25T08:03:08Z",
+        "tip": "fb907fbc1a49c338bafeb38670f88a1cb4460f1c"
+      },
+      "Lydite-Test-Vault": {
+        "committed_at": "2026-12-25T02:03:01-05:00",
+        "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-25T08:13:34Z",
+        "tip": "29995a329788caec597e0cb334bb035e553ed0c9"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-25T02:06:03-05:00",
+        "tip": "bfc6283ad2257783067175103f215be5844c7f8b"
+      },
+      "catalog-validation-runner": {
+        "committed_at": "2026-12-25T02:52:06-05:00",
+        "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+      },
+      "main": {
+        "committed_at": "2026-12-25T03:13:21-05:00",
+        "tip": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc"
+      },
+      "release/v0.0.1": {
+        "committed_at": "2026-12-25T02:01:50-05:00",
+        "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+      }
+    },
+    "completed_at": "2026-12-25T08:13:49.712070+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H observation after PR #18 merge and Provenistem sync; actor: vixttha; request digest: 5a7310d79d2f5978f40bba9fa7e3e515fd717aaa4dc1619ad037cdc64a3aa7c3",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-25T08:13:49.540667+00:00"
+  },
+  "recorded_at": "2026-12-25T08:13:49.712458+00:00",
+  "refs": {
+    "A.R.C.H": "fb907fbc1a49c338bafeb38670f88a1cb4460f1c",
+    "Lydite-Test-Vault": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d",
+    "Provenistem": "29995a329788caec597e0cb334bb035e553ed0c9",
+    "Veraphify": "bfc6283ad2257783067175103f215be5844c7f8b",
+    "catalog-validation-runner": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+    "main": "baede6537fe2a602b85bb38ce24e964d1ba8a2cc",
+    "release/v0.0.1": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
+  },
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1,
+  "source": "git:bare"
+}

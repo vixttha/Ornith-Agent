@@ -4,17 +4,17 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: f9b29c7748b1d8aacd72005c4d960472e6521c3f
+Projection input head: fb907fbc1a49c338bafeb38670f88a1cb4460f1c
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T08&#58;03&#58;07&#46;047353&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T08&#58;13&#58;49&#46;712458&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
-Last attempted observation: 2026&#45;12&#45;25T08&#58;03&#58;07&#46;047353&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;25T08&#58;13&#58;49&#46;712458&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;25T08&#58;03&#58;07&#46;047353&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;25T08&#58;13&#58;49&#46;712458&#43;00&#58;00
 
 Observation source: git&#58;bare
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_d8da5bd06cf2471f9f167ef4a567a861.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_fc73b8eee983491d85795ab44698e185.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json); historical outcomes are not current host proof.
 
@@ -48,12 +48,14 @@ Start with a supported participating decision and its current scope. Confirm the
 
 Earlier outstanding scopes retain obligations at their recorded revision. Their blockers are not automatically current blockers; consult the latest branch context and authorized scope evidence. Unknown membership does not mean active work, retirement or exclusion.
 
-Participating: 1 | Recorded exclusions: 0 | Unresolved membership: 8
+Participating: 0 | Recorded exclusions: 0 | Unresolved membership: 9
 
 No actionable implementation continuation is established by current recorded scopes.
 
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — review recorded blockers; [scope](../workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json); exact recorded revision cb6f58917d51250e93720370c5aa889c21d2e1d5; verify current host state and authority before acting.
-  - Recorded context (not permission): Continue issue &#35;4 Claude compaction verification&#59; offline first&#44; live acceptance separate
+
+### Earlier obligations requiring reconciliation
+
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) · [Earlier scope](../workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json) · revision cb6f58917d51250e93720370c5aa889c21d2e1d5 — not a current assignment.
 
 ## Recorded relationships
 
@@ -61,26 +63,17 @@ Current and historical claims only; no execution order or clearance.
 
 None recorded.
 
-## Supported participating decisions (1)
+## Supported participating decisions (0)
 
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Participating; recorded membership Participating; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip cb6f58917d51250e93720370c5aa889c21d2e1d5
-  - [Branch context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
-  - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
-  - Recorded continuation at current revision: Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;
-  - [Latest decision](../workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json) · basis current&#95;work
-  - [Scope](../workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json): v0&#46;0&#46;2 reliability work&#59; offline compaction guard integrated&#59; live obligations open; scope status current; work In Progress; integration Integrated; release Unreleased; revision cb6f58917d51250e93720370c5aa889c21d2e1d5
-    - [Scope status decision](../workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json)
-    - Current scope recorded blocker: Live Windows Codex hook support unverified &#40;&#35;2&#41;
-    - Current scope recorded blocker: Live Ollama prompt budget and client integration unverified &#40;&#35;8&#41;
-    - Current scope next context: Continue issue &#35;4 Claude compaction verification&#59; offline first&#44; live acceptance separate
+None recorded.
 
 ## Recorded exclusions (0)
 
 None recorded.
 
-## Unresolved or requiring reconciliation (8)
+## Unresolved or requiring reconciliation (9)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip f9b29c7748b1d8aacd72005c4d960472e6521c3f
+- [A&#46;R&#46;C&#46;H](../branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip fb907fbc1a49c338bafeb38670f88a1cb4460f1c
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#45;runner](../branches/records/br_1867abf998744f20ba092a38bffbb806.json) — Unresolved; recorded membership Unresolved; Unknown; absent; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 17a3d0bd09370aac5363952f20a76278838768eb
   - Uncertainty: membership_not_evidenced
@@ -89,14 +82,25 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Finish native population and readback&#59; no recurring schedule&#46;
   - Recorded continuation at current revision: Preserve runner evidence&#59; no further execution unless authorized&#46;
   - Uncertainty: membership_not_evidenced
-- [docs&#47;master&#45;roadmap](../branches/records/br_6ac39f47444d4d86b48fd383fe7ea28f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 3d74f3aa7d151ba03c9730b78c16a7c8dda98f60
+- [docs&#47;master&#45;roadmap](../branches/records/br_6ac39f47444d4d86b48fd383fe7ea28f.json) — Unresolved; recorded membership Unresolved; Unknown; absent; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 3d74f3aa7d151ba03c9730b78c16a7c8dda98f60
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_a8b915aded724fe5b5de0e0a929cc43c.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 7ba1ea7fa7d8df5aa8726115038a298df2f7e19d
   - [Branch context](../history/events/evt_3cc0dea4b5cc4cc48e9e0bb9c69a66d5.json): Dedicated test vault branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Project&#45;specific test population and activation not verified&#46;
   - Recorded continuation at current revision: Inspect native test inventory and reconcile with current CI&#46;
   - Uncertainty: membership_not_evidenced
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip a25b9a03e37e8f121ebb3e48e802d654e602a25c
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Unresolved; recorded membership Participating; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip baede6537fe2a602b85bb38ce24e964d1ba8a2cc
+  - [Branch context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_prior_revision)
+  - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
+  - Prior-revision continuation (reconcile before use): Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;
+  - [Latest decision](../workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json) · basis current&#95;work
+  - Uncertainty: decision_tip_changed, no_current_evidenced_unreleased_scope
+  - [Scope](../workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json): v0&#46;0&#46;2 reliability work&#59; offline compaction guard integrated&#59; live obligations open; scope status outstanding; work In Progress; integration Integrated; release Unreleased; revision cb6f58917d51250e93720370c5aa889c21d2e1d5
+    - [Scope status decision](../workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json)
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Live Windows Codex hook support unverified &#40;&#35;2&#41;
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Live Ollama prompt budget and client integration unverified &#40;&#35;8&#41;
+    - Earlier or unresolved scope next context: Continue issue &#35;4 Claude compaction verification&#59; offline first&#44; live acceptance separate
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 29995a329788caec597e0cb334bb035e553ed0c9
   - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_prior_revision)
   - Recorded remaining context (does not discharge scope obligations): Reconcile feature evidence and live acceptance obligations&#46;
   - Prior-revision continuation (reconcile before use): Run native check&#47;build&#47;check and update evidence without inventing completion&#46;
