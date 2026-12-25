@@ -1,0 +1,30 @@
+model:
+  provider: custom
+  default: ornith-hermes:9b
+  base_url: http://127.0.0.1:11434/v1
+  api_mode: chat_completions
+  context_length: 65536
+  ollama_num_ctx: 65536
+platform_toolsets:
+  cli: [file, terminal, skills]
+plugins:
+  enabled: []
+skills:
+  auto_load: []
+  external_dirs: []
+  project_discovery: false
+  index_desc_limit: 60
+agent:
+  coding_context: focus
+  coding_instructions: Inspect only relevant files. Load skills only when needed. Keep tool output short.
+tool_output:
+  max_bytes: 4800
+  max_lines: 80
+  max_line_length: 500
+compression:
+  enabled: true
+  threshold: 0.5
+  threshold_tokens: 24000
+auxiliary:
+  compression:
+    provider: main
