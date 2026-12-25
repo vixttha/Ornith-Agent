@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 04c7e3365b0d1db863b26c715f1d3649fbd62ec5
+Projection input head: 9115c1efb7ed2d56bdb7522d824690adcb61098c
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;23&#46;854290&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;24&#46;414124&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_1e199c705cb6426eb595cdb45b5aca23.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json) — 2 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 1 · [Latest recorded receipt](../operations/receipts/op_cd709a6e4c144bf48c9dee1712902076.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_01bb7d70b42d4ee59fce304ffff715a2.json) — pending; inspect actual readback; never redispatch automatically.
@@ -78,7 +78,7 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_a8b915aded724fe5b5de0e0a929cc43c.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 7ba1ea7fa7d8df5aa8726115038a298df2f7e19d
   - Uncertainty: membership_not_evidenced
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip cb6f58917d51250e93720370c5aa889c21d2e1d5
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip cb6f58917d51250e93720370c5aa889c21d2e1d5
   - [Branch context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
   - Recorded continuation at current revision: Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;

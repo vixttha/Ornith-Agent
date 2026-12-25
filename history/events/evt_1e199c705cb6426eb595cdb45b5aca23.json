@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "main",
+    "presence": "present",
+    "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:22.332300+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "04c7e3365b0d1db863b26c715f1d3649fbd62ec5",
+  "id": "evt_1e199c705cb6426eb595cdb45b5aca23",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Classify observed branch purpose only; other lifecycle dimensions unresolved",
+  "recorded_at": "2026-12-25T07:52:23.854290+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "e9c34a5bf0791151c19d3ca262eded91adc63682",
+  "workspace_membership_id": null
+}
