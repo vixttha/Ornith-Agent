@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Ornith&#45;Agent
 
-Projection input head: b4f19aa0a033127524d1e3a6b8da86a9b8bf7d5e
+Projection input head: 9d9535765536568fbbc2aefb9203109688f0b048
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;22&#46;857799&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;23&#46;386821&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,7 +34,7 @@ Known identities: 8 | Present: 7 | Absent: 1 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_288a52aece2a4c1d9355cedc50fbe9de.json) — 1 recorded requests; use operations/requests/ or operation_history for others.
-- [Request requiring reconciliation](../operations/requests/op_288a52aece2a4c1d9355cedc50fbe9de.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 1 · [Latest recorded receipt](../operations/receipts/op_cd709a6e4c144bf48c9dee1712902076.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -49,7 +49,7 @@ Recorded branch events: 13. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -91,10 +91,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip 7ba1ea7fa7d8df5aa8726115038a298df2f7e19d · [discovered](../history/events/evt_0ced31fc101d471db39fbfe920056b93.json) · 1 event(s)
-- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) (default branch) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [main](../branches/records/br_b8e52393db584cfe9e89ed942713c389.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_288a52aece2a4c1d9355cedc50fbe9de.json) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_94b3a347347840c7be76a30ef565dd09.json) · tip cb6f58917d51250e93720370c5aa889c21d2e1d5 · [context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json) · 3 event(s) · [Context](../history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json): Primary Ornith&#45;Agent development&#59; local Ollama integration with Codex&#44; Claude Code and Hermes&#46; (recorded_current_revision)
 - [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
