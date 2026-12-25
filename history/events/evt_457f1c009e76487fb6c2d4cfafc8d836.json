@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+  },
+  "after_context": {
+    "description": "Primary Ornith-Agent development; local Ollama integration with Codex, Claude Code and Hermes.",
+    "next_context": "Continue issue 4; preserve offline versus live evidence and existing sandbox settings.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Issues 2 and 8 require live Windows verification; issue 4 status requires reconciliation against current main; remaining issues 1,3,5,6,7,9,10.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+        "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+      }
+    ],
+    "what_happened": "v0.0.1 released; PRs 13, 14 and 15 integrated poly-strict checks, synthetic tool budgets and offline compaction guard. Runtime enforcement not established."
+  },
+  "authority_reference": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "authorization": "Owner request to fill out Ornith-Agent A.R.C.H branch, 2026-12-25",
+  "before": {
+    "name": "main",
+    "presence": "present",
+    "tip": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+  },
+  "before_context": null,
+  "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-25T07:52:22.332300+00:00",
+      "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
+      "source": "GitHub pinned branch and owner project discussion"
+    }
+  ],
+  "expected_head": "6a019cddb6786a3eb124e89980dcc9d807b2c44f",
+  "id": "evt_457f1c009e76487fb6c2d4cfafc8d836",
+  "kind": "context",
+  "observation_id": "obs_94b3a347347840c7be76a30ef565dd09",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record initial branch context; unverified claims remain explicitly qualified",
+  "recorded_at": "2026-12-25T07:52:22.332300+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

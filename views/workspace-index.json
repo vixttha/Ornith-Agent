@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "a020332b6df1f056d47155b5edfdfc8ce30417af8155513c19bdef78f92d677c",
+  "canonical_digest": "0e69b9fa60f3b1e17609156273d246c05c275399f95cc469d0f58e6e26d55418",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:52:22.332300+00:00",
+  "generated_at": "2026-12-25T07:52:22.857799+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 12,
-    "latest_event_path": "history/events/evt_d9d8ba90ccc346e6b98e8814c45beefc.json",
+    "history_count": 13,
+    "latest_event_path": "history/events/evt_457f1c009e76487fb6c2d4cfafc8d836.json",
     "latest_receipt_path": null,
     "latest_request_path": "operations/requests/op_288a52aece2a4c1d9355cedc50fbe9de.json",
     "pending": [
@@ -89,7 +89,7 @@
   "participating": [],
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "6a019cddb6786a3eb124e89980dcc9d807b2c44f",
+  "source_head": "b4f19aa0a033127524d1e3a6b8da86a9b8bf7d5e",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -211,10 +211,28 @@
     {
       "activity": "Unknown",
       "authority_status": "external_verification_required",
-      "branch_context": null,
+      "branch_context": {
+        "data": {
+          "description": "Primary Ornith-Agent development; local Ollama integration with Codex, Claude Code and Hermes.",
+          "next_context": "Continue issue 4; preserve offline versus live evidence and existing sandbox settings.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Issues 2 and 8 require live Windows verification; issue 4 status requires reconciliation against current main; remaining issues 1,3,5,6,7,9,10.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+              "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+            }
+          ],
+          "what_happened": "v0.0.1 released; PRs 13, 14 and 15 integrated poly-strict checks, synthetic tool budgets and offline compaction guard. Runtime enforcement not established."
+        },
+        "event_id": "evt_457f1c009e76487fb6c2d4cfafc8d836",
+        "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+      },
       "branch_id": "br_b8e52393db584cfe9e89ed942713c389",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context_status": "recorded_current_revision",
       "continuation": [],
       "current_presence": "present",
       "decision": null,

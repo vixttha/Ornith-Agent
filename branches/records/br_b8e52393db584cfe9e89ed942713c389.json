@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Primary Ornith-Agent development; local Ollama integration with Codex, Claude Code and Hermes.",
+      "next_context": "Continue issue 4; preserve offline versus live evidence and existing sandbox settings.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Issues 2 and 8 require live Windows verification; issue 4 status requires reconciliation against current main; remaining issues 1,3,5,6,7,9,10.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/Ornith-Agent/commit/cb6f58917d51250e93720370c5aa889c21d2e1d5",
+          "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+        }
+      ],
+      "what_happened": "v0.0.1 released; PRs 13, 14 and 15 integrated poly-strict checks, synthetic tool budgets and offline compaction guard. Runtime enforcement not established."
+    },
+    "event_id": "evt_457f1c009e76487fb6c2d4cfafc8d836",
+    "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5"
+  },
   "disposition": "Unknown",
   "first_seen": "2026-12-25T07:45:12.502779+00:00",
   "historical_role": "Unknown",
