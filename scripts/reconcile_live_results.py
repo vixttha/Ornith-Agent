@@ -2,7 +2,9 @@
 """Reconcile results.json from scripts/verify_windows_live.ps1 for v0.0.2 gating.
 
 Strictly rejects dry-run outputs, unredacted paths/tokens, missing issues,
-`pending_live_run`, or `unresolved_failure` before reporting `READY_FOR_V0_0_2`.
+unknown source commits, non-runtime evidence claiming pass, missing exit codes
+for subprocess-backed checks, `pending_live_run`, or `unresolved_failure`
+before reporting `READY_FOR_V0_0_2`.
 """
 
 from __future__ import annotations
@@ -16,6 +18,18 @@ from pathlib import Path
 REQUIRED_ISSUES = tuple(range(1, 11))
 PASSING_DISPOSITIONS = frozenset({"fixed", "verified_workaround", "documented_upstream_blocker"})
 ALL_DISPOSITIONS = PASSING_DISPOSITIONS | frozenset({"unresolved_failure", "pending_live_run"})
+NON_RUNTIME_EVIDENCE = frozenset({
+    "config_only",
+    "env_only",
+    "manual_required",
+    "not_implemented",
+    "skipped",
+    "missing",
+    "runtime_reproduced",
+    "partial_persistence",
+    "incomplete",
+})
+SUBPROCESS_REQUIRED_EXIT_ISSUES = frozenset({1, 2, 3, 10})
 
 LEAK_PATTERNS = (
     ("windows_user_path", re.compile(r"C:\\Users\\(?!<REDACTED>)", re.IGNORECASE)),
@@ -42,6 +56,11 @@ def reconcile(data: dict) -> dict:
     if mode not in ("dry_run", "live_local"):
         errors.append(f"Invalid mode: {mode!r}")
 
+    source_commit = data.get("source_commit")
+    if mode == "live_local":
+        if not isinstance(source_commit, str) or not re.fullmatch(r"[0-9a-f]{40}", source_commit):
+            errors.append(f"Invalid or unknown source_commit in live_local mode: {source_commit!r}")
+
     all_text = "\n".join(_iter_strings(data))
     for label, pat in LEAK_PATTERNS:
         if pat.search(all_text):
@@ -55,10 +74,33 @@ def reconcile(data: dict) -> dict:
     for row in rows:
         num = row.get("issue")
         disp = row.get("disposition")
+        status = row.get("status")
+        ev_kind = row.get("evidence_kind")
+        timed_out = row.get("timed_out")
+        exit_code = row.get("exit_code")
+
         if disp not in ALL_DISPOSITIONS:
             errors.append(f"Issue #{num}: invalid disposition {disp!r}")
         if isinstance(num, int):
             by_num[num] = row
+
+        # Never allow missing/weak evidence to claim a passing disposition.
+        if disp in ("fixed", "verified_workaround"):
+            if ev_kind in NON_RUNTIME_EVIDENCE:
+                errors.append(f"Issue #{num}: evidence_kind {ev_kind!r} cannot support disposition {disp!r}")
+            if status != "pass":
+                errors.append(f"Issue #{num}: status {status!r} cannot support disposition {disp!r}")
+            if timed_out is True:
+                errors.append(f"Issue #{num}: timed_out=True cannot support disposition {disp!r}")
+        elif disp == "documented_upstream_blocker":
+            if ev_kind in ("missing", "skipped", "not_implemented", "runtime_reproduced"):
+                errors.append(
+                    f"Issue #{num}: evidence_kind {ev_kind!r} lacks verified upstream attribution for {disp!r}"
+                )
+
+        if mode == "live_local" and disp in PASSING_DISPOSITIONS and num in SUBPROCESS_REQUIRED_EXIT_ISSUES:
+            if not isinstance(exit_code, int) or isinstance(exit_code, bool):
+                errors.append(f"Issue #{num}: missing integer exit_code")
 
     missing = [n for n in REQUIRED_ISSUES if n not in by_num]
     if missing:
@@ -75,7 +117,7 @@ def reconcile(data: dict) -> dict:
         "status": "READY_FOR_V0_0_2" if ready else "NOT_READY_FOR_V0_0_2",
         "ready_for_v0_0_2": ready,
         "mode": mode,
-        "source_commit": data.get("source_commit"),
+        "source_commit": source_commit,
         "pending_issues": pending,
         "unresolved_issues": unresolved,
         "errors": errors,

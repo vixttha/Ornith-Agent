@@ -5,10 +5,10 @@ Run these bounded checks on your Windows PC using a **disposable folder and synt
 ## Automated One-Command Pipeline
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify_windows_live.ps1 -IncludeLiveClientProbes
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\path\to\Ornith-Agent\scripts\verify_windows_live.ps1" -IncludeLiveClientProbes -TimeoutSec 90
 ```
 
-Outputs are automatically redacted and written to `%TEMP%\ornith-live-verify-<timestamp>\`:
+Works from any working directory (repo root is resolved relative to the script). Prints `[1/10]`–`[10/10]` progress, checks `/api/ps` resource contention before each local model probe, runs strictly sequentially, kills the full process tree on timeout, and writes redacted outputs to `%TEMP%\ornith-live-verify-<timestamp>\`:
 - `results.json` (machine-readable `#1`–`#10` results)
 - `report.md` (human-readable table)
 - `evidence-receipt.json` (SHA-256 digests compatible with `Lydite-Test-Vault` and `Veraphify`)
