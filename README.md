@@ -41,3 +41,7 @@ Both use eight CPU threads, a batch size of 256, automatic GPU placement, temper
 The 16K profile is a compromise for 6 GB GPUs. Ollama recommends [64K or more for Codex](https://docs.ollama.com/integrations/codex). Long sessions can stall or lose instructions. Codex has also denied file reads on Windows. Hermes gateway replies were verified through the CLI. Desktop chat remains open for verification.
 
 See the [hardware measurements](BENCHMARKS.md), [open issues](https://github.com/vixttha/Ornith-Agent/issues) and [contribution guide](CONTRIBUTING.md).
+
+## License
+
+Ornith-Agent is source-available under the [PolyForm Strict License 1.0.0](LICENSE) (`PolyForm-Strict-1.0.0`).
