@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 3c90e165e4b8d51dee6484e160edbf20c685f896
+Projection input head: 1354313c04a24521b372b9e8ad6e6ab8ce5c54d7
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;25T07&#58;52&#58;30&#46;844085&#43;00&#58;00
+Generated: 2026&#45;12&#45;25T07&#58;52&#58;31&#46;518020&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_2a967230e57e447298a4da629318728b.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_7f551211e26446fbad494af7608ee178.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_0dfda4fa0389499e95925230bbd23fc2.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_7f551211e26446fbad494af7608ee178.json) — pending; inspect actual readback; never redispatch automatically.
@@ -83,7 +83,7 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Issues 2 and 8 require live Windows verification&#59; issue 4 status requires reconciliation against current main&#59; remaining issues 1&#44;3&#44;5&#44;6&#44;7&#44;9&#44;10&#46;
   - Recorded continuation at current revision: Continue issue 4&#59; preserve offline versus live evidence and existing sandbox settings&#46;
   - Uncertainty: membership_not_evidenced
-- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130
+- [Provenistem](../branches/records/br_eb51420b57d74bbb924d0df2ec713955.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Unknown; completion Unknown; integration Unknown; tip 042f6cf7cd6691ea18140a4820f20adcf4e9f130
   - [Branch context](../history/events/evt_e6645a4a52034d208759bbf35a9600f3.json): Dedicated project ideas and features catalog&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Reconcile feature evidence and live acceptance obligations&#46;
   - Recorded continuation at current revision: Run native check&#47;build&#47;check and update evidence without inventing completion&#46;
