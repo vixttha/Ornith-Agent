@@ -97,10 +97,12 @@ class RoadmapModulesTests(unittest.TestCase):
     def test_bnai_manifest_defaults_and_budget_gate(self) -> None:
         for comp in BNAI_COMPONENTS.values():
             self.assertFalse(comp.runtime_activation_default)
-        ok = validate_bnai_activation("codex", ["provenistem", "arch"], extra_schema_tokens=300)
+            self.assertEqual(comp.repo_branch_status, "installed")
+            self.assertIsNotNone(comp.branch_name)
+        ok = validate_bnai_activation("codex", ["provenistem", "arch", "code_stack", "readme_hq"], extra_schema_tokens=300)
         self.assertEqual(ok["status"], "PASS")
         with self.assertRaises(ValueError):
-            validate_bnai_activation("codex", ["code_stack"], extra_schema_tokens=100)
+            validate_bnai_activation("codex", ["nonexistent_bnai"], extra_schema_tokens=100)
         with self.assertRaises(BudgetExceededError):
             validate_bnai_activation("codex", ["provenistem"], extra_schema_tokens=900)
 
@@ -131,10 +133,7 @@ class RoadmapModulesTests(unittest.TestCase):
         self.assertEqual(rc["status"], "READY_FOR_OFFLINE_RC")
         self.assertTrue(rc["offline_ready"])
         self.assertFalse(rc["public_v0_1_0_ready"])
-        self.assertEqual(
-            rc["pending_owner_gates"],
-            ["live_windows_gate_verified", "license_v0_1_0_decision_recorded"],
-        )
+        self.assertEqual(rc["pending_owner_gates"], ["live_windows_gate_verified"])
 
         pub = evaluate_release_readiness(
             ROOT,

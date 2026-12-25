@@ -50,16 +50,16 @@ To prevent verification matrix explosion (`OS × GPU × RAM × model × runtime 
 | `v0.0.4` | Model compatibility | Proposed | Support multiple model sizes, quantizations (e.g., dense 9B vs. MoE 35B-A3B), reasoning flags, context windows, and compatible runtimes via the `v0.0.3` contract. | Offline compatibility matrix tests pass; at least two distinct model specs validated on Tier 1 hardware without modifying existing aliases. | `FEAT-000005`, `000021` |
 | `v0.0.5` | Agent compatibility | Proposed | Standardize explicit compatibility adapters (Codex CLI, Claude Code, Hermes, OpenCode, or others) for tools, context, compaction, and config isolation. | Adapter contract tests pass offline; each Tier 1 client keeps isolated home, lean defaults, and loopback-only endpoints. | `FEAT-000002`–`000004`, `000011`–`000016` |
 | `v0.0.6` | Cross-platform portability | Proposed | Verify the stdlib-Python core and thin OS wrappers on Windows, macOS (Apple Silicon / supported Intel), and Linux. | CI matrix passes offline tests on Windows, Linux, and macOS; Tier 1 vs. Tier 2/3 platforms labeled honestly. | `FEAT-000024` |
-| `v0.0.7` | BNAI integration | Proposed | Split into (a) **repo-level branches** (already installed: `A.R.C.H`, `Provenistem`, `Lydite-Test-Vault`, `Veraphify`; `Code Stack` and `README HQ` pending) and (b) **opt-in, budget-gated runtime activation** for local agents. | Activation stays opt-in, mechanical, and strictly below `#8`'s `<25%` initial context ceiling; zero default prompt bloat. | `FEAT-000022` |
+| `v0.0.7` | BNAI integration | Proposed | Split into (a) **repo-level branches** (all 6 installed: `A.R.C.H`, `Provenistem`, `Lydite-Test-Vault`, `Veraphify`, `Code-Stack`, `readme-hq`) and (b) **opt-in, budget-gated runtime activation** for local agents. | Activation stays opt-in, mechanical, and strictly below `#8`'s `<25%` initial context ceiling; zero default prompt bloat. | `FEAT-000022` |
 | `v0.0.8` | Execution management | Proposed | **External coordination only:** single-flight lockfile (prevent `16K ↔ 65K` reload thrash), bounded timeouts, read-only health checks, safe shutdowns, and optional external scheduler compatibility. No inside-the-loop agent orchestration. | Deterministic contention/timeout tests pass offline; concurrent client invocation fails bounded or queues cleanly without corrupting profiles. | `FEAT-000016`, `000023` |
-| `v0.0.9` | Release hardening | Proposed | Clean install, upgrade, uninstall, backward compatibility, security/privacy review, regression suite, and **license review**. | Clean-room install/upgrade/uninstall verified; zero leaked paths/secrets; **explicit owner decision recorded on `PolyForm-Strict-1.0.0` vs. open-source license before `v0.1.0`**. | `FEAT-000025` |
-| `v0.1.0` | Public foundation | Proposed | First broadly usable release matching its declared license and support tiers. | All `v0.0.9` gates green; reproducible release artifacts; honest Tier 1–3 support matrix and known limits published. | `FEAT-000025` |
+| `v0.0.9` | Release hardening | Proposed | Clean install, upgrade, uninstall, backward compatibility, security/privacy review, and license compliance check. | Clean-room install/upgrade/uninstall verified; zero leaked paths/secrets; `PolyForm-Strict-1.0.0` notice preserved (owner decision locked). | `FEAT-000025` |
+| `v0.1.0` | Public foundation | Proposed | First broadly usable source-available release matching `PolyForm-Strict-1.0.0` and declared support tiers. | All `v0.0.9` gates green; reproducible release artifacts; honest Tier 1–3 support matrix and known limits published. | `FEAT-000025` |
 
 ---
 
-## 5. License Note
+## 5. License Decision (Locked)
 
-`main` currently uses the [PolyForm Strict License 1.0.0](../LICENSE) (`PolyForm-Strict-1.0.0`): source-available for **noncommercial use**, with no modification or redistribution rights without separate permission. Before `v0.0.9` / `v0.1.0`, the owner must confirm whether `v0.1.0` remains source-available / noncommercial or adopts a different license for broader public reuse and contribution.
+Owner confirmed **keep [PolyForm Strict License 1.0.0](../LICENSE) (`PolyForm-Strict-1.0.0`)** for `Ornith-Agent` through `v0.1.0`. The project is **source-available for noncommercial use**, with no modification or redistribution rights without separate permission.
 
 ---
 

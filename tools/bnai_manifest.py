@@ -50,14 +50,14 @@ BNAI_COMPONENTS: dict[str, BnaiComponent] = {
     "code_stack": BnaiComponent(
         name="Code Stack",
         role="Development workflows and tech stewardship",
-        branch_name=None,
-        repo_branch_status="pending",
+        branch_name="Code-Stack",
+        repo_branch_status="installed",
     ),
     "readme_hq": BnaiComponent(
         name="README HQ",
         role="Documentation provenance and structure",
-        branch_name=None,
-        repo_branch_status="pending",
+        branch_name="readme-hq",
+        repo_branch_status="installed",
     ),
 }
 
