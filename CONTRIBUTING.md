@@ -7,11 +7,12 @@ Pick an [open issue](https://github.com/vixttha/Ornith-Agent/issues) and comment
 You can test setup without a GPU, models, client accounts or an Ollama server. Run from the repository root on Windows.
 
 ```powershell
+python3 scripts/check_policy.py
 powershell.exe -NoProfile -File .\tests\Smoke.ps1
 git diff --check
 ```
 
-The test uses a temporary data directory and a mock Ollama API. It checks read-only inspection, alias creation, repeat setup, config preservation, context agreement and conflict handling. GitHub Actions runs the same test on Windows for pushes and pull requests.
+`scripts/check_policy.py` verifies profile schemas, cross-file context agreement, launcher guardrails, loopback endpoints, pinned CI actions, and privacy/secret exclusions using only the Python standard library. The Windows smoke test uses a temporary data directory and a mock Ollama API to check read-only inspection, alias creation, repeat setup, config preservation, context agreement and conflict handling. GitHub Actions runs both checks on pushes and pull requests.
 
 ## Real client checks
 
