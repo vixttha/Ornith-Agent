@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "system": "Veraphify",
+  "version": "v0.0.9",
+  "source_repository": "vixttha/Veraphify",
+  "source_commit": "add4a029312c958a5e126990fc49e802c0112c27",
+  "source_mechanical_commit": "ed5650085e33cf142a37de695757a4df999a7cf3",
+  "target_repository": "vixttha/Ornith-Agent",
+  "target_branch": "Veraphify",
+  "product_baseline": "b0cf95a0497c71e77b7f11073947552a6ad547ff",
+  "profile": "standalone runtime with vendored helper",
+  "source_files": [
+    {
+      "path": "LICENSE",
+      "blob": "1466aeaa07d9f7fd502ca697353b5feace5f4e5a",
+      "mode": "100644"
+    },
+    {
+      "path": "ENGINEERING-LAWS.md",
+      "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
+    },
+    {
+      "path": "veraphifiy.mjs",
+      "blob": "49199c8992a2aaa49d58bff789729269da734421",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/LICENSE",
+      "blob": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/handoff-profile.json",
+      "blob": "d5bf5921531cf4e4558adeb9dead1626ce8f77dc",
+      "mode": "100644"
+    },
+    {
+      "path": "test-vault/javascript/inspect-evidence.mjs",
+      "blob": "951935535ea8566ac266afb9e954945e494211e9",
+      "mode": "100644"
+    }
+  ],
+  "native_validation": "Node.js 24.24.0 --help and --version passed in disposable cloud source replay; no Ornith-Agent archive imported"
+}
