@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "docs/master-roadmap",
+    "presence": "present",
+    "tip": "3d74f3aa7d151ba03c9730b78c16a7c8dda98f60"
+  },
+  "before": null,
+  "branch_id": "br_6ac39f47444d4d86b48fd383fe7ea28f",
+  "id": "evt_46152117f4dd41d2abbe28880787239a",
+  "kind": "discovered",
+  "observation_id": "obs_c9579b98c8e54b398467e8e3c9afacad",
+  "recorded_at": "2026-12-25T08:03:07.047353+00:00",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "schema_version": 1
+}

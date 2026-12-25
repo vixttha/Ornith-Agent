@@ -1,27 +1,27 @@
 {
-  "canonical_digest": "76f88eb4f7edeff5c834f35487857fffe7478b1992be18b9a0211218402ec20b",
+  "canonical_digest": "d889c515780f3257327e0033a732057ba497f88cd5ef319cd3a2f07f2369c9ba",
   "counts": {
     "not_participating": 0,
     "participating": 1,
-    "unresolved": 7
+    "unresolved": 8
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-25T07:54:55.790553+00:00",
+  "generated_at": "2026-12-25T08:03:07.047353+00:00",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 26,
-    "latest_event_path": "history/events/evt_b685f59d2cea4b6594860e932cfc823f.json",
+    "history_count": 29,
+    "latest_event_path": "history/events/evt_d8da5bd06cf2471f9f167ef4a567a861.json",
     "latest_receipt_path": "operations/receipts/op_37d2cf86eb6645969ea155ed9146bbe3.json",
     "latest_request_path": "operations/requests/op_2f93e62195a84c38b835b8dadc9f6874.json",
     "pending": [],
     "receipt_count": 13,
     "request_count": 13
   },
-  "last_observed_at": "2026-12-25T07:54:55.790553+00:00",
-  "last_successful_observation_at": "2026-12-25T07:54:55.790553+00:00",
-  "last_successful_observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
+  "last_observed_at": "2026-12-25T08:03:07.047353+00:00",
+  "last_successful_observation_at": "2026-12-25T08:03:07.047353+00:00",
+  "last_successful_observation_id": "obs_c9579b98c8e54b398467e8e3c9afacad",
   "limitations": [],
   "not_participating": [],
   "observation_configuration": {
@@ -29,21 +29,21 @@
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_c4ff93f679f24b63836ee0e807d2a6b1",
-  "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+  "observation_id": "obs_c9579b98c8e54b398467e8e3c9afacad",
+  "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
   "observation_provenance": {
     "activity": {
       "A.R.C.H": {
-        "committed_at": "2026-12-25T07:52:48Z",
-        "tip": "52e86cb5db789b87e20563c077c477538b3de2e3"
+        "committed_at": "2026-12-25T07:54:57Z",
+        "tip": "f9b29c7748b1d8aacd72005c4d960472e6521c3f"
       },
       "Lydite-Test-Vault": {
         "committed_at": "2026-12-25T02:03:01-05:00",
         "tip": "7ba1ea7fa7d8df5aa8726115038a298df2f7e19d"
       },
       "Provenistem": {
-        "committed_at": "2026-12-25T07:54:39Z",
-        "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9"
+        "committed_at": "2026-12-25T08:02:51Z",
+        "tip": "a25b9a03e37e8f121ebb3e48e802d654e602a25c"
       },
       "Veraphify": {
         "committed_at": "2026-12-25T02:06:03-05:00",
@@ -52,6 +52,10 @@
       "catalog-validation-runner": {
         "committed_at": "2026-12-25T02:52:06-05:00",
         "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12"
+      },
+      "docs/master-roadmap": {
+        "committed_at": "2026-12-25T08:02:03Z",
+        "tip": "3d74f3aa7d151ba03c9730b78c16a7c8dda98f60"
       },
       "main": {
         "committed_at": "2026-12-25T02:50:53-05:00",
@@ -62,16 +66,16 @@
         "tip": "3a114af78974324bcbd0d78c4407ca19b9b50aa7"
       }
     },
-    "completed_at": "2026-12-25T07:54:55.790261+00:00",
+    "completed_at": "2026-12-25T08:03:07.047080+00:00",
     "metadata": {
       "activity": "complete",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H observation on Ornith-Agent after Provenistem update; actor: vixttha; request digest: 4203ced26eecb30f6261bbda8375d2218721da487debb920d7b9c00aecd87d9b",
+    "reference": "isolated bare Git heads; authority: Owner chat authorization: refresh A.R.C.H observation after master roadmap PR #17 and Provenistem sync; actor: vixttha; request digest: 05c424b97ef433152d01eba17c06f0216fad19a38f1718a1ea43319a0fccca8b",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-25T07:54:55.625306+00:00"
+    "started_at": "2026-12-25T08:03:06.854725+00:00"
   },
   "observation_source": "git:bare",
   "operational_status": {
@@ -126,7 +130,7 @@
           ],
           "execution_authorized": false,
           "next_context": "Continue issue #4 Claude compaction verification; offline first, live acceptance separate",
-          "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+          "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
           "revision": "cb6f58917d51250e93720370c5aa889c21d2e1d5",
           "scope_path": "workspace/scopes/scope_778eb45830d94482b698a833ebc05d42.json",
           "status": "review_recorded_blockers",
@@ -173,7 +177,7 @@
         "workspace/memberships/mem_4e445c71278b4ecdafe43c4ef7ea8f80.json"
       ],
       "name": "main",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_b8e52393db584cfe9e89ed942713c389.json",
       "recorded_membership": "Participating",
@@ -230,7 +234,7 @@
   ],
   "repository": "vixttha/Ornith-Agent",
   "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
-  "source_head": "52e86cb5db789b87e20563c077c477538b3de2e3",
+  "source_head": "f9b29c7748b1d8aacd72005c4d960472e6521c3f",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -251,13 +255,13 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "A.R.C.H",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_c6a6bb77ebe849afaaf05e1e33383c21.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "52e86cb5db789b87e20563c077c477538b3de2e3",
+      "tip": "f9b29c7748b1d8aacd72005c4d960472e6521c3f",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -327,13 +331,42 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "catalog-validation-runner",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_32b63265ae634128bc26231429fac2fb.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
       "tip": "95c901c69b3ec5bf03937fad70454d7eb01a0a12",
+      "uncertainty": [
+        "membership_not_evidenced"
+      ]
+    },
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_6ac39f47444d4d86b48fd383fe7ea28f",
+      "completion": "Unknown",
+      "context_status": "not_recorded",
+      "continuation": [],
+      "current_presence": "present",
+      "decision": null,
+      "decision_path": null,
+      "disposition": "Unknown",
+      "effective_membership": "Unresolved",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [],
+      "name": "docs/master-roadmap",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
+      "purpose": "Unknown",
+      "record_path": "branches/records/br_6ac39f47444d4d86b48fd383fe7ea28f.json",
+      "recorded_membership": "Unresolved",
+      "reports": [],
+      "scopes": [],
+      "tip": "3d74f3aa7d151ba03c9730b78c16a7c8dda98f60",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -374,7 +407,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Lydite-Test-Vault",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_a8b915aded724fe5b5de0e0a929cc43c.json",
       "recorded_membership": "Unresolved",
@@ -421,13 +454,13 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Provenistem",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_eb51420b57d74bbb924d0df2ec713955.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "ae6a9b03ae19f900f890fe0622a59014f972ccd9",
+      "tip": "a25b9a03e37e8f121ebb3e48e802d654e602a25c",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -468,7 +501,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "release/v0.0.1",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Release",
       "record_path": "branches/records/br_40f2371be7714e2b805d9abaabdc0ddc.json",
       "recorded_membership": "Unresolved",
@@ -515,7 +548,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Veraphify",
-      "observation_path": "observations/runs/obs_c4ff93f679f24b63836ee0e807d2a6b1.json",
+      "observation_path": "observations/runs/obs_c9579b98c8e54b398467e8e3c9afacad.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_5fa1d83c81ff4bf7b9d23ef52c2648a1.json",
       "recorded_membership": "Unresolved",
