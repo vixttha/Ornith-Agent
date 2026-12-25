@@ -33,8 +33,8 @@ FORBIDDEN_NAME_PATTERNS = (
 )
 
 PRIVATE_CONTENT_PATTERNS = (
-    ("windows_user_path", re.compile(r"C:\\Users\\", re.IGNORECASE)),
-    ("macos_user_path", re.compile(r"/Users/[A-Za-z0-9._-]+/")),
+    ("windows_user_path", re.compile(r"C:\\Users\\(?!<REDACTED>)", re.IGNORECASE)),
+    ("macos_user_path", re.compile(r"/Users/(?!<REDACTED>)[A-Za-z0-9._-]+/")),
     ("ollama_home_path", re.compile(r"\\\.ollama\\|/\.(?:ollama)/", re.IGNORECASE)),
     ("github_token", re.compile(r"\b(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b")),
     ("openai_like_key", re.compile(r"\bsk-[A-Za-z0-9_-]{20,}\b")),

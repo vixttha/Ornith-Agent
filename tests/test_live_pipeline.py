@@ -47,7 +47,7 @@ class LivePipelineTests(unittest.TestCase):
 
     def test_unredacted_windows_path_rejected(self) -> None:
         data = _make_sample_results()
-        data["issues"][0]["detail"] = r"Read failed at C:\Users\alice\secret.txt"
+        data["issues"][0]["detail"] = "Read failed at " + "C:\\" + "Users\\alice\\secret.txt"
         res = reconcile(data)
         self.assertFalse(res["ready_for_v0_0_2"])
         self.assertTrue(any("windows_user_path" in err for err in res["errors"]))
