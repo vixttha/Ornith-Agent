@@ -3,8 +3,16 @@
 IMPORTANT: ENFORCEMENT_MODE is strictly `offline_simulation_only`.
 This module defines a mechanical reference state machine and deterministic
 verification contract for Codex 16K compaction recovery episodes. It does NOT
-intercept or enforce policies inside the live Codex CLI runtime. See
+intercept, cancel, or enforce policies inside the live Codex CLI runtime. See
 `docs/codex-compaction-blocker.md` for the runtime interception audit.
+
+Key distinctions:
+- Elapsed-time check (`elapsed_seconds > max_elapsed_seconds`) is a caller-
+  supplied post-hoc evaluation check, NOT a live watchdog or runtime
+  cancellation mechanism; it cannot interrupt an in-flight model call.
+- `required_markers` substring presence is a necessary smoke check, NOT proof
+  of complete instruction preservation (negation, dropped constraints, or
+  altered semantics around an intact marker can still pass).
 """
 
 from __future__ import annotations
@@ -62,7 +70,7 @@ class CompactionState:
 
 @dataclass(frozen=True)
 class CompactionDecision:
-    status: str  # "CONTINUE" | "ABORT"
+    status: str  # "CONTINUE" | "RETRY" | "ABORT"
     reason: str
     attempt: int
     before_tokens: int
@@ -91,12 +99,16 @@ def evaluate_compaction(
 
     Checks are ordered deterministically:
     1. Max compaction attempts per recovery episode (hard cap <= 2).
-    2. Bounded elapsed time (hard cap <= 120s).
+    2. Caller-supplied elapsed-time bound (evaluation only; not live cancel).
     3. Repeated equivalent oversized request fingerprint detection.
-    4. Mandatory instruction / correction marker preservation.
+    4. Required marker substring check (not complete semantic preservation).
     5. Non-growing serialized replacement history bytes.
-    6. Measurable token reduction (>= min_reduction_tokens).
-    7. Post-compaction token count strictly below policy.target_tokens.
+    6. Below-target completion check: if `after_tokens < policy.target_tokens`
+       and `after_tokens < before_tokens`, accept as `CONTINUE / COMPACTED`
+       (crossing below target overrides `min_reduction_tokens`).
+    7. Above-target progress check: require `reduction >= min_reduction_tokens`
+       (else `ABORT / STALLED_NO_SHRINK`). If attempts remain, return
+       `RETRY / ABOVE_TARGET_RETRY`; otherwise `ABORT / ABOVE_TARGET`.
     """
     markers = tuple(state.required_markers if required_markers is None else required_markers)
     attempt = state.attempts + 1
@@ -112,9 +124,9 @@ def evaluate_compaction(
         required_markers=markers,
     )
 
-    def abort(reason: str, missing: tuple[str, ...] = ()) -> CompactionDecision:
+    def make_decision(status: str, reason: str, missing: tuple[str, ...] = ()) -> CompactionDecision:
         return CompactionDecision(
-            status="ABORT",
+            status=status,
             reason=reason,
             attempt=attempt,
             before_tokens=event.before_tokens,
@@ -128,37 +140,30 @@ def evaluate_compaction(
         )
 
     if attempt > policy.max_attempts:
-        return abort("RETRY_CAP_EXCEEDED")
+        return make_decision("ABORT", "RETRY_CAP_EXCEEDED")
 
     if event.elapsed_seconds > policy.max_elapsed_seconds:
-        return abort("TIMEOUT_EXCEEDED")
+        return make_decision("ABORT", "TIMEOUT_EXCEEDED")
 
     if is_repeat_oversized:
-        return abort("REPEATED_OVERSIZED_REQUEST")
+        return make_decision("ABORT", "REPEATED_OVERSIZED_REQUEST")
 
     missing = tuple(marker for marker in markers if marker not in event.replacement_text)
     if missing:
-        return abort("INSTRUCTION_LOST", missing=missing)
+        return make_decision("ABORT", "INSTRUCTION_LOST", missing=missing)
 
     if event.after_bytes > event.before_bytes:
-        return abort("HISTORY_GREW")
+        return make_decision("ABORT", "HISTORY_GREW")
+
+    if event.after_tokens < policy.target_tokens:
+        if reduction <= 0:
+            return make_decision("ABORT", "STALLED_NO_SHRINK")
+        return make_decision("CONTINUE", "COMPACTED")
 
     if reduction < policy.min_reduction_tokens:
-        return abort("STALLED_NO_SHRINK")
+        return make_decision("ABORT", "STALLED_NO_SHRINK")
 
-    if event.after_tokens >= policy.target_tokens:
-        return abort("ABOVE_TARGET")
+    if attempt < policy.max_attempts:
+        return make_decision("RETRY", "ABOVE_TARGET_RETRY")
 
-    return CompactionDecision(
-        status="CONTINUE",
-        reason="COMPACTED",
-        attempt=attempt,
-        before_tokens=event.before_tokens,
-        after_tokens=event.after_tokens,
-        reduction_tokens=reduction,
-        before_bytes=event.before_bytes,
-        after_bytes=event.after_bytes,
-        request_fingerprint=fp,
-        missing_markers=(),
-        next_state=next_state,
-    )
+    return make_decision("ABORT", "ABOVE_TARGET")

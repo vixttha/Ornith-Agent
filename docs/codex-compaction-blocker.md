@@ -18,6 +18,12 @@ Issue `#2` remains **open** until live enforcement or recovery behavior is verif
 - No verified native shrink-delta gate, repeated-oversized-request detector, or protected-instruction survival check inside Codex CLI.
 - Whether `[features] hooks` in Codex CLI `0.180.0` exposes a supported hook that can intercept and abort compaction mid-episode is **unverified**.
 
+## Explicit Contract Limits (`offline_simulation_only`)
+
+- **Elapsed-time check vs. runtime cancellation:** `elapsed_seconds > max_elapsed_seconds` only evaluates a caller-supplied duration after an event is reported. It is **not** a live wall-clock watchdog and cannot cancel an in-flight model call or hung Codex turn.
+- **Protected-marker survival vs. complete instruction preservation:** Checking substring presence of `required_markers` is a necessary smoke check, **not** proof that full semantic instructions, constraints, or negations survived compaction intact.
+- **Below-target progress override:** When compaction strictly reduces tokens below `target_tokens` with non-growing bytes and intact markers, it succeeds (`CONTINUE / COMPACTED`) even if the reduction is smaller than `MIN_REDUCTION_TOKENS` (100). When still at or above `target_tokens`, `reduction >= MIN_REDUCTION_TOKENS` is required to earn a bounded second attempt (`RETRY / ABOVE_TARGET_RETRY`).
+
 ## Constraints Respected
 
 - Upstream Codex source is **not** modified.

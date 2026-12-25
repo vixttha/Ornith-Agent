@@ -1,7 +1,8 @@
 """Deterministic offline tests for the Codex 16K compaction guard contract (#2).
 
 These tests validate the offline state machine only. They do NOT prove live
-Codex CLI runtime interception; see docs/codex-compaction-blocker.md.
+Codex CLI runtime interception, runtime cancellation, or complete semantic
+instruction preservation; see docs/codex-compaction-blocker.md.
 """
 
 from __future__ import annotations
@@ -72,6 +73,52 @@ class CompactionGuardTests(unittest.TestCase):
         decision = evaluate_compaction(CODEX_16K_POLICY, self.base_state, event)
         self.assertEqual(decision.status, "ABORT")
         self.assertEqual(decision.reason, "HISTORY_GREW")
+
+    def test_retry_is_reachable_when_first_attempt_shrinks_but_stays_above_target(self) -> None:
+        # Attempt 1: shrinks 13,500 -> 11,500 (2,000 >= 100), non-growing bytes, still >= 11,000 -> RETRY
+        first = CompactionEvent(
+            before_tokens=13500,
+            after_tokens=11500,
+            before_bytes=52000,
+            after_bytes=41000,
+            elapsed_seconds=25.0,
+            request_text="oversized chunk pass 1",
+            replacement_text=self.good_text,
+        )
+        d1 = evaluate_compaction(CODEX_16K_POLICY, self.base_state, first)
+        self.assertEqual(d1.status, "RETRY")
+        self.assertEqual(d1.reason, "ABOVE_TARGET_RETRY")
+        self.assertEqual(d1.attempt, 1)
+
+        # Attempt 2 succeeds below target -> CONTINUE / COMPACTED
+        second_ok = CompactionEvent(
+            before_tokens=11500,
+            after_tokens=8900,
+            before_bytes=41000,
+            after_bytes=29000,
+            elapsed_seconds=50.0,
+            request_text="oversized chunk pass 2",
+            replacement_text=self.good_text,
+        )
+        d2_ok = evaluate_compaction(CODEX_16K_POLICY, d1.next_state, second_ok)
+        self.assertEqual(d2_ok.status, "CONTINUE")
+        self.assertEqual(d2_ok.reason, "COMPACTED")
+        self.assertEqual(d2_ok.attempt, 2)
+
+        # Attempt 2 still at target (11,000 == target) -> ABORT / ABOVE_TARGET
+        second_still_high = CompactionEvent(
+            before_tokens=11500,
+            after_tokens=11000,
+            before_bytes=41000,
+            after_bytes=37000,
+            elapsed_seconds=50.0,
+            request_text="oversized chunk pass 2 still high",
+            replacement_text=self.good_text,
+        )
+        d2_fail = evaluate_compaction(CODEX_16K_POLICY, d1.next_state, second_still_high)
+        self.assertEqual(d2_fail.status, "ABORT")
+        self.assertEqual(d2_fail.reason, "ABOVE_TARGET")
+        self.assertEqual(d2_fail.attempt, 2)
 
     def test_retry_cap_allows_two_and_aborts_on_third(self) -> None:
         state = self.base_state
@@ -155,33 +202,50 @@ class CompactionGuardTests(unittest.TestCase):
         self.assertEqual(d2.status, "ABORT")
         self.assertEqual(d2.reason, "REPEATED_OVERSIZED_REQUEST")
 
-    def test_insufficient_reduction_aborts_stalled_no_shrink(self) -> None:
-        event = CompactionEvent(
-            before_tokens=10900,
-            after_tokens=10801,  # 99 < MIN_REDUCTION_TOKENS (100)
+    def test_below_target_success_overrides_min_reduction_threshold(self) -> None:
+        # Crosses below target (11,050 -> 10,990, delta = 60 < 100) -> CONTINUE / COMPACTED
+        crossed = CompactionEvent(
+            before_tokens=11050,
+            after_tokens=10990,
             before_bytes=40000,
-            after_bytes=39500,
+            after_bytes=39700,
+            elapsed_seconds=12.0,
+            request_text="small crossing chunk",
+            replacement_text=self.good_text,
+        )
+        decision = evaluate_compaction(CODEX_16K_POLICY, self.base_state, crossed)
+        self.assertEqual(decision.status, "CONTINUE")
+        self.assertEqual(decision.reason, "COMPACTED")
+        self.assertEqual(decision.reduction_tokens, 60)
+
+        # Zero reduction even when already below target -> ABORT / STALLED_NO_SHRINK
+        no_progress = CompactionEvent(
+            before_tokens=10500,
+            after_tokens=10500,
+            before_bytes=39000,
+            after_bytes=39000,
+            elapsed_seconds=12.0,
+            request_text="zero reduction chunk",
+            replacement_text=self.good_text,
+        )
+        self.assertEqual(
+            evaluate_compaction(CODEX_16K_POLICY, self.base_state, no_progress).reason,
+            "STALLED_NO_SHRINK",
+        )
+
+    def test_above_target_insufficient_reduction_aborts_stalled_no_shrink(self) -> None:
+        event = CompactionEvent(
+            before_tokens=12000,
+            after_tokens=11901,  # 99 < MIN_REDUCTION_TOKENS (100) and still >= 11,000
+            before_bytes=45000,
+            after_bytes=44500,
             elapsed_seconds=20.0,
-            request_text="tiny shrink chunk",
+            request_text="tiny above-target shrink",
             replacement_text=self.good_text,
         )
         decision = evaluate_compaction(CODEX_16K_POLICY, self.base_state, event)
         self.assertEqual(decision.status, "ABORT")
         self.assertEqual(decision.reason, "STALLED_NO_SHRINK")
-
-    def test_above_target_after_reduction_aborts(self) -> None:
-        event = CompactionEvent(
-            before_tokens=13000,
-            after_tokens=11000,  # == target_tokens (strict < required)
-            before_bytes=50000,
-            after_bytes=42000,
-            elapsed_seconds=20.0,
-            request_text="still at target",
-            replacement_text=self.good_text,
-        )
-        decision = evaluate_compaction(CODEX_16K_POLICY, self.base_state, event)
-        self.assertEqual(decision.status, "ABORT")
-        self.assertEqual(decision.reason, "ABOVE_TARGET")
 
     def test_missing_protected_or_correction_marker_aborts(self) -> None:
         event = CompactionEvent(
