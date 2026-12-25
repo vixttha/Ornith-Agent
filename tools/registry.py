@@ -1,8 +1,14 @@
 """Opt-in read-only synthetic tool registry with strict prompt budgets.
 
-Provides deterministic offline schema selection and conservative token
-estimation (`ceil(utf8_bytes / 4)`) so client prompt growth by integration
-can be measured without enabling live plugins or MCP servers.
+Provides deterministic offline schema selection and a heuristic token estimate
+(`ceil(utf8_bytes / 4)`) so synthetic schema growth by integration can be
+measured without enabling live plugins or MCP servers.
+
+Note: `ceil(utf8_bytes / 4)` is a heuristic estimate, not a guaranteed upper
+bound. Actual model tokenizer counts can exceed this estimate. The 25% ceiling
+is checked against `base_prompt_tokens (assumed offline baseline) +
+schema_tokens (synthetic schemas only)`; live client requests also include user
+messages, repository instructions, and client protocol overhead.
 """
 
 from __future__ import annotations
@@ -247,7 +253,11 @@ TOOLS_BY_NAME: dict[str, SyntheticTool] = {tool.name: tool for tool in SYNTHETIC
 
 
 def estimate_schema_tokens(schemas: Iterable[dict]) -> int:
-    """Conservatively estimate token count offline via ceil(utf8_bytes / 4)."""
+    """Heuristically estimate schema tokens offline via ceil(utf8_bytes / 4).
+
+    This is a heuristic estimate, not a guaranteed conservative upper bound.
+    Actual tokenizer counts vary by model and can be higher.
+    """
     items = list(schemas)
     if not items:
         return 0
@@ -262,17 +272,15 @@ def get_profile(profile_name: str) -> ClientProfile:
 
 
 def select_tools(profile_name: str, requested: Iterable[str] = ()) -> SelectionResult:
-    """Return ONLY requested & allowed tool schemas if total tokens stay < 25% of context.
+    """Return ONLY requested & allowed tool schemas in deterministic sorted order.
 
-    Fails closed on unknown tools, disallowed integrations, or budget overflow.
+    Enforces `base_tokens + schema_tokens < int(context_window * BUDGET_FRACTION)`,
+    where `base_tokens` is an assumed offline baseline and `schema_tokens` is a
+    heuristic estimate for the selected synthetic tool schemas only. Fails closed
+    on unknown tools, disallowed integrations, or budget ceiling violation.
     """
     profile = get_profile(profile_name)
-    unique_requested: list[str] = []
-    seen: set[str] = set()
-    for name in requested:
-        if name not in seen:
-            unique_requested.append(name)
-            seen.add(name)
+    unique_requested = sorted(set(requested))
 
     selected_schemas: list[dict] = []
     for name in unique_requested:
@@ -290,8 +298,9 @@ def select_tools(profile_name: str, requested: Iterable[str] = ()) -> SelectionR
     total_tokens = profile.base_prompt_tokens + schema_tokens
     if total_tokens >= profile.budget_limit:
         raise BudgetExceededError(
-            f"Initial prompt estimate ({total_tokens} tokens) meets or exceeds "
-            f"{int(BUDGET_FRACTION * 100)}% budget ceiling ({profile.budget_limit} tokens) "
+            f"Heuristic prompt estimate ({total_tokens} tokens = "
+            f"{profile.base_prompt_tokens} assumed base + {schema_tokens} synthetic schema) "
+            f"meets or exceeds {int(BUDGET_FRACTION * 100)}% ceiling ({profile.budget_limit} tokens) "
             f"for profile {profile.name!r} (context {profile.context_window})"
         )
 

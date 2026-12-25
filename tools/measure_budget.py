@@ -60,7 +60,8 @@ def build_report(profile_name: str) -> dict:
 
     return {
         "profile": profile.name,
-        "estimator": "offline_ceil_utf8_bytes_div_4",
+        "estimator": "heuristic_ceil_utf8_bytes_div_4_not_upper_bound",
+        "scope": "assumed_base_plus_synthetic_schemas_only",
         "context_window": profile.context_window,
         "budget_limit": profile.budget_limit,
         "base_prompt_tokens": profile.base_prompt_tokens,
@@ -73,12 +74,13 @@ def render_markdown(report: dict) -> str:
     lines = [
         f"### Prompt Budget Report: `{report['profile']}`",
         "",
-        f"- Estimator: `{report['estimator']}` (offline estimate; compare against live `prompt_eval_count`)",
+        f"- Estimator: `{report['estimator']}` (heuristic estimate, not a guaranteed upper bound)",
+        f"- Measurement scope: `{report['scope']}` (excludes user input, repo instructions, and live client overhead)",
         f"- Context window: `{report['context_window']}` tokens",
         f"- Strict ceiling (<25%): `{report['budget_limit']}` tokens",
-        f"- Lean baseline (0 opt-in schemas): `{report['base_prompt_tokens']}` tokens (`{report['baseline_status']}`)",
+        f"- Assumed lean baseline (0 opt-in schemas): `{report['base_prompt_tokens']}` tokens (`{report['baseline_status']}`)",
         "",
-        "| Integration added | Tools | Allowed | Delta tokens | Cumulative tokens | Status |",
+        "| Integration added | Tools | Allowed | Schema delta (est.) | Cumulative base+schema (est.) | Status |",
         "|---|---:|:---:|---:|---:|---|",
     ]
     for row in report["integrations"]:

@@ -261,12 +261,20 @@ def check_tools_budget_policy() -> None:
     m_frac = re.search(r"BUDGET_FRACTION\s*=\s*([0-9.]+)", registry_text)
     require(m_frac is not None, "tools/registry.py must define BUDGET_FRACTION")
     require(0.0 < float(m_frac.group(1)) <= 0.25, "BUDGET_FRACTION must stay <= 0.25")
-    forbidden_imports = re.compile(r"^\s*(?:import|from)\s+(urllib|http|socket|requests)\b", re.MULTILINE)
+    forbidden_imports = re.compile(
+        r"^\s*(?:import|from)\s+(urllib|http|socket|requests|subprocess|shutil|ctypes|multiprocessing)\b",
+        re.MULTILINE,
+    )
+    forbidden_calls = re.compile(r"\b(eval|exec|__import__|os\.system|os\.popen)\s*\(")
     for py_file in sorted(tools_dir.glob("*.py")):
         content = py_file.read_text(encoding="utf-8")
         require(
             forbidden_imports.search(content) is None,
-            f"{py_file.name}: network imports are forbidden in offline tools/",
+            f"{py_file.name}: network/execution imports are forbidden in offline tools/",
+        )
+        require(
+            forbidden_calls.search(content) is None,
+            f"{py_file.name}: dynamic execution calls are forbidden in offline tools/",
         )
 
 

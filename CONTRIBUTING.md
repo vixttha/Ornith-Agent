@@ -14,7 +14,7 @@ powershell.exe -NoProfile -File .\tests\Smoke.ps1
 git diff --check
 ```
 
-`scripts/check_policy.py` verifies profile schemas, cross-file context agreement, launcher guardrails, loopback endpoints, pinned CI actions, and privacy/secret exclusions using only the Python standard library. `tools.measure_budget` estimates offline prompt growth per synthetic integration under the 25% context ceiling. The Windows smoke test uses a temporary data directory and a mock Ollama API to check read-only inspection, alias creation, repeat setup, config preservation, context agreement and conflict handling. GitHub Actions runs these checks on pushes and pull requests.
+`scripts/check_policy.py` verifies profile schemas, cross-file context agreement, launcher guardrails, loopback endpoints, pinned CI actions, and privacy/secret exclusions using only the Python standard library. `tools.measure_budget` computes a heuristic offline estimate (`ceil(utf8_bytes / 4)`, not a guaranteed upper bound) of synthetic schema growth on top of assumed client baselines against the strict `<25%` context ceiling. The Windows smoke test uses a temporary data directory and a mock Ollama API to check read-only inspection, alias creation, repeat setup, config preservation, context agreement and conflict handling. GitHub Actions runs these checks on pushes and pull requests.
 
 ## Real client checks
 
