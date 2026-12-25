@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-25T08:21:37.312093+00:00",
+  "historical_role": "Unknown",
+  "id": "br_a96bac0dce974c2aa19302add5a0459c",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_0dcbe153ea714738bb4cf26820bf8395",
+  "last_seen": "2026-12-25T08:21:37.312093+00:00",
+  "name": "Code-Stack",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_05416e7facfd436eb71adce1fbc866eb",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "4c6cd7041fbf5cdcb53aff22cabf10b889248d32"
+}
