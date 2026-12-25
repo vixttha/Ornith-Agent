@@ -14,6 +14,8 @@ jobs:
           persist-credentials: false
       - name: Run poly-strict policy checks
         run: python3 scripts/check_policy.py
+      - name: Run offline tool budget tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - name: Check whitespace and conflict markers
         run: git diff --check
   offline:
