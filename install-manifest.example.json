@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "package": "Code-Stack",
+  "package_version": "v0.0.3.4",
+  "source_repository": "vixttha/Code-Stack",
+  "source_commit": null,
+  "target_repository": null,
+  "product_branch": null,
+  "target_baseline_sha": null,
+  "install_branch": "Code-Stack",
+  "package_files": {}
+}
